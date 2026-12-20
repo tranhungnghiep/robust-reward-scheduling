@@ -63,7 +63,8 @@ def main():
     for piece in (abstract, evaluation, targets):
         check(rf"{retention:.2f}\%", piece)
     check(rf"{100*ref/frontier['H_terminal','1',0]:.2f}\%", evaluation)
-    check(rf"{100*float(matched[1/6]['X48']):.2f}\%", abstract)
+    volume = 100 * float(matched[1/6]['X48'])
+    check(rf"{volume:.4f}\%", evaluation)
     extra = rows('robust_pool_target_sensitivity')
     assert len(extra) == 9
     cases_by_target = {(float(r['q']), float(r['Y'])): r for r in extra}
@@ -86,7 +87,9 @@ def main():
         check('&'.join(cells) + r"\\", re.sub(r"\s+", "", targets))
     half = cases_by_target[0., .5]
     high_target = cases_by_target[0., .75]
-    check(rf"{100*float(half['retention']):.2f}\%", abstract)
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    check(f"{retention:.2f}% of optimal deposits at {volume:.2f}% settlement", readme)
+    check(f"settle half the pool, it retains {100*float(half['retention']):.2f}%", readme)
     for value in (half['T_max'], half['T'], high_target['T']):
         check(f"{float(value):.3f}", targets)
     for key in ('r1_H', 'r1_star'):

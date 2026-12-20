@@ -1,11 +1,11 @@
 # Robust Reward Scheduling under Endogenous Participation
 ## Hyperbolic Sharing and an Application to Bitcoin
 
-Hung-Nghiep Tran, University of Information Technology, Vietnam National University, Ho Chi Minh City. Research draft 23, 19 December 2026.
+Hung-Nghiep Tran, University of Information Technology, Vietnam National University, Ho Chi Minh City. Research draft 24, 21 December 2026.
 
-[Read the preprint and supplement (22 pages)](Robust-Reward-Scheduling-v23.pdf) · [LaTeX](manuscript/main.tex) · [Supplement source](supplement/supplement.tex) · [Citation](CITATION.cff)
+[Read the preprint and supplement (22 pages)](Robust-Reward-Scheduling-v24.pdf) · [LaTeX](manuscript/main.tex) · [Supplement source](supplement/supplement.tex) · [Citation](CITATION.cff)
 
-**How much can early settlement encourage further participation before a faster schedule can raise just as much for a common reserve?** The paper derives an exact feedback threshold. With linear participation in continuous time, a hyperbolic claimant share maximizes that threshold at fixed endpoints when the share declines immediately from full payment.
+**Can a different reward schedule recover the same total value sooner without reducing funding for a common reserve?** Each claimant keeps part of the value recovered. Early recoveries can attract participants, but they also leave less to recover. We derive a sharp threshold for how strongly past settlements can increase future opportunities. Up to that threshold, a faster schedule must raise less. With linear participation and fixed endpoints, hyperbolic sharing uniquely maximizes this tolerance in continuous time when the claimant share declines immediately from full payment.
 
 The analysis also measures what that simple rule costs. In one four-year example, hyperbolic sharing retains 97.93% of optimal deposits at 63.17% settlement. When refitted to settle half the pool, it retains 83.29%. The Bitcoin application compares deposit and payout timing on a common history.
 

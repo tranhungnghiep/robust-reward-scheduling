@@ -5,7 +5,7 @@ from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 
 ROOT = Path(__file__).resolve().parents[1]
-DEST = ROOT / 'build' / 'Robust-Reward-Scheduling-v23-arXiv.zip'
+DEST = ROOT / 'build' / 'Robust-Reward-Scheduling-v24-arXiv.zip'
 
 
 def pack():

@@ -19,7 +19,7 @@ test:
 check-tables:
 	$(PY) src/check_tables.py
 
-PAPER = Robust-Reward-Scheduling-v23.pdf
+PAPER = Robust-Reward-Scheduling-v24.pdf
 pdf:
 	mkdir -p build/main build/supplement
 	cd manuscript && latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=../build/main main.tex

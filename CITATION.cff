@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite this replication package and the accompanying research paper when using these results."
 type: software
-version: "23"
+version: "24"
 title: "Replication package for Robust Reward Scheduling under Endogenous Participation: Hyperbolic Sharing and an Application to Bitcoin"
 authors:
   - family-names: Tran
