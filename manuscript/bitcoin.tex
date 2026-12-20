@@ -1,0 +1,20 @@
+\section{Implications for legacy Bitcoin claims}\label{sec:bitcoin}
+
+\paragraph{Which claims enter the pool?}
+Bitcoin Treasure Hunt concerns a designated residual pool, for example eligible P2PK outputs left after stronger recovery procedures. Suppose owners have a grace period to migrate to a protected destination without a special levy. If owners move value $S$ and other signers move $J$ during grace, the residual value is $U_0=V_0-S-J$ from an initial cohort $V_0$. Waiving the levy during grace does not guarantee that only prior owners settle.
+
+After grace, $t$ counts blocks since a common deadline. The activation block pays in full. At every later height the claimant allowance, including any ordinary transaction fee, is $T/(T+t)$. A partial redemption leaves the residual claim on the original clock. The reserve receives value only on settlement. A competing signer, or \emph{finder} in the salvage analogy \citep{babbush}, faces exactly the same terms as a returning owner. At $3T$ the allowance equals PWLR's quarter ceiling. Before then the rule permits more, afterwards less.
+
+\paragraph{Who keeps the reward?}
+Suppose owners win at least a fraction $p$ of the value settled after grace. For a given history the smallest cumulative amount they could have won by date $i$ is $G_i^-=[X_i-(1-p)X_n]_+$. For divisible claims, assigning owners the last $pX_n$ realizes all these minima at once. Since rewards decline, moving any owner win earlier can only increase receipts. Their sharp gross receipt floor is therefore
+\[
+ A_{\min}(p)=\sum_{i=0}^{n-1}r_i(G^-_{i+1}-G^-_i).
+\]
+Without evidence for a positive $p$, the floor is zero. Even a guaranteed owner win at $4T$ returns only one fifth before ordinary fees. An early premium benefits only those owners who can claim in time.
+
+\paragraph{What reaches miners?}
+Let $D_i=(1-r_i)x_i$ enter the reserve after the payment $m_i=\eta_i B_i$ from its opening balance, with $B_0=0$, $0\le\eta_i\le1$ and $B_{i+1}=B_i-m_i+D_i$. Consider the constant reward $q=\sum_i r_i x_i/\sum_i x_i$ on the same nonzero history. It matches total deposits and collects at least as much by every date because each positive-volume prefix has mean reward at least $q$. It can therefore reproduce any feasible payment stream of the declining rule when release fractions are flexible (Supplement S2).
+
+Applying both rules to 96 monthly P2PK input totals from 2018 through 2025 \citep{flows}, we obtain about 33,142 BTC in total deposits under each rule for $T=12$ months. At $\eta_i=1/12$, miners receive about 1,772 BTC under the hyperbola and 5,377 BTC under the fitted constant by month 24. The historical weights can count the same value repeatedly. This replay measures payout timing without estimating eligible supply or predicting behavior (Supplement S3).
+
+\insight{The case for changing the split rests on behavior.}{On a fixed history, delaying collection adds no payout flexibility at the same total budget. A declining reward needs a reason on the claimant side, such as earlier participation or a deliberate preference for earlier claims.}

@@ -1,0 +1,30 @@
+\subsection{Checks for the acceleration experiment}
+
+\paragraph{Response sensitivity.}
+The program \texttt{gain.py} takes $r_i=12/(12+i)$, $b=1/6$ and $\tau=0$. Drop period zero, where $u_0=1$. For $F(r)=r^\gamma$ and $C=1+1/\gamma$ we have $P_i=Cr_i$ and, for nonnegative prices,
+\[
+ \psi^*(p)=
+ \begin{cases}
+ (p/C)^{\gamma+1}/\gamma,&0\le p\le C,\\
+ p-1,&p>C .
+ \end{cases}
+\]
+The indicator of a positive gain is $\max_{i\ge2}\{b r_i^{\gamma+1}-(\gamma+1)(r_{i-1}-r_i)\}>0$. The table varies the response while holding the reward rule fixed.
+
+\paragraph{Checking both sides.}
+After 60 outer bisections in $\sqrt e$, the backward test identifies an interval $i,\ldots,j$ where the lower endpoint at $j$ forces the upper endpoint at $i$. At 55 decimal digits, solve $A_i(H_b^{j-i}(p))=A_j(p)$ for $p\le P_j$ on the branch with $H_b^{j-i}(p)\ge P_i$, where the superscript denotes composition. Use the resulting loss as a trial tolerance and check all dates again. The six positive cases in increasing order of $\gamma$ use $(2,47),(1,47),(1,47),(4,47),(18,47),(39,47)$ on the original calendar.
+
+On the binding interval choose rival controls maximizing $p_k z-\psi(z)$, with $p_j=p$ and $p_{k-1}=H_b(p_k)$. Elsewhere match the reference. Set reference opportunities to $10^{-4}$ at $i$ and $10^{-32}$ at other dates except $j$. At $j$ set the mass to $(1+b\widetilde u_j)\Delta_j/(u_j-\widetilde u_j)$ to close the lead. For all seven rows of Table~5, $u_{\min}\ge12/59$, so Lemma~\ref{lem:real} applies for $0<Y<12/73$. Rescale the intercepts to give $Y=.10$ and use $\kappa=.6$. The code checks the cap, path order and terminal volumes. The gap between each computed dual value and the normalized gain is below $10^{-27}$. These are high-precision numerical checks without interval arithmetic.
+
+\paragraph{Independent optimization.}
+With NumPy seed 7210, draw 60 grids of 2 to 9 dates. Sort independent uniform rewards on $[.1,.99]$ in descending order. Draw $\gamma$ on $[.5,2]$ and $b$ on $[.01,1.5]$ uniformly. With equal probabilities set $\tau=0$ or draw it uniformly on $[0,.16]$. SLSQP solves~\eqref{eq:flows} directly with $a_i\ge10^{-8}$ for numerical stability, starting at equal flows and zero lead. All solves reported success and agreed with the dual within $10^{-6}$. The tests include the two-date case $r_i=1/2$, $b=\gamma=1$, $\tau=0$, where balancing the two losses gives $(5-2\sqrt6)^2/2$.
+
+\paragraph{Local coefficient.}
+For $\gamma=1$, only the last date binds at $b_*=59/348$. With $\delta=b-b_*>0$, the predicted limit of $R_b(0)/\delta^2$ is $0.0005039212363$. At $\delta=10^{-4}$ the ratio is $0.00115622$. At $10^{-6}$ and $10^{-10}$ it is $0.0005039211364$ and $0.0005039212363$. The code checks the entire chain at 65 decimal digits with interval endpoints $2u_i\pm2\sqrt{u_i e}$ in this regime. The approximation is local.
+
+\paragraph{Crossing paths.}
+For the monthly depletion example use $r_0=1$ and compute backward for $i=46,\ldots,1$ by
+\[
+ r_i=r_{i+1}+r_{i+1}^2/12+.025\,\mathbf 1_{\{i=40\}}.
+\]
+Fit $r_{47}\simeq .187666389$ to the hyperbola's final volume. Both rules satisfy Proposition 2 at $b=1/6$. The alternative settles $35.2585\%$ and $49.7727\%$ by months 12 and 24, compared with $35.3929\%$ and $49.6899\%$ for the hyperbola. A shorter mean time can therefore accompany slower early progress.

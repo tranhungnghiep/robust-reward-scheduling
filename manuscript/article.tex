@@ -1,0 +1,62 @@
+\usepackage{amsmath,amsthm,amssymb,booktabs,tabularx,graphicx,microtype,xcolor,xurl,colortbl,needspace,hyperref}
+\definecolor{sea}{HTML}{006E68}
+\definecolor{navy}{HTML}{173F68}
+\hypersetup{colorlinks,allcolors=navy,pdfauthor={Hung-Nghiep Tran},pdftitle={Robust Reward Scheduling under Endogenous Participation: Hyperbolic Sharing and an Application to Bitcoin}}
+\makeatletter
+\let\ps@pprintTitle\ps@plain
+\let\paragraph\elsparagraph
+\if@twocolumn
+\newcommand{\titlebreak}{\linebreak[2]\space}
+\else
+\newcommand{\titlebreak}{\space}
+\fi
+\makeatother
+\setlength{\emergencystretch}{1.6em}
+\urlstyle{same}
+\renewcommand{\topfraction}{.9}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\floatpagefraction}{.72}
+\newtheorem{theorem}{Theorem}
+\newtheorem{cor}{Corollary}
+\newtheorem{prop}{Proposition}
+\newcommand{\insight}[2]{\par\smallskip\noindent\begingroup\setlength{\fboxsep}{6pt}\colorbox{sea!6}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\raggedright\textbf{\color{sea}#1}\enspace #2}}\endgroup\par\smallskip}
+\begin{document}
+\begin{frontmatter}
+\title{Robust Reward Scheduling under Endogenous Participation:\titlebreak{}Hyperbolic Sharing and an Application to Bitcoin}
+\author[uit,vnu]{Hung-Nghiep Tran}
+\ead{nghiepth@uit.edu.vn}
+\address[uit]{University of Information Technology, Ho Chi Minh City, Vietnam}
+\address[vnu]{Vietnam National University, Ho Chi Minh City, Vietnam}
+\begin{abstract}
+A reward schedule divides each settlement between the claimant and a common reserve. Higher early rewards can accelerate settlement, which may attract participants or deplete future opportunities. Classical pricing models derive schedules from a specified demand law. We study the inverse problem of determining how much participation feedback a given schedule can tolerate. Below a sharp threshold, any rival schedule that pulls ahead in cumulative settlement without ever falling behind must deposit less at equal final volume. With linear participation in continuous time, hyperbolic sharing uniquely maximizes this threshold for fixed reward endpoints and immediate decline from full payment. Its reserve-to-claimant ratio increases linearly. A pooling algorithm maximizes nominal deposits among robust schedules meeting settlement targets. A convex program yields a sharp bound on a faster rival's gain per unit settled. On a fixed grid, this bound grows quadratically just beyond the threshold. In a four-year depletion example with full initial payment and a common feedback bound, the hyperbola retains 97.93\% of optimal deposits at 63.17\% settlement but only 83.29\% when refitted to settle half the pool. These results quantify the cost of simplicity and help designers evaluate rules for funding miners from legacy Bitcoin claims.
+\end{abstract}
+\begin{keyword}
+Reward scheduling \sep robust efficiency \sep revenue sharing \sep dynamic pricing \sep Bitcoin \sep post-quantum migration
+\end{keyword}
+\end{frontmatter}
+\raggedbottom
+\typeout{Body baseline: \the\baselineskip}
+\input{introduction}
+\input{overview}
+\input{prior}
+\input{mechanism}
+\input{continuous}
+\input{discrete}
+\input{evaluation}
+\input{gain}
+\input{sensitivity}
+\input{bitcoin}
+\input{closing}
+\section*{CRediT authorship contribution statement}
+\textbf{Hung-Nghiep Tran.} Conceptualization, Methodology, Formal analysis, Investigation, Software, Data curation, Validation, Visualization, Resources, Project administration, Supervision, Writing (original draft), Writing (review and editing).
+\section*{Funding}
+The author received no specific grant for this work.
+\section*{Computational methods and data availability}
+The \href{https://github.com/tranhungnghiep/robust-reward-scheduling}{replication package} includes code, tests, numerical results, and the 96 monthly observations used in the replay \citep{flows}. An optional script verifies the observations against the source. The author used ChatGPT and Codex (OpenAI, including GPT-6.3 Astra, GPT-6 Astra, and GPT-5.6 Sol) to help implement and test the optimization, simulation, and plotting code.
+\section*{Declaration of generative AI use}
+The author developed the original ideas and directed the research. OpenAI’s ChatGPT and Codex assisted with literature searches, mathematical derivations, numerical analysis, figure preparation, and drafting and editing the English text. The author reviewed and revised the work throughout its development and takes full responsibility for the article.
+\raggedbottom
+\ifdefined\reviewcopy\else\setlength{\bibsep}{1pt}\fi
+\bibliographystyle{elsarticle-num-names}
+\bibliography{sources}
+\end{document}

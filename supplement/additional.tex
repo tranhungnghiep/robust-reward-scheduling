@@ -1,0 +1,40 @@
+\section{Additional proofs and implementation details}
+
+\subsection{Necessity in Proposition 2}
+Suppose $P_{i-1}-P_i<bL_i$ with $u_{i-1}<1$. Necessarily $0<u_i\le u_{i-1}<1$. Set
+\[
+ M(x)=\min\{a+bx,(1-x)/2\}
+\]
+at all dates. Both branches preserve strict state order under the transition and satisfy the upper slope bound. For sufficiently small $a>0$, $X_k\le a\sum_{j<k}(1+b)^j$ keeps the whole reference on the affine branch. Raise just $X_i$ by $\epsilon>0$, recomputing the two affected controls as flow divided by opportunity mass. Both remain interior and change by $O(\epsilon)$. Their tangent remainders are $o(\epsilon)$. The payment identity in Proposition 2 gives
+\[
+ \widetilde Q-Q=(P_{i-1}-P_i-bL_i)\epsilon+o(\epsilon)<0
+\]
+for sufficiently small $\epsilon$. Funding rises at the same terminal volume.
+
+\input{gainproof}
+\input{gainchecks}
+\subsection{Direct comparison for Algorithm 1}
+From each binding mark $a$, take the largest required level $v_{aj}$ over later marks and continue to the last maximizer $j$. On feasible instances this level is finite, meets all intervening marks and reaches $Y_j$ exactly. Propagating that same profile from $Y_j$ still meets all subsequent marks. Hence successive chosen levels cannot increase. The crossing argument in Theorem 3 establishes path minimality. At most $K+(K-1)+\cdots+1$ scalar solves are needed. Both implementations use the same profile model. S4 gives a separate optimization in the rewards.
+
+\paragraph{A limitation of additive coordinates.}
+For $M(x)=(p+qx)(1-x)$, write $T_v(x)=x+vM(x)$. Direct expansion gives
+\[
+T_v(T_u(x))-T_u(T_v(x))=quv(v-u)M(x)^2.
+\]
+For $q>0$ and distinct positive controls these transitions fail to commute in the interior. Thus no common injective change of state converts every transition to a translation $z(T_u(x))=z(x)+g(u)$. Pooling relies only on order preservation here.
+
+\subsection{Timing of payments on a fixed history}
+Fix flows $x_i$, declining shares $r_i$ and their value-weighted average $q$. Write $B_i$ for opening balance, $D_i$ for deposits, $\eta_i$ for the release fraction and $m_i$ for the payment out of that balance.
+\begin{proof}
+The weighted mean claimant share in any positive-volume prefix is at least $q$. Thus the cumulative deposit advantage of the constant rule is $\sum_{i<k}x_i(r_i-q)\ge0$. For a constant release fraction $\eta$, cumulative credits through period $k-1$ are
+\[
+ \sum_{j=0}^{k-1}m_j=\sum_{i=0}^{k-2}[1-(1-\eta)^{k-1-i}]D_i.
+\]
+These weights decrease with $i$ and the current deposit is unavailable. Summation by parts preserves the ordering.
+
+With flexible release, a nonnegative payment stream is feasible exactly when
+\begin{equation}\label{eq:cash}
+ \sum_{i=0}^k m_i\ \le\ \sum_{i<k} D_i\qquad\text{for every }k.
+\end{equation}
+The right side excludes the current deposit. The inequalities ensure $m_k\le B_k$, so choose $\eta_k=m_k/B_k$ when $B_k>0$ and zero otherwise. The prefix advantage transfers all these inequalities to the constant rule.
+\end{proof}

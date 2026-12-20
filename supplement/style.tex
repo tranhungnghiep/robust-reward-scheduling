@@ -1,0 +1,38 @@
+\usepackage[letterpaper,top=.88in,bottom=.85in,left=.73in,right=.73in,columnsep=.26in,headheight=13pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,graphicx,booktabs,tabularx}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xcolor,xurl,caption,fancyhdr,flushend}
+\definecolor{navy}{HTML}{163E62}
+\definecolor{sea}{HTML}{006E68}
+\usepackage[colorlinks,allcolors=navy,pdftitle={Robust Reward Scheduling: Supplementary Material}]{hyperref}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries\color{navy}}{\thesection.}{.45em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{.45em}{}
+\titlespacing*{\section}{0pt}{10pt plus 2pt minus 2pt}{4pt}
+\titlespacing*{\subsection}{0pt}{7pt plus 1pt}{3pt}
+\titlespacing*{\paragraph}{0pt}{5pt plus 1pt}{.5em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\textsc{Robust Reward Scheduling}}
+\fancyhead[R]{\footnotesize\color{navy}Recovery and miner funding \quad / \quad Research draft}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\captionsetup{font=small,labelfont={bf,color=navy},skip=5pt}
+\setlength\bibsep{1.5pt}
+\renewcommand{\bibfont}{\small}
+\urlstyle{same}
+\setlength{\emergencystretch}{1.45em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{prop}{Proposition}
+\newcommand{\E}{\mathbb E}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\pos}[1]{[#1]_+}
+\DeclareMathOperator{\Cov}{Cov}
+\raggedbottom
+
+\usepackage{colortbl}
+\newcommand{\insight}[2]{\par\smallskip\noindent\begingroup\setlength{\fboxsep}{6pt}\colorbox{sea!7}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\raggedright\textbf{\color{sea}#1}\enspace #2}}\endgroup\par\smallskip}
+\newcommand{\refsfile}{\bibliographystyle{unsrtnat}\bibliography{sources}}

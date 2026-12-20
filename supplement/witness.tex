@@ -1,0 +1,9 @@
+\subsection{Testing the threshold}
+
+Take $F(r)=r$, $H=48$ months and $r_H(t)=12/(12+t)$. Its radius is $1/6$ per month. Write $A(t)=12\log(1+t/12)$ for integrated participation. In the affine environment of Theorem 1, set $Y=.5$ and vary the slope $\beta$, recalibrating its intercept each time. Generate a rival by differentiating
+\[
+ \widetilde A(t)=A(t)+\epsilon\sin^2(\pi t/H).
+\]
+For $\epsilon=.15$ months, the perturbation to the reward slope is bounded by $2\epsilon\pi^2/H^2<12/(12+H)^2$. Thus both schedules decrease, start and finish at identical shares, and settle half the pool. The rival leads at every interior time. Integrating the flows independently as an initial value problem reproduces the analytic state and quadrature results within $10^{-10}$.
+
+At the threshold, the hyperbola collects $33.3333\%$ and the rival $33.3251\%$. With slope $.20$, the rival leads by $0.46$ percentage points at month 24 and collects $34.3605\%$ against $34.3289\%$. The benefit can be small. At $.17$ this particular advance still loses funding, but reducing $\epsilon$ to $.0001$ months reverses the sign. The payment decomposition in Theorem 1 explains this reversal. A first-order gain can be outweighed by the second-order payment cost of a larger advance.

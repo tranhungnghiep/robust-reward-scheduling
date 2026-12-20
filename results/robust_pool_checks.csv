@@ -1,0 +1,3 @@
+experiment,seed,instances,infeasible_singleton,initial_full,compared_paths,max_level_reward_disagreement,max_constraint_error,max_path_excess,max_funding_shortfall,max_solve_ratio
+random,334521,2400,1863,962,2136,0.0,1.887379141862766e-15,9.992007221626409e-16,4.83554168928535e-17,1.0
+grid,,780,128,114,780,0.0,2.220446049250313e-16,2.220446049250313e-16,8.326672684688674e-17,1.0

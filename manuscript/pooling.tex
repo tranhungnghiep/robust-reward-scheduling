@@ -1,0 +1,32 @@
+\paragraph{Block pooling.}
+If the right block requires a higher level, simply joining the two profiles can violate the backward inequality. The two intervals can instead share a profile, allowing some settlement to occur ahead of the intermediate target. We implement this idea with a stack. Let $\mathrm{Fit}(a,j)$ return the block $(a,j,v_{aj})$ and write $L,R$ for the last two blocks in left-to-right order.
+
+\par\smallskip\noindent
+\begin{minipage}{\linewidth}
+\hrule\smallskip
+\small\raggedright
+\textbf{Algorithm 1. Robust reward scheduling}\\
+\textbf{Input} \enspace Nominal transitions, $G$ and marks $(k_j,Y_j)_{j=0}^K$\\
+$S\gets$ empty stack\\
+\textbf{for} $j=1,\ldots,K$ \textbf{do}\\
+\hspace*{1em}push $\mathrm{Fit}(j-1,j)$ onto $S$\\
+\hspace*{1em}\textbf{while} $|S|\ge2$ and $v_L\le v_R$ \textbf{do}\\
+\hspace*{2em}pop $R=(c,j,v_R)$ and then $L=(a,c,v_L)$\\
+\hspace*{2em}push $\mathrm{Fit}(a,j)$ onto $S$\\
+\hspace*{1em}\textbf{if} the top level is infinite \textbf{then return} infeasible\\
+\textbf{for each} $(a,j,v)$ in $S$ \textbf{do}\\
+\hspace*{1em}set $r_i=F^{-1}(f_i(v))$ for $k_a\le i< k_j$\\
+\textbf{return} $(r_0,\ldots,r_{n-1})$\par
+\smallskip\hrule
+\end{minipage}
+\par\smallskip
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=.97\textwidth]{figures/pooling.pdf}
+\caption{\textbf{Why four target dates require only two blocks.}
+For $M_i(x)=.05(1-x)$, $F(r)=r$ and $b=1/6$, require settlement of at least 23, 36 and 44\% at months 12, 24 and 36 and exactly 50\% at month 48. The opening reward is free. (A) Each upper box gives the profile level fitted between consecutive targets. Levels use a common horizon, so the two increases require merges. Refitting each pair yields decreasing levels. (B) Each point is cumulative settlement minus its target, in percentage points of opening value. The terminal-only optimum misses all three interim targets. Pooling meets the bounds at months 24 and 48 exactly and exceeds the other two.}
+\label{fig:pooling}
+\end{figure*}
+
+In Fig.~\ref{fig:pooling}, the first year's level $.17426$ is below the second's $.17524$. A single level $.17458$ for the first two years reaches $36\%$ at month 24 and $23.093\%$ at month 12. The level indexes a profile. Actual rewards decline within each block.

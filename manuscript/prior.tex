@@ -1,0 +1,20 @@
+\section{Background and related work}\label{sec:prior}
+
+\subsection{Legacy claims and miner funding}
+A Bitcoin unspent transaction output (UTXO) specifies the conditions for spending its value. Introducing new spending conditions and restricting old ones are separate decisions \citep{upgrade,optech435}. Draft Bitcoin Improvement Proposal (BIP)~361 discusses a rescue procedure and identifies pay-to-public-key (P2PK) outputs as a possible case for separate treatment \citep{bip361}. Evidence of prior control could give some owners a stronger claim \citep{bulkeley}. Inactivity alone does not establish abandonment \citep{dormancy2026}.
+
+Table~\ref{tab:prior} separates limits on the volume redeemed from rules for dividing that volume. Hourglass restricts outflow \citep{hourglass}. Other proposals assign part of redeemed value to miners \citep{ivgi,armchair} or reduce the claimant's allowance after grace \citep{decay,optech430}. The closest operational comparison is Proof-of-Work Restricted Legacy Redemption (PWLR) \citep{pwlr,pwlrlist}. Its December revision caps the claimant's allowance including fees at one quarter and releases a fraction of the reserve each block. We study how the split should change over time. A constant share fitted to match a settlement target in our experiments generally differs from PWLR's ceiling.
+
+\subsection{Dynamic pricing and robust efficiency}
+Posted rewards connect the probability of acceptance to the expected payment for a task \citep{posted,gao}. Adoption models explain how early participation can justify larger initial subsidies \citep{kalishSubsidy,bassPricing,networkPricing}. In particular, Kalish \citep[Eq.~(10) and Theorem~2]{kalish1983} studies a price $z$ with separable demand $\dot X=m(X)g(z)$. With zero discounting, price $z=1-r$ and $g(z)=1-z$, the interior pricing condition reads
+\[
+ -2\dot r=m'(X)r^2 .
+\]
+A constant positive marginal effect therefore gives a hyperbola. This classical relation suggests asking the inverse question. Given a schedule, how much feedback can it tolerate when the designer knows only an upper bound on that effect?
+
+Robust pricing models allow demand parameters to vary within bounds \citep{adidaPerakis} or constrain changes in the demand law by relative entropy \citep{limShanthikumar} or other means \citep{zhuSun}. \citet{ahnDependent} study state-dependent demand with limited repricing. We adapt scenario-wise Pareto efficiency \citep{robustEfficiency,robustLinear,goberna,zamani}. In each environment, faster rivals must deposit less at equal volume under the same law. Theorem~\ref{th:radius} gives an exact test across time-varying laws.
+
+\subsection{Computing the two comparisons}
+Cumulative constraints occur in transmission scheduling \citep{zafer} and separable convex allocation \citep{padakandla,vidal}. Adjacent pooling exploits an averaging property of fitted blocks \citep{bestchain,genpava}. Our period cost for linear participation is $x_i^2/M_i(X_i)$, where $x_i$ is current flow and $X_i$ sums prior flows. In the diffusion model the transitions need not commute, ruling out a common transformation to translations (Supplement S2). We derive block averaging and path minimality from the order of the transitions. Comparing two schedules on the same grid complements error estimates for discretized control problems \citep{bonnans,karlsson}.
+
+As in performance estimation \citep{pep}, interpolation reduces optimization over functions to a finite problem. We construct a single law per date supporting both paths. A backward interval test related to uniform isotonic regression \citep{stoutmax} computes the sharp bound. To our knowledge, prior work on legacy claims gives neither a feedback threshold for sharing schedules nor a bound on a faster rival's gain beyond it.

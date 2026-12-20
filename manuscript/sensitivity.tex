@@ -1,0 +1,26 @@
+\subsection{When the participation response differs}\label{sec:response}
+
+Table~\ref{tab:gain} varies $\gamma$ in $F(r)=r^\gamma$ at $r_i=12/(12+i)$ and $b=1/6$. Corollary~\ref{cor:quadratic} varies $b$ at fixed $\gamma$, so its rate does not describe movement down this table.
+
+\begin{table}[!tbp]
+\centering\renewcommand{\baselinestretch}{1}\small
+\caption{Monthly hyperbolic sharing. $c_b$ bounds extra funding per month of mean acceleration and $R_b(0)$ bounds total gain, both in basis points of settled value ($0.01\%$ each). The supremum may require a sequence of environments.}
+\label{tab:gain}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrr@{}}
+\toprule
+Response $\gamma$ & $10^4 c_b$ per month & $10^4 R_b(0)$\\
+\midrule
+1.00&0&0\\
+.99&0.272&0.000049\\
+.98&1.843&0.041736\\
+.95&10.809&1.963345\\
+.90&37.323&14.437959\\
+.80&121.788&75.005507\\
+.50&670.853&529.248632\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\insight{Failure of the test has a measurable cost.}{At $\gamma=.95$ a faster rule can deposit at most $1.97$ extra basis points of settled value. At $\gamma=.50$ the advantage can approach $5.29\%$.}
+
+All seven bounds on $R_b(0)$ remain sharp when both schedules must settle exactly $10\%$ of the pool (Supplement S2.3, Lemma~S1).

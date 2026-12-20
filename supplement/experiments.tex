@@ -1,0 +1,54 @@
+\section{Reproducing the feedback and funding comparisons}\label{sec:rep}
+This section specifies the experiments with uncertain feedback in the main paper. All model amounts are fractions of initial face value. The code multiplies by 100 for percentage plots. The entries in the historical CSV files use BTC.
+
+\input{witness}
+\subsection{Continuous calculation}
+For $T=12$, $H=48$ and $Y=.5$, put $A_0=T\log(1+H/T)$. For every slope $\beta\in\{.08,.12,1/6,.17,.20,.30\}$ set $a=\beta Y/(\exp(\beta A_0)-1)$. For $e\in\{0,.0001,.15\}$ use
+\[
+ A_e(t)=T\log(1+t/T)+e\sin^2(\pi t/H).
+\]
+Compute $X(t)=a(\exp(\beta A_e(t))-1)/\beta$ and integrate $(1-\dot A_e)\dot A_e(a+\beta X)$ by quadrature. Independently integrate the coupled state and deposit equations using adaptive Runge--Kutta integration with relative tolerance $2\times10^{-13}$ and absolute tolerance $2\times10^{-15}$. Compare the states at months 24 and 48 and total deposits. See \texttt{radius\_witness.csv}.
+
+For the nominal frontier set $a=(\log 2)/A_0$ and $M=a(1-X)$. We write $d=1+c/2$ in the linear-response form of the continuous optimum, so $r=1/\max(1,d+\beta t/2)$. For $\beta>0$, let $s$ be $2(1-d)/\beta$ truncated to $[0,t]$. The integral equals $t$ if $s=t$. Otherwise
+\[
+ \int_0^t r(v)\,dv=s+\frac2\beta\log\frac{d+\beta t/2}{d+\beta s/2}.
+\]
+Set the integral at $H$ to $A_0$ and solve for $d$ by Brent's method. For zero feedback use the constant $A_0/H$. The nominal state is one minus the exponential of $-a$ times this integral. Integrate deposits on either side of the full-payment cutoff. See \texttt{radius\_frontier.csv}. The grid calculation in \texttt{radius\_grid.csv} uses the stable update $r_i=2r_{i-1}/(1+\sqrt{1+4hr_{i-1}/T})$. At a step of one month the maximum absolute reward discrepancy over four years is $.01451$. At $1/4320$ month it is below $3.6\times10^{-6}$. These comparisons keep the initial share and the slope parameter fixed.
+
+\subsection{Block pooling with a positive bound}
+The implementation in \texttt{robust\_pool.py} parametrizes a profile by its terminal reward. The participation parameter in the theorem is this reward raised to $\gamma$. For each block, propagate the state from its left target. Solve for the terminal parameter of the profile by Brent's method, checking whether the full profile can meet the right target. For a flat root interval at full payment the code bisects for the smallest saturating parameter. It treats shortfalls below $2\times10^{-14}$ at full payment as numerical error. Both the stack and the all-endpoints method use this block solver. In the latter, from a binding date take the largest required level across all later marks, use the profile up to the last maximizer and repeat. We report the number of block solves, excluding internal root iterations.
+
+\paragraph{Checks against the direct scan.}
+Of the 2,400 random instances, 1,863 contained a locally infeasible interval and 962 reached full initial payment. Some instances required $2K-1$ stack solves. We found no violation of path minimality or funding optimality above $10^{-10}$ in 2,136 feasible random comparisons and 780 grid comparisons. The annual example uses \texttt{pooling\_figure.py}. It exports the local levels, pooled levels and path comparisons in \texttt{pooling\_example.csv}.
+
+\paragraph{Random paths.}
+With Python random seed 334521, sample $n$ uniformly from 3 through 16, $\gamma$ uniformly from $\{.5,1,2\}$ and $b$ from the list $(0,0,.05,.2,.5,.85)$. Independently draw $p_i$ uniformly on $[.005,.45]$ and $q_i$ conditionally uniformly on $[0,\min(.88-p_i,b+p_i)]$. Then $M_i=(p_i+q_iX)(1-X)$ obeys the slope bound and strict state order. Include each interim check with probability $.7$. At each selected date including the horizon, multiply full-reward progress by a uniform $[0,1]$ variate with probability $.75$. Otherwise multiply by $.85$, replaced by one on every fifth instance starting with the first. Take the running maximum. This produces lower bounds and a feasible terminal target.
+
+Independently generate three sets of decreasing profile parameters per instance by sorting uniform variates and multiplying by a common scale, clipping at one. Each date uses that date's value of its selected profile. Solve for the scale matching terminal volume. Keep only competitors meeting the progress targets within $10^{-10}$. These challengers need not be optimal. The tests compare paths, payments, profile inequalities and the direct solution.
+
+\paragraph{Small grid.}
+For $n=4,5$, $b=0,.2,.6$ and $\gamma=.5,1,2$, use $p_i=.10+.02(i\bmod3)$ and $q_i=.095+b(i\bmod3)/2$. Enumerate nonincreasing rewards on $\{.2,.4,.6,.8,1\}$ satisfying the discrete robustness condition. For each sequence, retain its exact terminal amount and require 89\% of its progress at dates $1,\lfloor n/2\rfloor,n-1$. The optimum is free to use intermediate reward values. The files \texttt{robust\_pool\_checks.csv} and \texttt{robust\_pool\_frontier.csv} give verification summaries and the monthly funding calculations.
+
+\subsection{Repeated offers}
+Suppose in each period a remaining unit has an opportunity with probability $a_i\in(0,1)$, independent of cost. On first contact a candidate draws a fixed cost. On each subsequent contact a new independent candidate appears with probability $\rho$, otherwise the previously unsuccessful candidate returns. With a declining reward, a rejected offer cannot become profitable for the same candidate. A profitable opportunity is accepted at once if waiting cannot lower the cost, increase the reward or confer another advantage. Break indifference in favor of acting. The mass never contacted before $i$ is $h_i=\prod_{j<i}(1-a_j)$. Consequently,
+\begin{equation}\label{eq:persistent}
+ M_i(X)=a_i\{h_i+\rho(1-X-h_i)\}.
+\end{equation}
+This ranges from a single persistent candidate ($\rho=0$) to fresh draws ($\rho=1$). On reachable states $X\le1-h_i$, the slope is $-a_i\rho$. Extend the law by $a_i(1-X)$ above that interval. This behavioral derivation applies to nonincreasing offers. A rising offer could reactivate past candidates. For a theorem allowing arbitrary competitors, the reduced-form opportunity law remains fixed across competitors. Its behavioral interpretation under persistent costs therefore supports the comparison within declining schedules only.
+
+\subsection{Three-rule comparison}
+For $M=(p+qX)(1-X)$ and $F(r)=r^\gamma$ in discrete time the counting grid uses
+\begin{align*}
+p&\in\{.0001,.0005,.001,.002,.005,.01,.02,.05\},\\
+q&\in\{0,.025,.05,.075,.10,.125,.15,.175,\\
+ &\hspace{2em}.20,.25,.30,.35,.40,.45,.50\},\\
+\gamma&\in\{.5,1,2\},\qquad Y\in\{.25,.50,.75\}.
+\end{align*}
+Use $i=0,\ldots,47$. With $v$ the reward at $i=1$, the three schedules are $v$, $v/[v+i(1-v)]$ and $v^i$, with both declining rules starting at one. The limit at $v=0$ for either declining rule consists of one full payment followed by zeros. All targets exceed the first period's maximum. Exclude targets above full-reward settlement. Fit each remaining target by bisection in $v$. The largest absolute terminal discrepancy is below $10^{-12}$. We declare a tie if the two largest deposits differ by at most $10^{-12}$ of opening value. No counting-grid comparison ties.
+
+For $\gamma=.5,1,2$ in order, the counts of constant, hyperbolic and exponential wins are $(146,86,56)$, $(142,82,64)$ and $(132,84,72)$. The complete table is \texttt{feedback\_grid.csv}. For the separate replacement experiment with $\rho=0,.5,1$, see \texttt{feedback\_persistent.csv}. All three schedules satisfy the nonincreasing condition used to derive that opportunity model.
+
+Of 1,080 cases, 216 are infeasible at full payment. Across the other 864 cases the constant collects the most in 420, the hyperbola in 252 and the exponential in 192. In 430 cases the two highest deposits differ by at most one percentage point. Counts describe this grid and carry no probability interpretation.
+
+\subsection{Timing experiment}
+\input{replay}

@@ -1,0 +1,22 @@
+\section{Introduction}
+
+A protocol can encourage early settlement by paying claimants a larger share today. The immediate cost is a smaller deposit into a common reserve. The longer-run effect depends on how today's settlements change tomorrow's opportunities. Early participants may attract others through word of mouth. Each completed claim also reduces the stock still available. A designer who must announce a reward schedule in advance may know little about the balance of these effects.
+
+Consider two schedules that face the same opportunity law and settle the same total value by a deadline. One has settled at least as much by every date and strictly more by some date. Any weighting that assigns earlier dates at least as much importance as later dates ranks this schedule at least as highly on timing. If the faster schedule also deposits at least as much, it improves on the other without requiring a judgment about how much speed is worth. We ask \emph{which sharing rule can exclude such improvements over the widest range of participation feedback?}
+
+Bitcoin's proposed post-quantum migration illustrates the stakes \citep{upgrade,bip361}. After a grace period and any stronger recovery procedures, some legacy outputs may have several possible claimants whose signatures give no way to identify the prior owner. A freeze can exclude returning owners. Unrestricted redemption can award the full value to another signer. For the residual claims a community elects to honor, a third option is to divide redeemed value between the signer and a reserve for future miners. Existing proposals include a declining entitlement \citep{decay} and a fixed claimant ceiling of one quarter \citep{pwlr}. A higher deduction on each claim can leave the reserve with less if too few claims settle.
+
+\paragraph{One additional reserve share per period.}
+Keep the claimant's share count at one and increase the reserve's count in proportion to elapsed time. After $k$ periods the claimant receives $1/(k+1)$ of the value. The claimant loses half the initial allowance over the first period but retains a positive share at every finite date (Fig.~\ref{fig:mechanism}).
+
+Why should equal increments protect the schedule? When participation is proportional to the reward, the weakest interval is the one where the reserve-to-claimant ratio increases most slowly. A rival can concentrate its lead there and exploit the extra opportunities created by early settlement. Once rewards start falling, a steeper increase elsewhere offers no protection in that interval. With the end of full payment and the final share fixed, spreading the increase evenly gives the strongest guarantee.
+
+\paragraph{Contributions.}
+We establish the design principle and quantify two costs of using it.
+\begin{enumerate}
+\item \textbf{A sharp feedback threshold.} We characterize exactly when every acceleration costs funding across a class of time-varying opportunity laws. With linear participation and immediate decline from full payment, hyperbolic sharing uniquely maximizes feedback tolerance in continuous time. The result holds both at a fixed final reward and at a fixed settlement target in a nominal environment. A change of variable extends the characterization to nonlinear responses.
+\item \textbf{The cost of a simple schedule.} For $K$ settlement targets, our pooling algorithm uses at most $2K-1$ scalar block solves. Even when state transitions do not commute, it finds the pointwise least cumulative path among robust schedules meeting the targets and thus maximizes nominal deposits. At the continuous threshold, the sampled hyperbola's funding gap per unit settled vanishes uniformly as the grid is refined.
+\item \textbf{The cost of underestimating feedback.} We characterize which pairs of settlement paths a common opportunity law can generate up to scaling and limits. The resulting convex dual gives the exact supremum of a faster rival's funding gain per unit settled across environments. On a fixed grid this gain grows quadratically just beyond the schedule's threshold.
+\end{enumerate}
+
+Both comparisons hold final volume fixed. Pooling asks how much more the reserve could collect if settlement may temporarily fall behind. The gain bound asks how much more it could collect if settlement must keep pace throughout.

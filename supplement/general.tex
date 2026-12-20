@@ -1,0 +1,161 @@
+\newcommand{\fundgap}{\mathcal G}
+\newcommand{\diffop}{\mathrm d}
+\newcommand{\ubarpart}{\bar u}
+\newcommand{\rbarpart}{\bar r}
+\newcommand{\wbar}{\bar w}
+\newcommand{\xbarpart}{\bar X}
+\section{Funding gaps for general responses}
+We prove a generalization of Proposition 3, followed by the asymptotic expansion used in the article. Use the assumptions of Sections 3 to 5 of the article. In periods $i=0,\ldots,n-1$ write
+\[
+ X_0=0,\quad X_{i+1}=X_i+M_i(X_i)u_i,\quad
+ x_i=X_{i+1}-X_i,\]
+\[ D=\sum_i(1-r_i)x_i,\quad u_i=F(r_i).
+\]
+For $x<1$, $0<M_i(x)<1-x$. The transition is continuous and strictly increasing in the state. Assume $M_i(1)=0$ and $M_i(y)-M_i(x)\le b_i(y-x)$ for $y>x$. The constants $b_i$ may depend on the date. Let $\psi(u)=uF^{-1}(u)$ be strictly convex, $C^1$ on $[0,1]$, $C^2$ with positive second derivative on $(0,1]$. Define
+\[
+ P=\psi',\qquad L(u)=uP(u)-\psi(u),\]
+\[ w=\Phi(u)=\int_u^1\frac{\psi''(v)}{L(v)}\,\diffop v,\]
+\[ U=\Phi^{-1},\quad R(w)=F^{-1}(U(w)).
+\]
+A bar denotes the sampled rule $\wbar_0=0$, $\wbar_i-\wbar_{i-1}=\alpha_i>0$, $\ubarpart_i=U(\wbar_i)$, $\rbarpart_i=R(\wbar_i)$. Take $0\le b_i\le\alpha_i$ for $i\ge1$. On a uniform grid of step $h$ the matched case has $\alpha_i=b_i=\beta h$. For $F(r)=r$ and $\beta=2/T$ this gives $\rbarpart_i=T/(T+ih)$.
+
+\textbf{Benchmark.} Let $Y=\xbarpart_n$. Maximize $D$ over nonincreasing robust schedules with $X_n=Y$ in the \emph{same nominal environment}. Either allow a free first payment ($j=0$) or fix $r_0=1$ ($j=1$). Write a star for this optimum and set $w_i^*=\Phi(u_i^*)$. The funding gap is $\fundgap=D^*-\bar D=Q_{\rm bar}-Q_*$, with $Q=\sum r_i x_i$. The continuous target need not equal $Y$. Each grid matches its own terminal volume.
+
+\textbf{Date-specific requirements.} Proposition 2 gives $P_{i-1}\ge\min\{P(1),P_i+b_iL_i\}$. Its proof works index by index. In the necessity example one chooses the positive slope at the violating date and small constant rates with a decreasing tail at other dates. Theorem 3 uses only monotonicity of these backward maps, so its single-block construction also applies to date-specific bounds. With a fixed first payment apply that construction to the tail starting from the common state $X_1$. It gives the pointwise least cumulative path. Additional progress constraints that the sampled rule meets can only reduce its gap. The sharp lower rates below concern the comparison without extra checkpoints.
+
+
+\subsection{A finite-grid bound without smooth dynamics}
+Put $B=\wbar_{n-1}$, $u_B=U(B)$, $\ell(w)=L(U(w))$ and set
+\[
+ E=\sum_{i=j+1}^{n-1}\{\alpha_i-\log(1+b_i)\}.\]
+\[ C_R=\max_{[0,B]}|R'|,\quad C_U=\max_{[0,B]}|(\log U)'|.
+\]
+\begin{theorem}[General funding gap] For $n\ge 2$, under either opening convention and any interim lower targets met by the sample, the gap satisfies
+\[
+ \boxed{\quad 0\le \fundgap\le Y E
+ \left[C_R+C_U L(1)\left(\frac{1}{u_B}-1\right)\right].\quad} \tag{A}
+\]
+\end{theorem}
+For matched steps, $E\le\frac12\sum_{i>j}b_i^2\le B\max_i b_i/2$, where the maximum is over $i\ge1$. For a linear response with matched uniform steps $b_i=2h/T$, writing $\lambda=h/T$ gives $\fundgap/Y\le (1+(n-1)\lambda)(n-1-j)\lambda^2$. This conservative bound establishes the rate. The expansion below gives its leading coefficient under smooth refinement.
+
+\paragraph{Step 1. Recalibration.}
+Differentiation gives $(P\circ U)'=-\ell$ and $(\log\ell)'=-U$. Hence
+\[
+ P(\ubarpart_{i-1})-P(\ubarpart_i)=\int_{\wbar_{i-1}}^{\wbar_i}\ell(s)\,\diffop s
+ \ \ge\ \alpha_i\ell(\wbar_i).
+\]
+Thus the sampled rule is robust. On the optimal block, an unclipped step $d_i=w_i^*-w_{i-1}^*$ satisfies
+\[
+ b_i=\int_0^{d_i}\exp\!\left(\int_{w_i^*-v}^{w_i^*}U(s)\,\diffop s\right)\diffop v,
+ \]
+\[ \log(1+b_i)\le d_i\le b_i. \tag{B}
+\]
+Clipping at full payment still gives $d_i\le b_i$. If the free block starts at full payment it therefore weakly dominates the sampled rule in participation and strictly dominates somewhere, contradicting the matched target. Indeed, the integral in (B) is strictly larger than $d_i$ whenever $d_i>0$, and clipping makes it at most $b_i$. For $j=0$ strictness follows at step 1 from $d_1<\alpha_1$ if $w_0^*=0$. For $j=1$ it holds at $i=1$. No clipping occurs within the optimized block. Its rewards are positive since the required tail volume is positive and a zero terminal parameter would make the whole block zero.
+
+The difference $e_i=w_i^*-\wbar_i$ is nonincreasing for $i\ge j$. It straddles zero by strict state comparison at the common terminal volume. Hence $0\le w_i^*\le B$ and $\max |e_i|\le E$. The common opening, if fixed, has zero error.
+
+\paragraph{Step 2. Transfer to funding.}
+Write $\Delta_i=\xbarpart_i-X_i^*\ge0$. The first optimized transition has $\Delta_j=0$. Using $1-u_i^*/\ubarpart_i\le C_U E$ gives
+\[
+ \Delta_{i+1}\le(1+b_i u_i^*)\Delta_i+C_U E\,\bar x_i .
+\]
+Since $\diffop L/\diffop P=u$, equality in the backward step implies $1+b_i u_i^*\le L(u_{i-1}^*)/L(u_i^*)$ for $i>j$. Iteration yields $\Delta_i\le C_U E Y L(1)/L(u_{i-1}^*)$ for $i>j$. Summation by parts gives
+\[
+ \fundgap=\sum_i(\rbarpart_i-r_i^*)\bar x_i+\sum_{i>j}(r_{i-1}^*-r_i^*)\Delta_i .
+\]
+The first term is at most $C_R E Y$. Using $(F^{-1})'(v)=L(v)/v^2$, the sum of reward differences divided by $L(u_{i-1}^*)$ is at most $\int_{u_B}^1 v^{-2}\diffop v$. This proves (A).
+
+
+\subsection{The economic source of the gap}
+Let $s_i$ denote the secant slope of $M_i$ between $X_i^*$ and $\xbarpart_i$, setting $s_i=b_i$ when $\Delta_i=0$. Define $B_\psi(v,u)=\psi(v)-\psi(u)-P(u)(v-u)$. The payment identity in Proposition 2 applied at the optimum gives the exact decomposition
+\[
+ \begin{aligned}\fundgap&=
+ \underbrace{\sum_{i>j}(b_i-s_i)L(u_i^*)\Delta_i}_{\text{feedback slack times lead}}
+\\ &\quad+\underbrace{\sum_{i\ge j}M_i(\xbarpart_i)B_\psi(\ubarpart_i,u_i^*)}_{\text{curvature cost}}.\end{aligned} \tag{C}
+\]
+Both terms are nonnegative. Equality in the backward step eliminates the remaining coefficient. This identity uses the terminal-only optimizer. For extra binding checkpoints there are additional terms. The curvature term is $O(Y E^2)$ at bounded $B$, since $\sum M_i(\xbarpart_i)\le Y/u_B$ and $\psi''$ is bounded on $[u_B,1]$.
+
+\subsection{A sharp expansion under regular refinement}
+\begin{theorem}[Terminal-only refinement]
+Under either opening convention, impose only the terminal target after the opening. Take $nh=H$, $t_i=ih$, $b_i=\beta h$ with fixed $\beta>0$, and $\wbar_i=\beta t_i$. Assume $M_i/h=M(t_i,\cdot)+O(h)$ in $C^1$ uniformly in $i$, with $M$ twice continuously differentiable, $M_x\le\beta$, and the discrete assumptions on every grid. Assume $\psi$ is $C^3$ on $[U(\beta H),1]$. Let
+\[
+ u(t)=U(\beta t),\quad X'=m u,\quad X(0)=0,\]
+\[ m=M(t,X(t))>0,
+\; s=M_x(t,X(t)),\; k=-U'(\beta t)>0.
+\]
+Set $A(t)=\frac{\beta^2}2\int_0^t u(v)\diffop v$ and $W(t)=\exp(-\int_0^t s(v)u(v)\diffop v)$. Define
+\[
+ c=\frac{\int_0^H WmkA\,\diffop t}{\int_0^H Wmk\,\diffop t},\]
+\[ Z(t)=W(t)^{-1}\int_0^t Wmk(c-A)\,\diffop v,
+\]
+where the last integrand is evaluated at $v$. Then
+\[
+ \boxed{\fundgap_h=h\int_0^H(\beta-s(t))L(u(t)) Z(t)\,\diffop t+O(h^2).} \tag{D}
+\]
+If $s<\beta$ anywhere on the path, $\fundgap_h=\Theta(h)$. If $s=\beta$ throughout the path, $\fundgap_h=\Theta(h^2)$.
+
+\end{theorem}
+\textbf{Proof.} Taylor expansion of (B) uniformly on $[0,B]$ yields $d_i=b_i-\frac12 b_i^2 U(w_i^*)+O(h^3)$. Step 1 gives $e_i=O(h)$. Summing, $e_i=h[c_h-A(t_i)]+O(h^2)$ for $i\ge j$, with bounded $c_h=e_j/h$ since $A(t_j)=O(h)$. Thus $\ubarpart_i-u_i^*=h k(t_i)[c_h-A(t_i)]+O(h^2)$. Each state approximates $X(t_i)$ to $O(h)$ by the Euler estimate. The recursion for $\Delta_i/h$ is Euler's method for $Z'=suZ+mk(c_h-A)$, up to a uniform one-step error $O(h^2)$, starting at zero at $t_j$. For $j=1$ both policies pay in full at zero, so $\Delta_1=0$ exactly. Since $Z(h)=O(h)$, starting the scaled recursion there adds only $O(h)$ to its error. Thus the terminal condition implies $c_h=c+O(h)$ as $\int_0^H Wmk\,\diffop t>0$, and $\Delta_i=hZ(t_i)+O(h^2)$.
+
+The integrand defining $WZ$ changes sign once, from positive to negative, and has zero integral. Hence $Z>0$ in the interior. At nonzero leads, the uniform derivative estimate gives $s_i=h s(t_i)+O(h^2)$. At zero leads the choice of secant is immaterial. Hence the first sum in (C) is the Riemann sum in (D) up to $O(h^2)$, and the second sum is $O(h^2)$. If $s<\beta$ somewhere, continuity gives a positive coefficient. If $s=\beta$ throughout, the curvature term divided by $h^2$ tends to $\frac12\int_0^H m\psi''(u) k^2(c-A)^2\diffop t>0$. This proves the second-order lower bound as well.
+
+
+\subsection{Coefficients and a persistent gap}
+\paragraph{The four-year experiment.}
+Use time units of $T=12$ months, $H=4$, $\beta=2$, $h=1/(12m)$ for $m$ steps per month. Take $F(r)=r$, $a=-12\log(.95)$ and $M_i(x)=(1-e^{-ah})(1-x)$. The first payment is full. The limiting state is $X=1-z^{-a}$ with $z=1+t$. Direct integration gives
+\[
+ Z(t)=a z^{-a-1}\!\left(\log z-\frac{z-1}{4}\log5\right),
+\]
+\[ C=a(2+a)\int_1^5 z^{-a-3}\!\left(\log z-\frac{z-1}{4}\log5\right)\diffop z .
+\]
+Thus $C=0.08992271378$ in $\fundgap_h=Ch+O(h^2)$. In percentage points of opening value the leading prediction is $0.74935595/m$. This is a limit calculation, independent of the discrete solver.
+
+\paragraph{Two additional checks.}
+For $M(t,x)=.1$ over the visited states, (D) gives $C=.1[(1-5^{-2})/2-\log(5)/5]=.01581124$. At $m=480$ the computed $\fundgap_h/h$ is $.01580331$. For the binding model $M(t,x)=1/24+2x$, the limiting terminal volume is $1/2$. Here $\fundgap_h/h^2$ is $.006336$ at $m=120$ and $.006347$ at $m=480$. Both laws can be multiplied beyond $x=.6$ by $1-[(x-.6)/.4]^3$ to vanish at one with the required slope and smoothness. The discrete maps $hM$ obey the assumptions for sufficiently small $h$. For the coarsest binding grid $m=1$ use $\min\{h(1/24+2x),.8(1-x)\}$ instead. The cap lies beyond all matched states. Continuing the affine law when bracketing the root gives the same comparisons because any trajectory above $.6$ has already exceeded the target.
+
+\paragraph{Why matching the bound matters.}
+Keep the four-year hyperbola while requiring only $b_i=0$. After the first full period, the optimum is constant. Matching volume implies a limiting share $\log(5)/4$. The initial period has vanishing weight, so
+\[
+ \lim_{h\downarrow0}\fundgap_h
+ =\frac{a}{1+a}(1-5^{-1-a})-(1-5^{-a})\frac{\log5}{4}
+ =.09975996 .
+\]
+The gap remains almost ten percentage points. More generally (A) controls a smaller required bound if the accumulated mismatch $\sum_{i>j}(\alpha_i-b_i)$ vanishes. A stronger requirement can make the sampled rule infeasible. Rounding, queues and calendar-dependent responses need separate analysis.
+
+
+\subsection{A second-order correction for a linear response}
+\textbf{Purpose.} This check shows where the first-order loss comes from. It changes the sharing convention. The original hyperbola remains the simple equal-increment rule.
+
+Write $\lambda=h/T$, $b=2\lambda$ and $y=1/r$. Hold the first reward at one. For $i\ge1$ define
+\[
+ z_i=1+c+i\lambda,\qquad
+ \widehat y_i=z_i-\lambda\log\frac{z_i+2\lambda}{1+c+2\lambda},
+ \]
+\[ \widehat r_i=1/\widehat y_i .
+\]
+Choose $c\ge0$ to match exactly the terminal volume of the sampled hyperbola, with no extra checkpoints. At $c=0$ each tail reward exceeds the sampled reward, and the rewards decrease continuously and strictly to zero as $c$ increases. Strict state comparison gives a unique $c$.
+
+\paragraph{Feasibility and error.}
+For a strictly declining tail below full payment, the discrete robust condition after the first period is $y_i-y_{i-1}\ge g(y_i)$, $g(y)=\lambda y/(y+\lambda)$. The initial step from full payment is exempt. For $i\ge2$ the residual is
+\[
+ \begin{aligned}\rho_i&=\widehat y_i-\widehat y_{i-1}-g(\widehat y_i)\\
+ &=\frac{\lambda^2}{\widehat y_i+\lambda}
+ -\lambda\log\left(1+\frac{\lambda}{z_i+\lambda}\right).\end{aligned}
+\]
+Because $x/(1+x)\le\log(1+x)\le x$, this lies between zero and
+\[
+ \frac{\lambda^2(z_i-\widehat y_i+\lambda)}
+ {(\widehat y_i+\lambda)(z_i+2\lambda)}
+ \ \le\ \lambda^3[1+\log(1+H/T)] .
+\]
+The same positive increment formula, applied with a virtual $\widehat y_0=1+c$, gives $\widehat y_1>1$. Calibration forces $c\le\lambda\log(1+H/T)$ since otherwise all rewards would be below the sampled rule.
+
+The terminal-only optimum with common full first reward satisfies $y_i^*-y_{i-1}^*=g(y_i^*)$ for $i\ge2$. Set $d_i=\widehat y_i-y_i^*$. The mean-value theorem gives
+\[
+ d_{i-1}=(1-\theta_i)d_i-\rho_i,\qquad
+ 0\le \theta_i\le\lambda^2/(1+\lambda)^2.
+\]
+Matched settlement forces both signs or equality throughout the tail. Iterating forward from a nonpositive value for the positive part, and backward from a nonnegative value for the negative part, bounds $\max|d_i|$ by $\sum_i\rho_i\prod_i(1-\theta_i)^{-1}=O(\lambda^2)$ at fixed $H/T$. Both paths stay in a fixed positive reward interval at fixed $H/T$. Applying Step 2 to the corrected robust schedule with clock error $2\max|d_i|$ gives $0\le D^*-\widehat D=O(Y\lambda^2)$ uniformly over admissible dynamics. The result requires matching the target again.
+
+\paragraph{Numerical effect.}
+In the monthly experiment, the gap falls from $0.56043$ to $0.02211$ percentage points. At 12 steps per month it falls from $0.06092$ to $0.000238$. The adjustment depends on a fitted intercept and a logarithm. Its main value here is to isolate the price of keeping equal increments. A continuous feedback certificate for the original rule should not be assigned to this modified discrete rule.

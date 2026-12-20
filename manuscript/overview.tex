@@ -1,0 +1,11 @@
+\ifdefined\reviewcopy
+\begin{figure*}[p]
+\else
+\begin{figure*}[!tp]
+\fi
+\centering
+\includegraphics[width=.985\textwidth]{figures/mechanism.pdf}
+\caption{\textbf{Bitcoin Treasure Hunt.} (A) The claimant keeps the full value during grace and at activation. A claim confirmed $t$ blocks later retains $T/(T+t)$, where $T$ is the time to equal division. The remainder enters a reserve for future miners. The claimant fraction reaches the 25\% ceiling of the PWLR proposal \citep{pwlr} at $3T$ and still equals $1/11$ at $10T$. The dashed line compares allowances alone. (B) Each row divides the same value at a different date. At $kT$, one of $k+1$ equal shares goes to the claimant and $k$ go to the reserve. Tiles count shares, so their value decreases down the rows. The rule treats all valid signers alike. Unspent outputs contribute nothing. The figure is computed from the sharing rule.}
+\label{fig:mechanism}
+\end{figure*}
+\input{policytable}

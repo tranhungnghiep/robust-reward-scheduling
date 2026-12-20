@@ -1,0 +1,39 @@
+\subsection{The cost of robustness at a matched target}\label{sec:eval}
+We use a deterministic depletion model to separate the cost of protecting against feedback from the cost of implementing that protection with a simple formula. The parameters illustrate these effects. They are not estimates for Bitcoin.
+
+Take 48 monthly periods, $M_i(x)=.05(1-x)$ and $F(r)=r$. The hyperbola $r_i=12/(12+i)$ settles $63.1709\%$ of the opening pool. Its continuous threshold is $1/6$ per month. On the monthly grid its sharp threshold is slightly higher, $59/348$. Match its full first reward and final volume. Algorithm~1 maximizes nominal deposits over robust schedules, yielding $D^*(b)$. As $b$ increases, the feasible sets shrink. Hence the ratio $\bar D/D^*(b)$ can only increase weakly while the sample remains feasible and $D^*(b)>0$.
+
+\insight{A stricter requirement narrows the choice.}{At $b=1/6$, the hyperbola deposits $26.4667\%$ of opening value against an optimum of $27.0271\%$, retaining $97.93\%$. Retention rises to $98.79\%$ at the sharp monthly threshold and falls to $75.73\%$ at $b=0$. Only the benchmark changes.}
+
+An acceleration must keep pace at every date. A lower mean settlement time alone is insufficient. For example, another robust schedule at $b=1/6$ reduces mean settlement time from $13.477$ to $13.450$ months and raises deposits from $26.467\%$ to $26.605\%$. It trails the hyperbola at month 12 but leads at month 24 (Supplement S2).
+
+Adding the hyperbola's own quarter-end progress as lower bounds raises retention at $b=1/6$ to $99.98\%$ (a $0.0065$ point gap). These targets favor paths close to the sample. We therefore also test a calendar chosen independently of it.
+
+\begin{table}[!tbp]
+\centering\renewcommand{\baselinestretch}{1}\small
+\caption{Funding frontier. Final, Qtr. and Annual report maximum deposits as percentages of opening value. The first group matches the hyperbola's first reward and final volume, with Qtr. adding quarterly targets. Retained is $100\bar D/D^*(b)$ using only the first group's final target and opening reward. At $.20$ the hyperbola is infeasible. The external group uses a free opening and 50\% final settlement. Annual adds the three interim targets in Fig.~\ref{fig:pooling}.}
+\label{tab:funding}
+\setlength{\tabcolsep}{2pt}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+ &\multicolumn{3}{c}{Matched volume}&\multicolumn{2}{c}{External target}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+$b$ & Final & Qtr. & Retained & Final & Annual\\
+\midrule
+0 &34.9496&26.5433&75.73&35.6632&33.2149\\
+.08 &32.4802&26.5193&81.49&34.8478&33.1161\\
+.12 &30.3531&26.5004&87.20&34.1588&33.0361\\
+\rowcolor{sea!8}$1/6$&27.0271&26.4731&97.93&33.1014&32.8706\\
+$59/348$&26.7905&26.4713&98.79&33.0270&32.8428\\
+.20 &24.2232&24.2232&n/a&32.1685&32.1685\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{Independent progress targets.}
+In the last two columns of Table~\ref{tab:funding}, annual targets cost $2.45$ points at $b=0$. At $1/6$, pooling reduces the four intervals to two blocks (Fig.~\ref{fig:pooling}) and the cost to $0.23$ points. At $.20$ the terminal-only solution already meets all interim bounds.
+
+\paragraph{Numerical verification.}
+The stack agreed with direct block scans to $10^{-10}$ in rewards on 2,400 random and 780 grid instances. In a local numerical check, the best SLSQP solution over 48 rewards matched pooled deposits within $10^{-9}$ for all 24 cases in Table~\ref{tab:funding} and six positive-feedback cases. Supplements S3 and S4 report tests of path ordering, solver tolerances and scaling.
+
+\input{targets}
+\input{refinement}

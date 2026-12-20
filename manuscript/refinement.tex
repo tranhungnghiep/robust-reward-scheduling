@@ -1,0 +1,25 @@
+\paragraph{Selecting the feedback bound.}
+For $(p+qx)(1-x)$ the smallest nonnegative bound is $\max(0,q-p)$. Use the largest bound across plausible laws to compute the frontier. At $b=.12$ the $T=12$ rule forgoes $3.89$ points (Table~\ref{tab:funding}). At $b=.20$ it loses its class-wide guarantee but remains efficient under nominal depletion, where $b=0$ suffices. Historical input totals alone cannot identify how past settlement changes future opportunities.
+
+\subsection{Refining the reward interval}\label{sec:refinement}
+Keep the four-year horizon and set $m$ equal to the number of steps per month. Within each grid, match the first full reward and terminal volume of $\bar r_i=1/(1+i/(12m))$. Use $M_i(x)=(1-.95^{1/m})(1-x)$ to preserve monthly survival at full participation. The requirement corresponding to the continuous threshold is $b=1/(6m)$ per step. This comparison changes the resolution while holding the continuous bound fixed.
+
+\begin{table}[!tbp]
+\centering\renewcommand{\baselinestretch}{1}\small
+\caption{Funding forgone by the sampled hyperbola, in percentage points of opening value. Each gap compares policies at the same final volume on that row. The scaled column multiplies the gap at $b=1/(6m)$ by $m$. The last column relaxes the requirement to zero. The limit row follows from integration in Supplement S1.}
+\label{tab:refinement}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}
+\toprule
+$m$ & $Y_h$ (\%) & At $1/(6m)$ & Scaled & $b=0$\\
+\midrule
+1 &63.1709&0.560427&0.560427&8.4829\\
+12 &62.8902&0.060924&0.731083&9.8442\\
+120 &62.8685&0.006229&0.747505&9.9628\\
+480 &62.8667&0.001560&0.748893&9.9727\\
+\midrule
+$\infty$ &62.8661&0&0.749356&9.9760\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+At monthly resolution,~\eqref{eq:splitgap} assigns $0.547054$ points to feedback slack and $0.013373$ to curvature. Slack accounts for $97.6\%$ of the gap. As predicted, the scaled gap approaches a positive constant (Table~\ref{tab:refinement}). By contrast, if the designer requires only $b=0$, the optimizer can offer a constant tail reward. The gap then grows toward $9.976$ points. A finer grid cannot compensate for choosing a rule calibrated to a stronger guarantee than the designer requires.
