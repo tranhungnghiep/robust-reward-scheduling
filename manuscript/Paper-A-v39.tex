@@ -1,0 +1,685 @@
+\newlength{\bibsep}
+\documentclass[5p,times,twocolumn,nopreprintline,nonatbib]{elsarticle}
+\renewcommand{\dblfloatpagefraction}{.86}
+\usepackage{flushend}
+
+% article
+% elsarticle and biblatex both allocate an author counter.
+\makeatletter
+\let\c@author\relax
+\let\bibfont\relax
+\makeatother
+\usepackage[american]{babel}
+\usepackage{csquotes}
+\usepackage[backend=biber,style=apa,natbib=true]{biblatex}
+\addbibresource{references.bib}
+\setlength{\bibitemsep}{1.5pt}
+\renewcommand{\bibfont}{\small}
+\AtBeginBibliography{\raggedright}
+\usepackage{amsmath,amsthm,amssymb,booktabs,tabularx,graphicx,microtype,xcolor,xurl,colortbl,needspace,hyperref}
+\definecolor{sea}{HTML}{006E68}
+\definecolor{navy}{HTML}{173F68}
+\hypersetup{colorlinks,allcolors=navy,pdfauthor={Hung-Nghiep Tran},pdftitle={Robust Reward Scheduling for Asset Recovery: Hyperbolic Policies and Sharp Approximation Guarantees}}
+\makeatletter
+\let\ps@pprintTitle\ps@plain
+\let\paragraph\elsparagraph
+\if@twocolumn
+\newcommand{\titlebreak}{\linebreak[2]\space}
+\else
+\newcommand{\titlebreak}{\space}
+\fi
+\makeatother
+\setlength{\emergencystretch}{1.6em}
+\urlstyle{same}
+\renewcommand{\topfraction}{.9}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\floatpagefraction}{.72}
+\newtheorem{theorem}{Theorem}
+\newtheorem{cor}{Corollary}
+\newtheorem{prop}{Proposition}
+\newcommand{\insight}[2]{\par\smallskip\noindent\begingroup\setlength{\fboxsep}{6pt}\colorbox{sea!6}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\raggedright\textbf{\color{sea}#1}\enspace #2}}\endgroup\par\smallskip}
+\begin{document}
+\begin{frontmatter}
+\title{Robust Reward Scheduling for Asset Recovery:\titlebreak{}Hyperbolic Policies and Sharp Approximation Guarantees}
+
+
+\author[uit,vnu]{Hung-Nghiep Tran\corref{cor}}
+\cortext[cor]{Corresponding author.}
+\ead{nghiepth@uit.edu.vn}
+\address[uit]{University of Information Technology, VNUHCM Urban Area, Quarter 9, Linh Xuan Ward, Ho Chi Minh City, Vietnam}
+\address[vnu]{Vietnam National University, Vo Truong Toan Street, Linh Xuan Ward, Ho Chi Minh City, Vietnam}
+\begin{abstract}
+Recovery programs split asset value between rewards and a reserve. Early returns can attract participants or exhaust the easiest opportunities. We quantify the cost of simple rewards under uncertain feedback. Hyperbolic sharing gives the claimant one share and adds one reserve share per period of delay. A schedule is timing-robust if recovering the same total earlier costs strictly more in every model within specified feedback bounds. Earlier means sometimes ahead and never behind. A robust plan can still miss its forecast target. Consider continuous time with proportional participation and no prescribed reward floor. The hyperbola tolerates the strongest feedback among continuous, piecewise smooth, nonincreasing schedules that decline immediately from full payment to a fixed positive final share. On discrete dates, we shift the curve and pool adjacent intervals to meet deadlines. We derive an exact robustness test and a least-cost robust schedule. For a common power response with unrestricted offers after the opening, we prove a sharp funding bound. With full initial payment required, shifting raises reserve funding from 83.29\% to 99.75\% of the robust optimum at 50\% recovery over four years. In a phone collection model with the same requirement, our two-segment policy yields 350 expected returns by week four and 570 by week eight for only EUR 0.12 more than the optimum. In a replay of historical Bitcoin flows with equal total funding, hyperbolic sharing pays miners 45.8\% more by month 24 than an exponential rule and leaves claimants a larger share in month 96.
+\end{abstract}
+\begin{keyword}
+Reward scheduling \sep Asset recovery \sep Robust optimization \sep Approximation guarantees \sep Revenue sharing \sep Dynamic pricing
+\end{keyword}
+\end{frontmatter}
+\raggedbottom
+
+\section{Introduction}
+A collection program needs 350 used phones by week four to start processing and 570 by week eight to fill its orders. Each device provides ten euros to divide between the household returning it and the program processing it. A generous opening offer may help the program reach its first deadline. It may also spread awareness, making later returns cheaper, or exhaust the easiest opportunities. The operator must set the rewards before knowing how strongly either effect will shape participation.
+
+\emph{How much funding can a simple rule retain under this uncertainty?} We compare a simple formula with the least costly robust schedule. Both must offer EUR~10 in week one and meet the same expected targets. The optimizer chooses the remaining seven offers.
+
+For a program lasting years, a formula also lets participants verify their payments from the date alone. Consider Bitcoin's proposed migration to new signature schemes \citep{upgrade,waystone}. One proposal would direct part of each eligible late claim to a reserve for miners, who maintain the transaction record \citep{pwlr}. In this example we hold the dates and amounts of claims fixed to isolate the timing of miner payments.
+
+\paragraph{Hyperbolic sharing.}
+Give the claimant one share and add one share to the reserve for every period of delay. At the end of a grace period the claimant keeps the full value. One period later the claimant keeps half, then a third, then a quarter. After $k$ periods the fraction is $1/(k+1)$. This simple arithmetic produces a hyperbola. The reward falls fastest at the start and leaves a positive amount even after a long delay (Fig.~\ref{fig:mechanism}).
+
+The basic rule sets the time to equal division. With proportional participation, shifting the curve adjusts expected volume while preserving the rate at which the reserve gains shares during the decline. For nonlinear responses we shift the participation curve instead. Several deadlines may require several shifts. We combine adjacent intervals when the later one would require an equally or more generous curve.
+
+\paragraph{The cost of earlier recovery.}
+Suppose two plans both collect 570 phones by week eight. One collects 350 by week four and the other collects 400. If the second plan is never behind, it \emph{accelerates} the first. A planner who prefers earlier returns at equal cost has a reason to rule out the first plan whenever the second costs no more. This comparison requires no price for a week saved.
+
+Classical pricing models specify how past sales affect demand \citep{kalish1983}. A planner may only be able to bound this feedback. We call a schedule \emph{timing-robust}, or simply \emph{robust}, if every acceleration costs strictly more in every model consistent with those bounds. A single admissible model in which a faster rival costs no more rules out the schedule. The comparison fixes total recovery within each model. We fit the targets under the planner's forecast, the \emph{nominal model}. If participation differs from that forecast, a robust schedule can still miss a deadline.
+
+The timing test gives a second reason for the hyperbola. In continuous time, let participation be proportional to the reward. Consider continuous, piecewise smooth rewards that never rise. They decline immediately from full payment to a fixed positive share, with no prescribed floor. Protection then depends on the slowest rate at which the reserve gains shares relative to the claimant. With both endpoints fixed, a faster increase somewhere forces a slower increase elsewhere. Only a constant rate avoids this loss, yielding exactly the curve obtained by counting shares.
+
+\paragraph{Contributions.}
+\begin{enumerate}
+\item \textbf{Hyperbolic sharing and its extensions.} We derive the basic rule from equal increments in the sharing ratio. Under the continuous-time assumptions above, it uniquely maximizes feedback tolerance (Theorem~\ref{th:hyper}). For power-law responses, the hyperbola describes participation. We adapt it to discrete deadlines through shifted and piecewise policies.
+\item \textbf{Exact robustness tests and optimization.} We characterize the strongest feedback a schedule can withstand and give a backward test for changing reward limits. By pooling adjacent intervals we compute the least costly robust schedule in at most $2K-1$ scalar fits for $K$ targets.
+\item \textbf{Sharp funding guarantees.} For a common power response with unrestricted offers after the opening, we bound the fraction of optimal reserve funding retained by the shifted policies. We construct instances approaching the bound and characterize when it stays positive across all horizons.
+\end{enumerate}
+
+In a four-year model with linear participation, three schedules pay in full initially and each recovers 50 units out of 100. Fitting the basic time scale leaves 25.76 units in reserve. Shifting the curve at a fixed slope leaves 30.85. Optimizing the remaining 47 offers yields 30.93 (Section~\ref{sec:numerics}). We call the fraction of optimal reserve funding achieved under the same requirements \emph{retention}. The shifted policy retains 99.75\% in this example.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=.98\textwidth]{Figure_1.pdf}
+\caption{\textbf{One piece for the claimant, one more for the reserve every $T$.} Each bar represents the same value. The labels give the time after grace and the fraction the claimant keeps. At $3T$ one of four equal pieces goes to the claimant. The other three go to the reserve. (A) The basic rule varies continuously between the dates shown. For linear participation all three panels use $r(t)=1/(1+[c+t/T]_+)$, where $[z]_+=\max(z,0)$. (B) A negative shift extends full payment. A positive shift lowers the first offer. (C) Changing $c$ from $-2$ to $1$ at the milestone cuts the reward from $50\%$ to $20\%$ without restarting the clock. Python plot using AI-assisted code (see Computational methods).}
+\label{fig:mechanism}
+\end{figure*}
+
+\begin{table*}[!t]
+\caption{\textbf{Choosing a reward schedule.} Start with the simplest rule that meets the program's commitments. Compare with the exact optimum under the same requirements to measure the cost of simplicity.}
+\label{tab:decisions}
+\centering\small
+\renewcommand{\arraystretch}{1.16}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.257\linewidth}>{\raggedright\arraybackslash}p{.329\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Planning task & Rule or test & What it tells the planner\\
+\midrule
+Divide each return & \textbf{Basic hyperbola.} Give the claimant one share and add one reserve share every $T$. & At $3T$ the claimant receives one quarter. The reserve receives three quarters (Fig.~\ref{fig:mechanism}A).\\
+Fit one target & \textbf{Shifted hyperbola.} Move the start of the decline or lower the opening offer. & A single parameter fits the target in the planning model while keeping the slope fixed.\\
+Meet interim deadlines & \textbf{Piecewise policy.} Merge adjacent intervals if the later one needs an equally or more generous curve. & If robust, the pooled fit minimizes cost among ordered shifts. For power responses our slope ensures robustness with unrestricted offers after the opening.\\
+Test for cheaper or equally costly accelerations & \textbf{Robustness test.} Compare schedules that recover the same final volume. & Theorems~\ref{th:radius} and~\ref{th:bands} test whether every acceleration must cost more across all admissible models.\\
+Measure the cost of simplicity & \textbf{Exact benchmark.} Optimize under the same targets and protection requirement. & Theorem~\ref{th:pool} gives the optimum. Theorem~\ref{th:sharp} bounds retention for power responses with unrestricted offers after the opening.\\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\section{Background and related work}\label{sec:prior}
+
+\subsection{Incentives for asset returns}
+\citet{sunAcquisition} jointly optimize acquisition prices and remanufacturing quantities under uncertain returns. Their prices depend on inventory. \citet{batteries} link incentives for returning traction batteries to routing and storage. We study how to schedule rewards in advance for a fixed recovery target. In phone collection, survey responses to one offer \citep{ecosweee} can inform a plan but leave open how early returns affect later opportunities.
+
+\subsection{Dynamic pricing and robust efficiency}
+Posted rewards connect the probability of acceptance to the expected payment for a task \citep{posted,gao}. Adoption models explain how early participation can justify larger initial subsidies \citep{kalishSubsidy,bassPricing,networkPricing}. In particular, Kalish \citep[Eq.~(10) and Theorem~2]{kalish1983} studies a price $z$ with separable demand $\dot X=m(X)g(z)$. Set the discount rate to zero, $z=1-r$ and $g(z)=F(1-z)$. For twice differentiable $F$ with $F'>0$, the interior condition becomes
+\[
+ -\frac{d}{dt}\left(r+\frac{F(r)}{F'(r)}\right)
+ =m'(X)\frac{F(r)^2}{F'(r)} .
+\]
+For $F(r)=r$ this gives $-2\dot r=m'(X)r^2$, hence a hyperbola for constant positive $m'$. The classical condition describes an interior optimum for a specified law. We ask the converse design question. Given a schedule, what is the largest feedback bound under which every acceleration costs more?
+
+Robust pricing models allow demand parameters to vary within bounds \citep{adidaPerakis} or constrain changes in the demand law by relative entropy \citep{limShanthikumar} or other means \citep{zhuSun}. \citet{ahnDependent} study state-dependent demand with limited repricing. Our requirement adapts scenario-wise Pareto efficiency \citep{robustEfficiency,robustLinear,goberna,zamani}. In each environment, faster rivals must deposit less at equal volume under the same law. Theorem~\ref{th:radius} gives an exact test across time-varying laws.
+
+\subsection{Ordered decisions with cumulative constraints}
+Cumulative constraints occur in transmission scheduling \citep{zafer} and separable convex allocation \citep{padakandla,vidal}. The pool-adjacent-violators algorithm exploits an averaging property of fitted blocks \citep{bestchain,genpava}. Our period cost for linear participation is $x_i^2/M_i(X_i)$, where $x_i$ is current flow and $X_i$ sums prior flows. In the diffusion model of Section~\ref{sec:model}, reversing the order of two offers can change the final volume. In that case no common invertible change of state makes the steps additive (Supplement S2). We show why pooling still works with these state-dependent costs by deriving block averaging and path minimality from the order of the transitions. Comparing two schedules on the same grid complements error estimates for discretized control problems \citep{bonnans,karlsson}.
+
+Time-varying limits on inventory also give rise to intervals with shared shadow prices \citep{cruise}. Here the price changes even within a block because past settlements enter future opportunities. With a proposed schedule held fixed, each adjacent price constraint reduces to two linear inequalities in two variables, a special chain structure within the class studied by \citet{dadush}. We show that when no such prices exist, changing just two offers can yield a cheaper acceleration. A common terminal price lets us compare blocks even when reward limits vary.
+
+\subsection{Performance of simple policies}
+\citet{besbes2012} use financial milestones to guide repricing and establish near-optimality in a large-market regime. Static calendars can also perform well under stochastic inventory constraints \citep{macalendar}. In subsidy allocation, \citet{levi2019} bound the consumption achieved by uniform copayments at a fixed budget. We instead fix recovery and compare the funds retained by two robust policies on the same finite grid. The common opportunity law must support both trajectories. Constructing one that approaches the bound plays a role similar to interpolation in worst-case analysis of optimization algorithms \citep{pep}. To our knowledge, the sharp finite comparison and its horizon threshold have not been established for this scheduling problem.
+
+\subsection{Legacy claims and miner funding}
+A Bitcoin unspent transaction output (UTXO) specifies the conditions for spending its value. Introducing new spending conditions and restricting old ones are separate decisions \citep{upgrade,optech435,waystone}. Draft Bitcoin Improvement Proposal (BIP)~361 discusses a rescue procedure and identifies pay-to-public-key (P2PK) outputs as a possible case for separate treatment \citep{bip361}. Evidence of prior control could give some owners a stronger claim \citep{bulkeley}. Inactivity alone does not establish abandonment \citep{dormancy2026}.
+
+A volume cap controls how much can settle. A sharing rule specifies how much each successful claimant keeps. A release rule determines when the reserve pays miners. Table~\ref{tab:legacy} compares proposals along these dimensions. The closest to our application is Proof-of-Work Restricted Legacy Redemption (PWLR v0.16.0), which caps the claimant's share at one quarter \citep{pwlr,pwlrlist}. We ask how that share should vary with the settlement date.
+
+\section{Recovery targets and costs}\label{sec:rule}
+\subsection{From an offer to a return}\label{sec:model}
+A program may begin with a \emph{grace period} during which claimants keep the full value. We take its end as time zero and normalize the remaining pool to one unit of value. Each asset can be recovered once. Let $X_i$ denote the fraction already recovered at the start of period $i$, with $X_0=0$. At full participation, opportunities cover value $M_i(X_i)$. An offer of fraction $r_i\in[0,1]$ induces participation $u_i=F(r_i)$. Thus
+\begin{align}
+ x_i&=M_i(X_i)u_i,\qquad X_{i+1}=X_i+x_i,\label{eq:grid}\\
+ Q&=\sum_{i=0}^{n-1}r_i x_i,\qquad D=X_n-Q.\label{eq:fund}
+\end{align}
+Here $Q$ and $D$ measure reward expenditure and reserve funding as fractions of opening value. Suppose 10 of 100 identical assets are available. A 40\% reward with $F(r)=r$ induces four returns worth 1.6 assets to claimants and 2.4 to the reserve.
+
+A useful example is $M_i(X)=(p_i+q_iX)(1-X)$. The remaining stock $1-X$ shrinks after each return. With $q_i>0$, awareness can increase the opportunity rate per remaining asset. The net slope $q_i-p_i-2q_i X$ can have either sign. Given a contact, participation can be interpreted as the probability that a private cost is below the reward. We take $F$ to be continuous and strictly increasing, with $F(0)=0$ and $F(1)=1$. A lower response at the maximum offer can be absorbed into $M_i$.
+
+Our model describes aggregate flows with immediate service. It applies, for example, to successive cohorts with a common distribution of costs and one chance to respond. Repeated offers can induce strategic waiting \citep{suTiming}. For stochastic populations with nonlinear opportunities, a mean state need not predict mean flow.
+
+\subsection{Planning under uncertain feedback}
+On dates $0<k_1<\cdots<k_K=n$, require
+\begin{equation}\label{eq:targets}
+ X_{k_j}\ge Y_j\quad(j<K),\qquad X_n=Y_K=Y.
+\end{equation}
+At fixed final volume, every unit saved on rewards goes to the reserve. The nominal model determines both quantities. Simulate any mandatory opening once. Compare schedules from the resulting state on the original clock.
+
+For the timing comparison, let $M_i$ range independently over continuous maps with $M_i(1)=0$ and $0<M_i(x)<1-x$ for $x<1$. For $x<y$, assume
+\begin{equation}\label{eq:secants}
+ -1<\frac{M_i(y)-M_i(x)}{y-x}\le b_i,\qquad b_i\ge0.
+\end{equation}
+The lower bound keeps two recovery paths in the same order after a step with equal participation. The upper bound limits the extra opportunities created by an early lead. For example, $b_i=.10$ allows ten additional returns so far to create at most one extra opportunity this period, in equal units of value. Unless stated otherwise $b_i=b$. The nominal law belongs to this class.
+
+For each law, compare a posted schedule to any rival under the same law and offer limits. Write $\Delta_i=\widetilde X_i-X_i$. Robustness means
+\[
+ \Delta_i\ge0\ \forall i,\quad \max_i\Delta_i>0,\quad
+ \Delta_n=0\quad\Longrightarrow\quad \widetilde Q>Q.
+\]
+Only the reference must meet the planning targets under the nominal law. A rival ahead of it automatically meets its lower targets there. Across other laws, the common endpoint of a comparison can differ from $Y$.
+
+\insight{An acceleration must never fall behind.}{Collecting 400 phones instead of 350 by week four is insufficient on its own. If the faster plan falls behind in week six, the test says nothing about its cost. If it never falls behind and both plans finish at 570, it must cost more than a robust plan.}
+
+\section{Hyperbolic reward policies}\label{sec:method}
+Table~\ref{tab:decisions} shows how to adapt a rule based on counting shares to one deadline or several.
+
+
+
+\subsection{Basic policy: add one reserve share per period}
+At $T$, $2T$ and $3T$ the reserve receives one, two and three times the claimant payment. Two requirements determine this split before rounding.
+
+\paragraph{Axiom 1 (invariance to splitting).}
+Splitting a claim into smaller claims settled on the same date leaves the total payment unchanged. Nonnegative payments are then additive and hence proportional to face value. Write $r(t)$ for this fraction.
+
+\paragraph{Axiom 2 (equal increments in the sharing ratio).}
+The claimant retains a positive fraction at every finite date. For any interval of length $s$, the increase in the reserve contribution per unit retained is independent of the starting date $t$. Write $k(t)=(1-r(t))/r(t)$. Full payment at activation gives $k(0)=0$, so $k(t+s)-k(t)=k(s)$.
+Exclude the case of a permanently zero reserve share. Since $k$ is nonnegative and additive, it is nondecreasing. Let $T$ be the time to equal division, so $k(T)=1$ (extend the additive sequence linearly between integer dates). Additivity gives $k(t)=t/T$ by induction for integer dates, or by monotonicity and rational approximation in continuous time. This normalization and the two axioms uniquely give
+\begin{equation}\label{eq:hyper}
+ r_H(t)=\frac{T}{T+t},\qquad 1-r_H(t)=\frac{t}{T+t}.
+\end{equation}
+
+\insight{The cost of waiting falls with time.}{The first interval of delay reduces the claimant's fraction from 100\% to 50\%. The fourth reduces it from 25\% to 20\%.}
+
+The choice of equal shares matters. Adding a fixed levy in percentage points would exhaust the reward in finite time. Halving the reward each interval gives $r_E(t)=2^{-t/T}$. When both rules reach $1/2$ at $T$, the hyperbola has a steeper initial slope ($-1/T$ versus $-(\log 2)/T$). At $4T$ it still leaves $1/5$, compared with $1/16$ under exponential decay. A positive allowance can sustain late claims only if it covers the cost of acting.
+
+
+\subsection{One formula for one or more targets}
+Suppose the basic rule attracts too few returns. Increasing $T$ raises future rewards but slows the growth of the reserve-to-claimant ratio. For an immediate decline and linear participation this lowers the continuous feedback threshold. We can instead keep the growth rate fixed and shift the curve.
+
+For linear participation the reward $r_i$ and participation $u_i$ coincide. For other responses we specify participation first and recover the offer through $F^{-1}$. On date $i$ in block $j$, use
+\begin{equation}\label{eq:design}
+ \boxed{\displaystyle u_i=\frac{1}{1+[c_j+\lambda i]_+},
+ \qquad r_i=F^{-1}(u_i).}
+\end{equation}
+Here $[z]_+=\max(0,z)$ caps participation at one. Within a block, $1/u_i$ rises by $\lambda$ per step once participation drops below one. The shift $c_j$ controls the level of the curve. All blocks use the same clock, even after a prescribed opening.
+
+\begin{itemize}
+\item \textbf{Basic.} For $F(r)=r$, set $c_j=0$ and $\lambda=1/T$ throughout to recover~\eqref{eq:hyper}.
+\item \textbf{Shifted.} Fit a single $c$ to reach the final target. Lowering $c$ raises offers wherever they are below the cap.
+\item \textbf{Piecewise.} Fit a shift for each block. Shifts cannot decrease over time. At a boundary the reward can drop further. It cannot jump back up.
+\end{itemize}
+
+\paragraph{Choosing the slope.}
+For $F(r)=r^\gamma$ with $\gamma>0$, set $\lambda=\gamma b/(\gamma+1)$ and pay $r_i=u_i^{1/\gamma}$. Thus a quadratic response requires a $50\%$ offer to induce $25\%$ participation. Section~\ref{sec:discrete} proves why this slope works for every shift with unrestricted offers after the opening. For other responses or changing limits, apply the test in Theorem~\ref{th:bands} separately.
+
+\insight{Choose the slope for protection and the shift for volume.}{With linear participation and $b=1/6$, the reserve gains one share every twelve periods during the decline. The shift sets the starting point on that curve.}
+
+\paragraph{Fitting the shift.}
+Simulate~\eqref{eq:grid} under the nominal model. If recovery falls short, lower $c$. If it exceeds the target, raise $c$. Bisection works because final recovery decreases continuously from full capacity to the opening state as $c$ increases. Use the limiting zero schedule for the latter endpoint. A negative shift can extend full payment beyond the prescribed grace period. A positive shift can lower the first discretionary offer.
+
+\subsection{Pooling intervals to meet several deadlines}
+Start with one interval per deadline. Fit each curve as if the previous target had been met exactly. Merge adjacent intervals if the later one needs a smaller or equal shift. Refit the combined interval to its endpoint. An interim target inside a merged block can be exceeded. The final target must still be met exactly.
+
+\paragraph{Two deadlines, two possible outcomes.}
+Take 100 assets, two periods, $b=0$, $F(r)=r$ and $M_i(X)=.5(1-X)$. Half the remaining assets are available each period. We want 36 returns in total.
+
+\emph{At least 10 early.} Collecting exactly 10 requires a reward of $10/50=.20$. The second reward would rise to $26/45\approx .578$. Merge the periods instead. A reward of $.40$ yields 20 returns from 50 opportunities and then 16 from 40. The first target is exceeded and the total is exact.
+
+\emph{At least 25 early.} The common reward yields only 20. Keep two blocks. Pay $25/50=.50$ first and $11/37.5\approx .293$ second.
+
+\paragraph{Comparing blocks on a common date.}
+To compare two shifted curves, extend both to the final program date, even if their blocks end earlier. The participation each curve would induce on that common date is its \emph{level}. A higher level means a more generous curve. A smaller shift gives a higher level unless both curves pay in full throughout. Algorithm~1 compares these levels, never the last offers of two blocks ending on different dates. The exact optimizer uses the same steps with a different family of curves (Section~\ref{sec:continuous}).
+
+\par\smallskip\noindent\begin{minipage}{\linewidth}
+\hrule\smallskip
+\small\raggedright
+\textbf{Algorithm 1. Pool adjacent target intervals}\\
+\textbf{Input} \enspace Retained targets, nominal model and curve family\\
+Start with an empty list of blocks.\\
+\textbf{for each} target in time order \textbf{do}\\
+\hspace*{1em}Fit and append the interval ending at this target.\\
+\hspace*{1em}\textbf{while} the last two levels exist and earlier $\le$ later \textbf{do}\\
+\hspace*{2em}Merge the last two and refit from their joint start.\\
+\hspace*{1em}\textbf{if} the last block is still infeasible \textbf{then return} infeasible\\
+\textbf{return} the offers from the fitted blocks in order.
+\par\smallskip\hrule
+\end{minipage}
+\par\smallskip
+
+\paragraph{Implementation.}
+Start at zero or after the common opening. Simulate minimum offers to the next deadline. Skip an interim target already met at that minimum. Otherwise retain it and continue from its target value. Always retain the final equality and reject if the minimum exceeds it. To fit a block, start at the previous retained target and choose the smallest level reaching the endpoint. If maximum offers fall short, assign infinite level. A merge can restore feasibility by starting earlier. Supplement S2 specifies the level conversion and ties.
+
+\section{Why the rule works}\label{sec:continuous}
+Paying more today can attract participants who make later returns cheaper. We first compare these costs and savings in continuous time, where the slope of the sharing ratio explains the hyperbola. We then account for nonlinear participation and reward limits. On a discrete calendar, the same cost comparison yields a backward test that guides the optimizer.
+
+\subsection{Two foundations for hyperbolic sharing}
+First suppose participation equals the reward, $F(r)=r$. Consider a positive, nonincreasing reward that starts at one, drops below one immediately and has no prescribed floor. In continuous time, the largest feedback rate the schedule can withstand is twice the slowest rate at which the reserve gains shares per claimant share. With $k=(1-r)/r$, Theorem~\ref{th:radius} below gives
+\[
+ \mathcal B_F(r)=2\operatorname*{ess\,inf}_{0<t<H} k'(t).
+\]
+We assume a continuous, piecewise $C^1$ curve over horizon $H$. The essential infimum ignores sets of measure zero, such as isolated corners.
+
+Suppose the reward must reach one fifth in 48 months. Then $k$ rises from zero to four. Its average slope is $4/48=1/12$ per month. A faster rise anywhere over an interval forces a slower rise elsewhere, where a rival could concentrate its advance. Only a constant slope attains the average throughout. Hence
+\[
+ k(t)=t/12\quad\Longrightarrow\quad r(t)=12/(12+t).
+\]
+The resulting feedback threshold is $1/6$ per month (Fig.~\ref{fig:threshold}A).
+
+\insight{Two reasons for the same curve.}{The sharing axiom gives equal increments by design. Starting instead from the timing guarantee, we obtain the same hyperbola by maximizing the smallest slope.}
+
+\paragraph{The marginal cost of earlier recovery.}
+For flow $x$ from $M$ opportunities, $r=x/M$ and payment is $x^2/M$. Differentiating in $x$ gives the marginal cost $2r$. Differentiating in $M$ at fixed $x$ gives $-r^2$, a saving of $r^2$ per marginal opportunity. Dividing the rate of decline in marginal payment by this saving gives $-2\dot r/r^2=2k'$. We now derive the test for general responses.
+
+\paragraph{General model.} Over the same horizon, let
+\begin{align}
+ \dot X(t)&=M(t,X(t))u(t), \label{eq:state}\\
+ Q&=\int_0^H r(t)\,dX(t),\qquad D=X(H)-Q.\label{eq:balance}
+\end{align}
+Here $X(0)=0$ and $M$ is recovery flow at full participation. Use a common participation band $[q,1]$, $0\le q<1$, corresponding to reward limits $[F^{-1}(q),1]$. Let $\mathcal M_\beta$ consist of continuous opportunity rates on $[0,H]\times[0,1]$ with continuous spatial derivative,
+\[
+ M(t,1)=0,\quad M(t,x)>0\ (x<1),\quad M_x(t,x)\le\beta .
+\]
+Here $\beta\ge0$ is a bound per unit time. Lipschitz continuity in the state keeps $X$ below one on the finite horizon. The reference participation $u$ is positive, nonincreasing, continuous and piecewise $C^1$. A rival can choose any measurable participation in the band. With $\Delta=\widetilde X-X$, an acceleration has $\Delta\ge0$, $\Delta(H)=0$ and $\Delta\not\equiv0$. A schedule is \emph{robust at level $\beta$} if every acceleration in every $M\in\mathcal M_\beta$ has $\widetilde Q>Q$, equivalently $\widetilde D<D$.
+
+The largest such $\beta$ is the schedule's \emph{radius}. A rival cannot get ahead during an initial interval of full participation. It cannot erase a lead during a final interval at the minimum. Only the intervening dates enter the test.
+
+Inducing participation $u$ costs $\psi(u)=uF^{-1}(u)$ per opportunity. Write $P=\psi'(u)$ for the marginal payment and $L=uP-\psi(u)$ for the marginal saving from one more opportunity at fixed flow. Assume $\psi$ is strictly convex and $C^1$ on $[0,1]$ with finite endpoint derivatives, and $C^2$ with $\psi''>0$ on $(0,1]$. All power responses satisfy these conditions.
+
+\begin{theorem}[Feedback threshold]\label{th:radius}
+Write $P(t)=\psi'(u(t))$ and $L(t)=u(t)P(t)-\psi(u(t))$. Robustness at level $\beta$ is equivalent to
+\begin{equation}\label{eq:radius}
+ \beta\le \mathcal B_F(r):=
+ \operatorname*{ess\,inf}_{t:\,q<u(t)<1}
+ \frac{-\dot P(t)}{L(t)} .
+\end{equation}
+The empty infimum is infinite. If the test fails, a counterexample exists at any prescribed final settlement $Y\in(0,1)$.
+\end{theorem}
+
+\paragraph{Why this test is exact.}
+At the margin, moving a unit of recovery earlier costs $-\dot P$ per unit of time and can save at most $\beta L$ through feedback. Integrating the difference against the rival's lead gives a lower bound on its extra cost, with a strictly positive remainder from convexity. If the inequality fails on an interval, a small advance confined to that interval can cost less. Supplement S1.1 proves both directions, including the construction at any prescribed volume.
+
+For linear participation, $P=2r$ and $L=r^2$ recover the test above. A flat reward strictly between the limits on any interval has radius zero.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=.97\textwidth]{Figure_2.pdf}
+\caption{\textbf{How fast to reduce rewards and when to start.} (A) For proportional participation the local threshold is twice the slope of $(1-r)/r$. Three rules start at one and reach $1/5$ in month 48. The hyperbola $12/(12+t)$ maintains $1/6$ per month. Dots mark the minima for $5^{-t/48}$ and $(1+t/2)^{-1/2}$, using the right limit at zero. (B) With $H=12$, $M=.1(1-X)$, a reward floor of $.5$ and required tolerance $\beta=.25$, the optimal decline lasts eight months. Dots mark the start and end of the decline. Shading marks the full-reward and floor periods for the solid curve. The legend gives final recovery for each schedule. Python plot using AI-assisted code (see Computational methods).}
+\label{fig:threshold}
+\end{figure*}
+
+\subsection{From the guarantee to the curve}
+For nonlinear responses we measure the decline on a scale $w(t)=\Phi(u(t))$ chosen so that $\dot w=-\dot P/L$. The decreasing function $\Phi$ vanishes at full participation and has derivative $-\psi''(u)/L(u)$ for $u>0$ (Supplement S1.1). For linear participation this scale is twice the reserve-to-claimant ratio. For Theorem~\ref{th:hyper} we keep the continuous, nonincreasing, piecewise $C^1$ reference schedules of Section~5.1 and set $q=0$ (no prescribed reward floor).
+
+\begin{theorem}[Optimal sharing after grace]\label{th:hyper}
+Require $r(0)=1$ and $r(t)<1$ for all $t>0$. For a fixed final share $r_f\in(0,1)$ the unique maximum-radius reference satisfies
+\begin{equation}\label{eq:linearPhi}
+ w(t)=bt,\qquad b=\Phi(F(r_f))/H .
+\end{equation}
+The same family uniquely maximizes the radius for a fixed terminal settlement in a specified nominal environment $M$ satisfying the regularity conditions above, with $b$ chosen to hit the target. The target must be positive and below full-reward settlement.
+\end{theorem}
+
+\begin{proof}[Proof idea]
+The minimum rate of increase cannot exceed the average. Only a straight line attains the average throughout. At a given radius, this line also gives the highest participation at each date and hence the largest terminal recovery. Strict comparison yields uniqueness for a volume target (Supplement S1.1).
+\end{proof}
+
+For $F(r)=r^\gamma$ with $\gamma>0$,
+\begin{align*}
+ w(t)&=\frac{\gamma+1}{\gamma}\big(r(t)^{-\gamma}-1\big),\\
+ r^*(t)&=\left(1+\frac{\gamma b}{\gamma+1}t\right)^{-1/\gamma}.
+\end{align*}
+
+Thus \emph{participation} is hyperbolic for every power response. With linear participation the reward has the same shape and $T=2/b$. In the pricing condition of Section~\ref{sec:prior}, $b$ would represent a known constant $m'(X)$ along the trajectory. Here it measures the feedback that the rule can withstand.
+
+
+\subsection{Optimal timing with a grace period and a reward floor}
+A delayed start or a binding floor can raise the radius by shortening the decline. If the final share is the prescribed minimum, completing the decline in half the time and holding that minimum doubles the radius. The test excludes the flat tail. We therefore fix the tolerance $\beta$ and fit the starting level. A negative shift can extend full payment beyond grace. A minimum reward $F^{-1}(q)>0$ can create a final \emph{floor period}. Either flat part may be absent.
+
+\begin{prop}[Least expenditure at a prescribed tolerance]\label{prop:clipped}
+Let $w_q=\Phi(q)$ with $w_0=\infty$. Fix a nominal $M\in\mathcal M_\beta$ and a terminal volume strictly between the all-floor and all-ceiling outcomes. The unique robust minimizer of nominal expenditure among the continuous references of Theorem~\ref{th:radius} has
+\begin{equation}\label{eq:clipped}
+ u_c(t)=\Phi^{-1}(\min\{w_q,\max\{0,c+\beta t\}\}),
+\end{equation}
+with $c$ chosen to meet the volume.
+\end{prop}
+The shift $c$ here is measured on the $\Phi$ scale. For linear participation, the corresponding shift in~\eqref{eq:design} is $c/2$ before clipping at the floor. The fitted curve declines just fast enough to pass the test. A robust alternative that drops below it in participation cannot cross back above it before the floor. To finish at the same volume, a distinct alternative must therefore recover more earlier and pay more. Supplement S1.1 gives the proof.
+
+\begin{cor}[Duration of the decline]\label{cor:duration}
+For constant $\beta>0$, $q>0$ and a single volume target, suppose both limits bind for positive durations. The decline starts at $g=-c/\beta$ and lasts exactly
+\[
+ d=\Phi(q)/\beta .
+\]
+With $F(r)=r$ the reward during this interval is $1/(1+\beta(t-g)/2)$ and $d=2(1/q-1)/\beta$.
+\end{cor}
+The free segment traverses $[0,w_q]$ at speed $\beta$. In Fig.~\ref{fig:threshold}B the program pays in full for two months, declines for eight and stays at the floor for two. Moving the decline one month later takes one month from the floor period.
+
+\subsection{Checking a schedule on discrete dates}\label{sec:discrete}
+On a discrete grid, $b$ bounds feedback per step. With linear participation and unrestricted offers, check each adjacent pair in a declining schedule after any initial full payments. Twice the fall in reward must cover $b$ times the square of the later reward (Corollary~\ref{th:discrete}).
+
+\paragraph{Why offer limits change the test.}
+Suppose three rewards are $.32$, $.90$ and $.20$, with the middle offer mandatory. An early return can avoid the expensive middle reward. Depletion can then favor a rival (Supplement S1.2).
+Both schedules choose $u_i$ in the same band $J_i=[\ell_i,h_i]\subseteq[0,1]$, with $\ell_i<1$. A singleton below one fixes an action. A compulsory full payment at an interior date is excluded because it can prevent a lead from closing for every admissible law (Supplement S1). A prescribed full-payment prefix can be removed by boundary separation. Date-specific strictly increasing responses $F_i$ convert payment limits into these bands. Let $\psi_i$ be strictly convex and continuously differentiable, with $P_i=\psi_i'(u_i)$. Both schedules may rise and fall.
+
+\paragraph{A backward test.}
+An internal price $z$ measures the value of one extra unit recovered on date $i$. Participants see only the rewards. The best net value per opportunity is $C_i(z)$ and the participation attaining it is $f_i(z)$. The term $H_i(z)$ passes this value back one date.
+\begin{align}
+ C_i(z)&=\max_{v\in J_i}\{zv-\psi_i(v)\},\quad
+ f_i(z)=\arg\max_{v\in J_i}\{zv-\psi_i(v)\},\notag\\
+ H_i(z)&=z+\max\{b_i C_i(z),-C_i(z)\}.\label{eq:price}
+\end{align}
+
+If $C_i(z)>0$, extra opportunities help a rival. If a compulsory payment makes $C_i(z)<0$, removing opportunities helps instead. The maximum covers both cases.
+
+\begin{theorem}[Robustness under moving limits]\label{th:bands}
+A schedule is robust if and only if finite prices exist with
+\begin{align}
+ u_i&=f_i(z_i) &&(0\le i<n),\notag\\
+ z_{i-1}&\ge H_i(z_i) &&(1\le i<n).\label{eq:certificate}
+\end{align}
+This test takes $O(n)$ scalar operations and function evaluations. If it fails, for every attainable positive final volume of the reference there is a common environment and a cheaper acceleration changing only two actions.
+\end{theorem}
+
+Start at the last date. Each action admits an interval of supporting prices. Intersect it with the lower bound passed back from the next date. Reject an empty intersection. Otherwise pass back the value of $H_i$ at its lower endpoint. Supplement S1.2 specifies the endpoint conventions, proves the test and constructs a cheaper rival when it fails.
+
+\begin{cor}[Unrestricted shares]\label{th:discrete}
+With a common response, bands $[0,1]$ and $b_i=b$, a nonincreasing schedule is robust exactly when
+\begin{equation}\label{eq:dcrit}
+ P_{i-1}-P_i\ge bL(u_i)\qquad (1\le i<n,\ u_{i-1}<1).
+\end{equation}
+\end{cor}
+Indeed, after removing the full prefix and zero tail, prices equal marginal payments and $C_i(P_i)=L(u_i)$. The inequality into a zero tail holds automatically. Any increase in an unrestricted schedule with common response violates the certificate since prices must be nonincreasing.
+
+The continuous maximum in Theorem~\ref{th:hyper} need not hold on a grid. With $F(r)=r$ and three equally spaced dates, the sampled hyperbola $(1,2/3,1/2)$ has radius $4/3$ by Corollary~\ref{th:discrete}. Raising the middle offer to $3/4$ gives radius $2$ with the same endpoints.
+
+\paragraph{Why one slope works for every shift.}
+For $F(r)=r^\gamma$, the test after the full prefix reduces to
+\[
+ r_{i-1}\ \ge\ r_i+\frac{b}{\gamma+1}r_i^{\gamma+1}.
+\]
+In reciprocal participation the required increment is at most $\lambda=\gamma b/(\gamma+1)$ and tends to $\lambda$ as participation tends to zero. A shifted curve adds exactly $\lambda$ once below full participation, and ordered shifts can only increase the increment at a join.
+
+If all dates after any prescribed opening are unrestricted and at least two remain, no smaller constant slope works for every shift. A large intercept makes both participation rates arbitrarily small. A particular target may permit a smaller slope. Supplement S1.2 gives the calculation. Recheck any schedule clipped to changing limits using Theorem~\ref{th:bands}.
+
+\subsection{One algorithm for the rule and its benchmark}
+The exact benchmark uses the same pooling procedure as the shifted rule. Only the curve fitted inside each block changes. For a power response and unrestricted offers, work back from a trial final reward. Taking the smallest preceding reward allowed by the test, up to full payment, gives
+\begin{equation}\label{eq:powerstep}
+ r_{i-1}=\min\{1,r_i+b r_i^{\gamma+1}/(\gamma+1)\}.
+\end{equation}
+
+For linear participation the backward step adds $br_i^2/2$ to the reward, capped at one. Within a shifted block, once participation falls below one, its reciprocal rises by $b/2$ per forward step. Each profile needs one parameter.
+
+With changing limits, the level in Algorithm~1 is a terminal price. Pass it backwards using $H_i$ and choose participation with $f_i$ on each date. Supplement S2 gives the construction under the nominal model of Section~\ref{sec:model}.
+
+\begin{theorem}[Optimal robust schedule]\label{th:pool}
+With the price profiles above, Algorithm~1 either establishes infeasibility or returns the feasible robust schedule with pointwise least cumulative recovery. It uniquely minimizes nominal expenditure and uses at most $2K-1$ scalar block fits.
+\end{theorem}
+
+\paragraph{Why the least costly schedule can be identified by timing.}
+The level fitted across two adjacent blocks lies between their separate levels. This is the averaging property behind generalized pooling \citep{genpava}. In our setting the state transitions preserve order, so merging a violation preserves earlier targets. If a feasible robust rival ever fell behind the fitted schedule within a block, its later levels would be too low to catch up by the block's endpoint. Any distinct rival must therefore accelerate the fit, which costs more by robustness. Supplement S2 proves these claims, including ties and infeasible blocks.
+
+\paragraph{Optimality within the family of shifted policies.}
+With unrestricted offers after the opening, the pooled curve has least cumulative recovery among feasible ordered shifts at the chosen slope. If the fit passes the robustness test, it uniquely minimizes expenditure in that family. Our slope guarantees this for a common power response. For other responses a rival can recover more early and pay less (Supplement S2). The fit need not use the fewest segments.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=.97\textwidth]{Figure_3.pdf}
+\caption{\textbf{How pooling fits four targets with two blocks.}
+For $M_i(x)=.05(1-x)$, $F(r)=r$ and $b=1/6$, require settlement of at least 23, 36 and 44\% at months 12, 24 and 36 and exactly 50\% at month 48. The planner chooses the opening reward. (A) Each upper box gives the profile level fitted between consecutive targets. Levels use a common horizon, so the two increases require merges. Refitting each pair yields decreasing levels. (B) Each point is cumulative settlement minus its target, in percentage points of opening value. The terminal-only optimum misses all three interim targets. Pooling meets the bounds at months 24 and 48 exactly and exceeds the other two. Python plot using AI-assisted code (see Computational methods).}
+\label{fig:pooling}
+\end{figure*}
+
+In Fig.~\ref{fig:pooling}, the first year's level $.17426$ is below the second's $.17524$. One level of $.17458$ for both years reaches $36\%$ at month 24 and $23.093\%$ at month 12. These levels denote participation at the common horizon. The actual offers decline within each block. With $b=0$ the profiles are constant. Under proportional depletion, taking negative logs of the remaining stock recovers the ascending allocation structure \citep{padakandla,vidal,busing}.
+
+\section{Funding guarantees for simple policies}\label{sec:sharp}
+In the four-year example the shifted rule retains 30.85 of the optimal 30.93 units. How low can this ratio fall? Compare shifted funding $D_A$ with the robust optimum $D^*$ at the same opening, deadlines, feedback bound $b$ and nominal model. Assume $F(r)=r^\gamma$ and unrestricted offers after any prescribed full opening. If $b=0$, both fits coincide and are constant within each block.
+
+\subsection{A guarantee for depletion and diffusion}
+Suppose opportunities per outstanding unit, $M_i(x)/(1-x)$, are nondecreasing in $x$. This permits the total number of opportunities to fall as the pool shrinks. In particular it includes $(p_i+q_i x)(1-x)$ with $q_i\ge0$. For linear participation $F(r)=r$ and $D^*>0$ the guarantee simplifies to
+\begin{equation}\label{eq:simple}
+ \boxed{\displaystyle\frac{D_A}{D^*}\ge\frac{1-Y}{1-Y+b}.}
+\end{equation}
+\insight{A guarantee and a forecast answer different questions.}{With $Y=.50$ and $b=1/6$, the simple bound guarantees 75\% of optimal funding for any feasible interim targets under the stock condition. For the 48-date example, a bound on depletion sharpens the guarantee to 88.31\%. The fitted policy actually retains 99.75\% in that model.}
+
+The stock condition limits how quickly depletion can erase an early lead. Supplement S3.6 gives the power-response bound. For fixed $\gamma$ and $Y$ bounded away from one, the relative loss is at most first order in the step size when $b$ decreases proportionally with it.
+
+\subsection{A sharp comparison on any finite grid}
+The two slope bounds play different roles. The planner chooses $b$ to guard against the increase in opportunities that early recovery can cause. For the funding comparison, $\rho$ bounds how fast opportunities can \emph{decrease} in the nominal model. Its secant slopes must be at least $-\rho$, with $0<\rho\le1$. Taking $\rho=1$ recovers the original class. A smaller $\rho$ can sharpen the funding guarantee while the robustness test still covers the full class in~\eqref{eq:secants}.
+
+\paragraph{Why the length of a block matters.}
+At each binding deadline of the shifted fit, the exact optimum must reach the same target. It cannot finish that block below the target, and Theorem~\ref{th:pool} puts its cumulative recovery no higher than the shifted fit. We can therefore compare one block at a time, even when the two policies choose different breakpoints.
+
+Within a block, match each increment of the early lead to the later flow that closes it. Over a gap of $d$ periods, the two reward curves can diverge and depletion can shrink the lead. Let $E_d$ be the upper bound on excess payment per unit of shifted funding for that pair, computed by the recurrence in Supplement S3.1. Starting with full participation on both curves, it takes one scalar solve per distance and needs only $b,\gamma,\rho$.
+
+\begin{theorem}[Sharp funding guarantee]\label{th:sharp}
+Let $N$ be the longest shifted block after removing any prescribed full prefix. Count dates the fit itself pays in full. For $b>0$,
+\begin{equation}\label{eq:factor}
+ D_A\le D^*\le\left(1+\max_{1\le d<N}E_d\right)D_A ,
+\end{equation}
+where an empty maximum is zero. The factor is sharp as a supremum already for one terminal target. With no prescribed prefix, sharpness holds at each fixed $0<Y<1$ satisfying $Y\le\rho$. For $b=0$ the fits coincide.
+\end{theorem}
+
+\begin{proof}[Proof idea]
+Match the early and late flows after accounting for depletion. Each later deposit can be charged at most once. The worst pair therefore bounds the entire loss, regardless of the number of deadlines. To approach this bound, start the two policies just apart, make intervening returns small along the shifted path and close the gap at the chosen distance. The key is to realize both paths under a single opportunity law on each date. Sections S3.2--S3.4 prove the bound and construct these laws.
+\end{proof}
+
+\subsection{The threshold for a positive long-run guarantee}
+For fixed positive $b,\rho,\gamma$, the excess factor scales as $E_d=\Theta(d^{\rho/\lambda-1}\log d)$ (Supplement S3.5). A strictly positive lower bound on $D_A/D^*$ for $D^*>0$ survives all horizons precisely when
+\begin{equation}\label{eq:phase}
+ \boxed{\lambda=\gamma b/(\gamma+1)>\rho.}
+\end{equation}
+For linear participation the threshold reduces to $b/2>\rho$. At equality the worst-case fraction decays as $1/\log N$. The same threshold holds at any fixed interior target as horizons and laws vary (Supplement S3).
+
+\insight{A long horizon and a finer grid pose different risks.}{A long horizon alone need not harm a policy. The adverse examples let depletion erase almost all of an early lead, with optimal funding itself approaching zero. With the stock condition and fixed $b$, the bound in Supplement S3.6 gives a positive guarantee at any fixed $Y<1$ for arbitrarily many dates.}
+
+With just three free dates, linear participation and $\rho=1$, worst-case retention is asymptotic to $b$ as $b\downarrow0$. The absolute loss can vanish at the same time. 
+
+\section{Numerical evaluation}\label{sec:numerics}
+We separate the cost of publishing a simple rule from the cost of guarding against feedback. At fixed $Y$, \emph{retention} is $D_A/D^*$ and the \emph{expenditure premium} is $(D^*-D_A)/(Y-D^*)$. To isolate the cost of protection we also compare $D^*$ with $D_0^*$, the optimum under the weaker requirement $b=0$, where the nominal law permits it. All candidates share the opening requirement. Supplement S4 details the designs.
+
+\subsection{Funding gains from shifting the curve}
+Use 48 monthly dates, $M_i(X)=.05(1-X)$, linear participation and full payment on the first date. Require $b=1/6$ per period. For each target, fit $T$ in the basic rule and $c$ in the shifted rule with $\lambda=1/12$. We also try every feasible integer delay before starting the basic decline and refit $T$ for each delay. This allows a longer full-payment interval, but cannot reproduce a positive intercept immediately after the required opening.
+
+\begin{table}[!tbp]
+\centering\small
+\caption{Two costs at the same recovery target. The three policy columns report percentages of optimal robust funding. Delay includes the basic fit. A dash means that fitting the target violates robustness. The last column measures how much funding the exact optimum retains when protection increases from zero to $1/6$.}
+\label{tab:costs}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}
+\toprule
+Target & Basic & Delay & Shifted & $100D^*/D_0^*$\\
+\midrule
+25\% & 85.61 & 85.61 & 99.997 & 99.77\\
+50\% & 83.29 & 83.29 & 99.748 & 94.32\\
+75\% & --- & 95.42 & 97.634 & 47.26\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+For the 50\% target, the basic fit ($T=6.055$) pays $85.83\%$ on the second date. The shifted fit ($c=1.029$) pays $47.35\%$, leaving room for a higher final reward ($16.82\%$ versus $11.41\%$). Funding rises from $83.29\%$ to $99.75\%$ of the robust optimum.
+
+\insight{Gains per 100 units of opening value.}{Shifting adds 5.09 units to the reserve. The exact schedule adds just 0.078 more.}
+
+The shifted and exact robust fits differ by at most $0.74$ percentage points per offer. Below full payment within a block, the exact reciprocal increment for linear participation is $\lambda/(1+\lambda r_i)$. The shift uses $\lambda$, a difference of $\lambda^2r_i/(1+\lambda r_i)$. Both recalibrate to the same volume. Using $\rho=.05$ in Theorem~\ref{th:sharp} gives the 88.31\% guarantee reported above.
+
+At $75\%$ recovery the challenge is to induce enough early returns. The basic rule must decline too slowly to pass the test. No robust schedule with at most nine full payments can reach this target and the exact optimum uses ten (Supplement S2). The shifted policy still retains $97.63\%$ of robust funding. Yet the robust optimum itself retains just $47.26\%$ of the funding attainable if the planner need only guard against nonpositive feedback. Here the protection requirement costs far more than the choice of formula.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=.98\textwidth]{Figure_4.pdf}
+\caption{\textbf{Funding relative to the exact robust optimum at matched targets.} (A) With $p=0.05$, $q=0$ and $b=1/6$, we refit the basic time scale or the shifted intercept at each of 81 targets. Shading marks the tested targets from 64\% through 90\% where the basic fit fails the robustness test. (B) Each grid size includes 162 cases with interim targets and 54 terminal-only controls. The minimum and median summarize all 216 shifted fits at that grid size. Rates vary with grid size, so the lines describe this design only. Python plot using AI-assisted code (see Computational methods).}
+
+\label{fig:eval}
+\end{figure*}
+
+\subsection{Performance across targets and deadlines}
+We vary opportunities according to $M_i(X)=(p_i+q_iX)(1-X)$ and keep the first payment fixed at one. Table~\ref{tab:sweep} reports results for every feasible case. In the terminal sweep we use $p=.05$, $q\in\{0,.10,.15\}$, five feedback bounds and targets of $10\%$ to $90\%$ in one-point steps. At $b=1/6$ the shifted fit meets all 243 targets with minimum retention $97.15\%$. The basic fit passes in 212. Figure~\ref{fig:eval}A shows where the basic fit fails under proportional depletion.
+
+\begin{table}[!tbp]
+\centering\small
+\caption{Funding retained by shifted policies, in percent of the exact robust optimum. Quantiles use feasible cases only. The heterogeneous design varies opportunities by date. All targets are specified independently of the two fitted policies.}
+\label{tab:sweep}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Design & Feasible/total & Min. & 5th pct. & Median\\
+\midrule
+Terminal & 1215/1215 & 88.42 & 91.43 & 99.86\\
+Mixed deadlines & 864/864 & 78.78 & 90.55 & 99.89\\
+Strict deadlines & 408/432 & 78.78 & 92.22 & 99.88\\
+Heterogeneous & 600/600 & 81.59 & 92.48 & 99.95\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The mixed design varies the grid, response exponent and required progress at each quarter of the horizon. It includes 216 terminal-only controls. The terminal-only shifted fit misses an interim target in 44 of 648 calendars. We therefore impose earlier deadlines in a separate test. Of 432 calendars, 24 are infeasible and 219 are feasible but miss a deadline under the single shift. Among these 219, minimum and median retention are $93.54\%$ and $99.94\%$. Restricting attention to that subset would miss the worst case in the full design.
+
+The largest loss occurs on a coarse grid with strong feedback protection. Under the scaling in Fig.~\ref{fig:eval}B, minimum retention rises from $78.78\%$ at 12 dates to $96.33\%$ at 96. In a separate 600-case experiment with time-varying rates, the median expenditure premium is $0.053\%$ but the maximum reaches $25.94\%$. Even 99.95\% median retention can hide costly cases.
+
+\paragraph{Verification.}
+Our solvers handle a common power response with unrestricted offers after the opening, and quadratic costs with changing limits. For the former, an independent enumeration of binding deadlines matches deposits within $8\times10^{-14}$ in the first three designs and $3\times10^{-11}$ in the fourth (Supplement S4). A nonlinear optimizer reproduces the three optima in Table~\ref{tab:costs} within $6\times10^{-12}$. With changing limits, direct minimization matches expenditure within $10^{-12}$ on four three-date problems (Supplement S2).
+
+\paragraph{Sensitivity to the opportunity forecast.}
+Freeze both schedules fitted at $p=.05$, $q=0$ and $Y=.50$. At $p=.04$ each recovers about $42.51\%$. At $p=.06$ each recovers about $56.54\%$. Both laws still satisfy the feedback requirement. Robustness rules out a cheaper acceleration at equal volume in each environment. It cannot make a fixed set of offers achieve the same volume in every environment.
+
+\section{Applications}\label{sec:applications}
+\subsection{Scheduling a phone take-back campaign}\label{sec:phones}
+Return to the opening example. Of 1,250 owners, 125 different owners receive a single offer each week for eight weeks. Each returned phone provides EUR~10 to split between the reward and processing. Suppose the program commits to a EUR~10 opening offer. Target at least 350 returns by week four and exactly 570 by week eight in expectation. Fixing the final count lets us compare costs for the same expected workload.
+
+\paragraph{From survey responses to a planning model.}
+The Italian ECOSWEEE survey reports that an incentive of EUR~5 would motivate 57\% of respondents who said financial incentives mattered to their smartphone disposal decision \citep[p.~25, Q18 and Q19]{ecosweee}. We model this subgroup. Treat $.57$ as a hypothetical response at half payment and let $s>.57$ be the unknown response at EUR~10. A power interpolation gives
+\[
+ p_s(r)=s r^\gamma,\qquad \gamma=\log(s/.57)/\log 2.
+\]
+Normalize $F(r)=r^\gamma$ and use $M_i(x)=\min\{.1s,.9(1-x)\}$. The stock cap never binds on the planned path. Cohort sizes are fixed in the forecast. As a stress test, allow word of mouth to generate up to one extra opportunity per ten additional returns ($b=.10$). The survey measures stated intent and supplies no estimate of this effect.
+
+
+
+\paragraph{A second segment meets the interim target.}
+At $s=.90$ and the prescribed slope $\lambda=\gamma b/(\gamma+1)$, a single shift fitted to 570 devices yields only $317.68$ expected returns by week four. Two segments at that slope meet both targets in expectation (Table~\ref{tab:phone}). The shifted policies make participation hyperbolic. The basic rule applies the hyperbola to the reward share, $r_i=T/(T+i)$, with $T$ fitted to 570 returns. It meets the interim target at $s=.90$ for EUR~3,315.74 but misses it by nearly 17 phones at $s=.80$.
+
+\begin{table}[!tbp]
+\centering\small
+\caption{Planning with eight cohorts and a fixed EUR~10 opening offer. The single shift fits the final volume alone. Both two-segment schedules meet the week-four target of 350 and the final target of 570 under each fitted response. Expected costs in euros use unrounded offers.}
+\label{tab:phone}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrr@{}}
+\toprule
+$s$ & Single shift $X_4$ (phones) & Piecewise cost & Exact cost\\
+\midrule
+.80 & 310.37 & 3,373.38 & 3,373.13\\
+.90 & 317.68 & 3,263.10 & 3,262.98\\
+.95 & 321.11 & 3,249.87 & 3,249.78\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{The costs of robustness and simplicity.}
+At $s=.90$ the optimum for $b=0$ costs EUR~3,261.05. Its radius is zero because consecutive interior offers coincide. Raising protection to $.10$ adds EUR~1.93. Using two shifted segments adds EUR~0.12 more, all before rounding.
+
+The longest shifted block spans four weeks. Extending the nominal law linearly from $(Y,.09)$ to $(1,0)$ gives $\rho=.09/(1-Y)$ without changing any path ending at $Y=.456$. The largest of the three excess factors is $E_3\approx.04343$. For this nominal model, Theorem~\ref{th:sharp} guarantees at least $1/(1+E_3)\approx95.84\%$ of optimal reserve funding. The fitted rule retains over 99.99\% (Supplement S5.4).
+
+\insight{Expected counts leave little margin.}{Assume independent responses at the fitted probabilities. The chance of collecting at least 350 phones by week four is 52.23\%. The chance of meeting that threshold and collecting at least 570 by week eight is 38.43\%. Both plans give the same rounded probabilities.}
+
+\paragraph{Cost of the opening requirement.}
+With the same targets, $s=.90$ and $b=.10$, letting the planner choose the first offer lowers optimal cost by EUR~124.41 to EUR~3,138.57. The optimizer opens at EUR~7.31. The refitted two-segment plan costs EUR~3,138.99. Only reported amounts are rounded.
+
+\paragraph{Rounding offers to whole cents.}
+With the EUR~10 opening restored, rounding changes expected returns by less than $.12$ phones at either deadline, yet all six schedules fail the test at $b=.10$ against rivals with continuous offers. At $s=.90$, a local adjustment of at most one cent per offer passes the test and meets the interim target if the final plan allows $.10$ extra expected phones (Supplement S5.5).
+
+\paragraph{Sensitivity to participation assumptions.}
+Keep the shifted offers fitted at $s=.90$ and fix uptake at EUR~5 at 57\%. For $s=.95$ the expected counts are $359.24$ and $572.61$. For $s=.80$ they fall to $331.12$ and $566.30$. Later returns offset much of the early shortfall. Since $p_s(r)=.57(2r)^\gamma$, a smaller exponent \emph{raises} uptake below EUR~5. All four late offers are below EUR~5, so late returns rise from 220 to 235.18.
+
+Alternatively, multiply all baseline probabilities by $8/9$. This also lowers uptake at EUR~10 to 80\%. Expected counts fall to $311.11$ and $506.67$, yet the normalized response and the shifted rule's radius of $.10243$ are unchanged. Holding uptake at EUR~5 fixed while lowering $s$ to $.80$ reduces the radius to $.07587$, below the required $.10$. Even with both anchors fixed, changing curvature can lower it to $.08752$ (Supplement S5.3).
+
+\paragraph{A feasibility check before optimization.}
+Under the original 57\% assumption, a EUR~5 floor in the last four weeks implies at least $500(.57)=285$ expected late returns. With 350 early returns in expectation, this exceeds the target by 65. At $s=.90$ a common late minimum cannot exceed $10(.44/.90)^{1/\gamma}\approx3.38$ euros. If 570 were a minimum, excess recovery would need a separate valuation.
+
+\subsection{Legacy claims during Bitcoin migration}\label{sec:bitcoin}
+In December 2026 Bitcoin developers proposed changes to how users authorize payments and revised the design under the name Waystone \citep{upgrade,waystone}. New signatures can protect funds moved to the new system. If an old signature becomes unreliable evidence of ownership, unrestricted spending could pay the wrong person. Freezing the funds could exclude legitimate owners who missed the deadline.
+
+One proposal permits restricted redemption of certain legacy claims and directs part of the proceeds to a reserve for miners, who process transactions and secure the ledger \citep{pwlr}. Table~\ref{tab:legacy} separates eligibility and volume limits from the division of an accepted claim. We take post-deadline claims as given and study how the split affects the timing of miner payments. The comparison leaves owners' decisions to migrate before the deadline outside the model.
+
+\begin{table}[!tbp]
+\centering\small
+\caption{\textbf{Decisions in proposed legacy claim rules.} A volume cap can delay settlement. A sharing rule divides the value once settlement occurs. The last row gives the basic rule studied here.}
+\label{tab:legacy}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.32\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Design & Decision for an eligible claim\\
+\midrule
+Hourglass V2 \citep{hourglass} & Limit outflow to one P2PK input and at most 1~BTC net per block.\\
+Restricted pool \citep{ivgi,armchair} & Set aside at least 90\% in the example and cap withdrawals at 0.1~BTC per block.\\
+Proof-of-Decay \citep{decay,optech430} & Reduce the claimant's allowance with time.\\
+PWLR v0.16.0 \citep{pwlr,pwlrlist} & Cap the allowance including fees at 25\%, limit volume and release a fraction of the reserve per block.\\
+\rowcolor{sea!7}\textbf{Basic hyperbola} & At $kT$ after grace, pay $1/(k+1)$ to the claimant and credit $k/(k+1)$ to the reserve. Set the payout rate separately.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{A common clock for eligible claims.}
+In our example, owners have a grace period to move to protected destinations, paying ordinary fees and contributing nothing to the reserve. After grace the same rule applies to every eligible claimant, including owners who waited. Eligibility, evidence and flow caps remain community decisions. Partial claims keep the original clock.
+
+With no floor period, the basic rule adds one reserve share every $T$ blocks to the claimant's one share, which includes ordinary fees. At $3T$ the allowance equals the quarter ceiling in PWLR. The community can publish an offset in advance. Setting $c=-.5$ extends full payment by half a period. Setting $c=.5$ starts the claimant at two thirds. The reserve-to-claimant ratio grows at the same rate during either decline.
+
+\paragraph{From deposits to miner payments.}
+Let $x_i$ now denote the value settled on date $i$. Credit deposits $(1-r_i)x_i$ to a reserve after it pays miners $m_i=\eta_i B_i$ from its opening balance $B_i$, where $0\le\eta_i\le1$. Starting at zero,
+\[
+ B_{i+1}=B_i-m_i+(1-r_i)x_i .
+\]
+A deposit can first reach miners on the next date.
+
+\paragraph{Comparing rules at equal total funding.}
+We use 96 monthly totals of gross P2PK inputs from January 2018 through December 2025 as irregular settlement weights \citep{flows}. The inputs sum to 48,550.20 BTC and may count value repeatedly. They provide a common calendar for an accounting experiment. They cannot identify eligible assets or predict responses to a migration.
+
+Set $T=12$ months. For the same flows, fit a constant share and an exponential decline to match the basic hyperbola's total deposits over eight years. All three rules therefore pay claimants the same aggregate allowance. They differ in which dates receive the most generous terms. The two comparison rules use the full history and are available only in hindsight.
+
+\begin{table}[!tbp]
+\centering\small
+\caption{\textbf{Timing at equal reserve funding.} Each rule deposits 33,142 BTC over 96 months on the same historical flows. Deposits and miner payments are cumulative BTC through month 24. Final share is the claimant allowance at the midpoint of month 96. At monthly midpoints $t$, allowances are constant, $1/(1+t/12)$, or $2^{-t/L}$ with $L\approx18.93$ months. The reserve pays miners $1/12$ of its opening balance each month.}
+\label{tab:replay}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Rule & Deposited & Paid & Final share\\
+\midrule
+Constant & 8,552 & 5,377 & 31.74\%\\
+Hyperbolic & 4,092 & 1,772 & 11.16\%\\
+Exponential & 3,074 & 1,216 & 3.03\%\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The hyperbola cuts the claimant share faster initially than the matched exponential, then leaves more for late claims. A single crossing and equal totals imply that cumulative hyperbolic deposits never trail exponential deposits (Supplement S5.2). Miners receive 45.8\% more by month 24 and the final claimant share is 3.69 times as large (Table~\ref{tab:replay}, unrounded values).
+
+\paragraph{The price of favoring early claimants.}
+Under the common release rule, cumulative miner payments with the constant split are at least as large as under either declining rule at every date. For fixed nonzero flows, $\bar r=\sum_i r_i x_i/\sum_i x_i$ matches total deposits. Under a declining rule, the average share per unit recovered through any date with positive volume is at least $\bar r$. The constant rule thus collects at least as much by every date and can reproduce any feasible payout stream of the declining rule with flexible release fractions.
+
+For splits fixed in advance, raising $c$ from $-.5$ to $.5$ multiplies two-year miner payments by $3.84$ and eight-year deposits by $1.17$ (Supplement S5.2).
+
+Generous early redemption terms favor prompt claims after the deadline but might also encourage owners to wait through grace. Fixed flows identify neither incentive. A date alone cannot distinguish an owner from another eligible signer or guarantee owners any positive aggregate payment without a lower bound on their success.
+
+\section{Discussion and conclusion}\label{sec:discussion}
+\paragraph{When a formula is useful.}
+Both methods use at most $2K-1$ scalar fits. The benchmark computes offers by backward recursion. For eight weeks a table suffices. For longer programs, participants can verify payments from the date and the published parameters in~\eqref{eq:design}.
+
+\paragraph{Where better information matters.}
+In the phone model, the opening requirement costs far more than using two segments. With the original offers fixed, lowering participation at EUR~10 from 90\% to 80\% leaves either plan about 19 phones short at week four if uptake at EUR~5 stays at 57\%, or about 39 short if participation falls proportionally at every offer. A pilot testing several offers could be more valuable than further price optimization. A firm deadline also calls for a planned mean above the required count.
+
+Test several feedback bounds before choosing one. Protection costs EUR~1.93 in the central phone scenario but more than half the reserve at 75\% recovery in Table~\ref{tab:costs}.
+
+\paragraph{Scope.}
+We fix the planned final volume. Valuing additional returns would require estimates of processing costs. We omit queues and strategic waiting. The Bitcoin replay leaves eligibility, delays, rounding and fees to protocol design.
+
+\paragraph{Conclusion.}
+Participants can verify hyperbolic sharing by counting one more reserve share per period. For linear participation in continuous time, the rule maximizes feedback tolerance when rewards decline immediately from full payment to a fixed positive final share without a prescribed floor (Theorem~\ref{th:hyper}). On discrete dates with a common power response and unrestricted offers after the opening, choose the slope for protection, fit the shift for volume and pool intervals for deadlines. If the funding bound is inconclusive, compute the exact benchmark. With other responses or changing limits, check robustness separately.
+
+\section*{CRediT authorship contribution statement}
+\textbf{Hung-Nghiep Tran.} Conceptualization, Methodology, Formal analysis, Investigation, Software, Data curation, Validation, Visualization, Resources, Project administration, Supervision, Writing (original draft), Writing (review and editing).
+\section*{Funding}
+This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
+\section*{Computational methods and data availability}
+The numerical results and figures can be reproduced using the supplied Python scripts without access to generative AI tools. The replication package contains the code, inputs, datasets, tests, results, and documentation. The supplementary material provides additional proofs, experimental specifications, and numerical checks. The author used OpenAI’s ChatGPT and Codex (GPT-6.3 Astra, GPT-6 Astra, and GPT-5.6 Sol) to help implement and test the optimization, simulation, and plotting code.
+\section*{Declaration of generative AI use}
+The author conceived the original ideas and directed the research. During the preparation of this work, the author used OpenAI’s ChatGPT and Codex to assist with literature searches, mathematical derivations, numerical analysis, figure preparation, and drafting and editing the English text. Throughout the research and writing process, the author continued to develop the ideas and analysis, critically reviewed the AI-assisted material, and revised the manuscript as needed. The author takes full responsibility for the content of the published article.
+\raggedbottom
+\printbibliography
+\end{document}

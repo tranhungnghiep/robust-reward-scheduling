@@ -72,7 +72,7 @@ class GainTests(unittest.TestCase):
         self.assertLess(abs(e - lo), 1e-27)
 
     def test_fixed_volume(self):
-        # Uniform cap margin for the seven response exponents in Table 5.
+        # Uniform cap margin for seven response exponents in the gain diagnostic.
         from fractions import Fraction as F
         u, b, volume = F(12, 59), F(1, 6), F(1, 10)
         self.assertEqual(1/(1+1/u+b), F(12, 73))

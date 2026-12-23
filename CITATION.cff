@@ -1,16 +1,17 @@
 cff-version: 1.2.0
-message: "Please cite this replication package and the accompanying research paper when using these results."
+message: "Please cite the paper and identify the version of the replication package used."
 type: software
-version: "24"
-title: "Replication package for Robust Reward Scheduling under Endogenous Participation: Hyperbolic Sharing and an Application to Bitcoin"
+version: "39"
+title: "Replication package for Robust Reward Scheduling for Asset Recovery: Hyperbolic Policies and Sharp Approximation Guarantees"
 authors:
   - family-names: Tran
     given-names: Hung-Nghiep
-    email: nghiepth@uit.edu.vn
     affiliation: "University of Information Technology, Vietnam National University, Ho Chi Minh City, Vietnam"
-abstract: "Numerical replication of robust scheduling, funding gaps, worst-case comparisons and the timing of deposits under hyperbolic sharing."
+repository-code: "https://github.com/tranhungnghiep/robust-reward-scheduling"
+url: "https://github.com/tranhungnghiep/robust-reward-scheduling/releases/tag/v39"
 keywords:
-  - Bitcoin
-  - mechanism design
+  - reward scheduling
+  - asset recovery
+  - robust optimization
+  - approximation guarantees
   - revenue sharing
-  - mining incentives

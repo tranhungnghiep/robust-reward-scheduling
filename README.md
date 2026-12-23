@@ -1,48 +1,54 @@
-# Robust Reward Scheduling under Endogenous Participation
-## Hyperbolic Sharing and an Application to Bitcoin
+# Robust Reward Scheduling for Asset Recovery: Hyperbolic Policies and Sharp Approximation Guarantees
 
-Hung-Nghiep Tran, University of Information Technology, Vietnam National University, Ho Chi Minh City. Research draft 24, 21 December 2026.
+Hung-Nghiep Tran · Research preprint v39 · 23 December 2026
 
-[Read the preprint and supplement (22 pages)](Robust-Reward-Scheduling-v24.pdf) · [LaTeX](manuscript/main.tex) · [Supplement source](supplement/supplement.tex) · [Citation](CITATION.cff)
+[Read the paper and supplement](Robust-Reward-Scheduling-v39.pdf) · [Article source](manuscript/Paper-A-v39.tex) · [Supplement source](supplement/Paper-A-v39-Supplement.tex) · [Earlier preprint](https://arxiv.org/abs/2612.33561v1)
 
-**Can a different reward schedule recover the same total value sooner without reducing funding for a common reserve?** Each claimant keeps part of the value recovered. Early recoveries can attract participants, but they also leave less to recover. We derive a sharp threshold for how strongly past settlements can increase future opportunities. Up to that threshold, a faster schedule must raise less. With linear participation and fixed endpoints, hyperbolic sharing uniquely maximizes this tolerance in continuous time when the claimant share declines immediately from full payment.
+How much does a recovery program pay for a reward rule that people can check for themselves? Under hyperbolic sharing, the claimant keeps one share and the reserve gains one share per period of delay. Shifting the curve and fitting a small number of segments lets a planner accommodate collection deadlines.
 
-The analysis also measures what that simple rule costs. In one four-year example, hyperbolic sharing retains 97.93% of optimal deposits at 63.17% settlement. When refitted to settle half the pool, it retains 83.29%. The Bitcoin application compares deposit and payout timing on a common history.
+This version develops a test for time-varying reward limits, an exact optimization benchmark and sharp bounds on how much reserve funding simple policies retain. The phone collection model compares the cost of two segments with the cost of fixing the first offer. The Bitcoin example compares payment timing under a common funding target using historical flows held fixed.
 
 ## Reproduce the results
 
-The [data](data/SOURCES.md), [reference results](results/), figures and LaTeX sources are included. After installing the dependencies, all analysis and tests run offline. The reference environment uses Python 3.10.13. Run these commands from the repository root.
+Use Python 3.10 (tested with 3.10.13) in a fresh environment with GNU Make. From the extracted directory run
 
     python3.10 -m venv .venv
     .venv/bin/python -m pip install -r requirements.txt
-    make PY="$PWD/.venv/bin/python" all
+    shasum -a 256 -c data/SHA256SUMS
+    make PY=.venv/bin/python all
 
-| Target | What it does |
-|---|---|
-| `make all` | Regenerate 20 CSVs and five figures, then run the tests and reconcile the manuscript tables |
-| `make verify` | Check the bundled results against the tests and reported numbers |
-| `make pdf` | Build the 14-page main article and 8-page supplement as a single PDF |
-| `make arxiv` | Rebuild the PDF and prepare the LaTeX source archive under build/ |
-| `make fetch` | Optionally download the complete original monthly table and HTML, then check the 96 study weights |
+The analysis and tests run offline after dependency installation. Make writes new CSV files under results/ and PDF plots under manuscript/figures/. The optional command make PY=.venv/bin/python fetch retrieves the longer public source series for inspection. The default analysis only needs the included input files. See data/SOURCES.md for provenance and usage terms.
 
-Use `PY=/path/to/python` with Make to select a Python environment. The PDF targets require a TeX Live installation with latexmk, BibTeX, elsarticle and newtx, plus Poppler's pdfunite. Neither the paper nor any numerical target needs the optional download. See [data provenance](data/SOURCES.md) for source URLs, checksums and limitations. Differences in numerical libraries can affect the last digits of computed results.
+For a quick check of the shipped results run make PY=.venv/bin/python verify. This runs the unit tests and checks numerical claims against the article and supplement sources in manuscript/ and supplement/.
 
-## Evidence map
 
-| Claim | Source and outputs |
-|---|---|
-| One reserve share per period | src/mechanism_figure.py, manuscript/figures/mechanism.pdf |
-| Threshold and maximum radius | src/radius.py, radius_witness.csv, radius_frontier.csv, threshold.pdf |
-| State-dependent pooling and nominal frontier | src/robust_pool.py, src/pooling_figure.py, robust_pool_frontier.csv, pooling_example.csv |
-| External volume targets and feedback tolerance | src/target_sensitivity.py, robust_pool_prefix_ceilings.csv, robust_pool_target_sensitivity.csv (blank retention means the fitted hyperbola fails the feedback requirement) |
-| Independent local optimization checks | src/solver_audit.py, audit_solver.csv, audit_precision.csv, audit_scaling.csv |
-| Refinement and gap decomposition | src/funding_gap.py, funding_gap.csv |
-| Faster rivals at 10% volume and response sensitivity | src/gain.py, gain.csv, gain_checks.csv, gain_local.csv, crossing.csv |
-| Diffusion and repeated contacts | src/feedback.py, feedback_grid.csv, feedback_persistent.csv |
-| Replay on fixed historical weights | data/SOURCES.md, src/history.py, src/replay.py, replay.csv |
+## Article and supplement
 
-All tabular outputs are in [results/](results/). See [vector figures](manuscript/figures/) for the plots. [Table checks](src/check_tables.py) connect numerical results to their reported values. [Tests](tests/) cover the model, inputs and numerical comparisons.
+- For the exact and shifted comparisons, run the commands in extension/README.md. That file details the parameter grids, external milestones, fixed-target constructions, independent enumeration, feasibility checks and frozen-policy replays. The extension is also part of make all.
+- Table 1 summarizes the decision rules and Table 5 compares the cited proposals. Table 2 uses extension/results/baseline.csv and dense.csv. Table 3 uses summary.csv. Table 4 uses extension/results/phone.csv. The opening-offer comparison in Section 8.1 uses extension/results/phone_opening.csv. Table 6 uses results/replay.csv for the historical profile at T = 12 months and phase = 0.5. Each rule uses the same 96 monthly weights and total deposits. For the separate comparison of preassigned shifts in Supplement S5.2, use results/offsets.csv. The phone application is a planning scenario, not observed outcomes. No individual survey records are used.
+- Figures 1 and 4 are produced by src/policy_intro.py, Figure 2 by src/policy_figures.py and Figure 3 by src/pooling_figure.py. The Makefile places all four in manuscript/figures under the filenames used by the article. Other plots are supporting diagnostics.
+- Additional scripts in src/ cover the feedback tests, constrained optimization checks, timing, refinement, and the supplementary comparisons. src/replay.py fits equal-budget comparators ex post and src/offsets.py uses preassigned shifts.
+- The supplied CSV files are reference outputs. Small numerical differences across platforms are possible. No source download is required. The bundled data and their licenses are documented in data/SOURCES.md.
 
-## Rights
+## Cross-checks for the supplement
 
-Software, build scripts and usage instructions are available under the [MIT license](LICENSE). Original numerical outputs in results/ and the mechanism illustration in manuscript/figures/mechanism.pdf are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Hung-Nghiep Tran (2026), cite the paper, link the license and identify changes. The author retains copyright in the article, supplement, typesetting sources and remaining figures. For third-party data, see [sources and notices](data/SOURCES.md).
+S1 checks the price test against a linear program. S2 uses the pooling and target-sensitivity checks. S3 gives the proof and extension/sharp.py implements the numerical checks. S4 documents the design in extension/run.py. S5 reproduces the historical comparison and distinguishes fitting a schedule from evaluating fixed offers. For S3 absolute losses use extension/results/construction.csv. For Table S4 and the local alternative use extension/results/cent_offers.csv. For Table S3, use extension/results/phone.csv at the central calibration and vary actual_s. The checker compares unrounded model outputs with the printed rows. The scripts for grid refinement and the faster-rival comparison provide additional diagnostics outside the five supplementary sections. No AI service is called to reproduce the tables or figures.
+
+Figure 1 shows how a fixed unit of value is divided at 0, T, 2T, 3T and 4T. In Figure 2B the shaded intervals refer to the middle trajectory. Each of the three curves has an eight-month decline. The full-payment interval in that experiment is endogenous. An externally mandated grace period would precede the calculation.
+
+The checks in extension/diagnostics.py generate extension/results/band_audit.csv (S2) and campaign.csv (S5). The former compares the three-date optimizer with direct minimization. The latter separates a deterministic funding guarantee from the probability of reaching realized counts under independent participation. For phone.csv, planning_radius refers to the original fit and replay_radius uses the new response at unchanged offers.
+
+For the two ways to reduce uptake at EUR 10 from .90 to .80 in Section 8.1, see extension/results/response_stress.csv and the last paragraph of extension/README.md. The tests compare the fixed-anchor results with phone.csv and the uniform results with exact proportional scaling.
+
+## Build the paper
+
+Use TeX Live with latexmk, elsarticle, biblatex-apa and Biber, and Poppler for pdfunite. The source directories include the figures. Run from the repository root.
+
+    (cd manuscript && latexmk -pdf -halt-on-error Paper-A-v39.tex)
+    (cd supplement && latexmk -pdf -halt-on-error Paper-A-v39-Supplement.tex)
+    mkdir -p build
+    pdfunite manuscript/Paper-A-v39.pdf supplement/Paper-A-v39-Supplement.pdf build/paper.pdf
+
+## Attribution and reuse
+
+The author's code, build scripts and usage instructions are distributed under the [MIT license](LICENSE). The author retains copyright in the manuscript, supplement, typesetting sources and figures, subject to licenses already granted for earlier material. The previously released outputs retain their original terms. Third-party inputs retain their own terms. See [data sources and notices](data/SOURCES.md).

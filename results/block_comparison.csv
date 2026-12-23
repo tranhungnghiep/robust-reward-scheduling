@@ -1,0 +1,7 @@
+n,K,pattern,blocks,stack,scan,max_path_error,deposit_error
+48,4,binding,4,4,10,0.0,0.0
+48,4,slack,1,7,4,0.0,0.0
+192,16,binding,16,16,136,0.0,0.0
+192,16,slack,1,31,16,0.0,0.0
+480,40,binding,40,40,820,0.0,0.0
+480,40,slack,1,79,40,0.0,0.0

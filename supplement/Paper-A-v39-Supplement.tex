@@ -1,0 +1,748 @@
+\documentclass[10pt,twocolumn]{article}
+
+% style
+\usepackage[a4paper,top=.88in,bottom=.85in,left=.73in,right=.73in,columnsep=.26in,headheight=13pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxmath}
+\usepackage{microtype,graphicx,booktabs,tabularx}
+\usepackage[american]{babel}
+\usepackage{csquotes}
+\usepackage[backend=biber,style=apa,natbib=true]{biblatex}
+\addbibresource{supplement-refs.bib}
+\setlength{\bibitemsep}{1.5pt}
+\renewcommand{\bibfont}{\small}
+\AtBeginBibliography{\raggedright}
+\usepackage{xcolor,xurl,caption,fancyhdr,flushend}
+\definecolor{navy}{HTML}{163E62}
+\definecolor{sea}{HTML}{006E68}
+\usepackage[colorlinks,allcolors=navy,pdftitle={Supplementary material for Robust Reward Scheduling for Asset Recovery: Hyperbolic Policies and Sharp Approximation Guarantees}]{hyperref}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries\color{navy}}{\thesection.}{.45em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{.45em}{}
+\titlespacing*{\section}{0pt}{9pt plus 2pt minus 2pt}{4pt}
+\titlespacing*{\subsection}{0pt}{6pt plus 1pt}{3pt}
+\titlespacing*{\paragraph}{0pt}{5pt plus 1pt}{.5em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\textsc{Robust Reward Scheduling}}
+\fancyhead[R]{\footnotesize\color{navy}Supplementary material}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\captionsetup{font=small,labelfont={bf,color=navy},skip=5pt}
+\urlstyle{same}
+\setlength{\emergencystretch}{1.45em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{prop}{Proposition}
+\newcommand{\E}{\mathbb E}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\pos}[1]{[#1]_+}
+\DeclareMathOperator{\Cov}{Cov}
+\raggedbottom
+
+\usepackage{colortbl}
+\newcommand{\insight}[2]{\par\smallskip\noindent\begingroup\setlength{\fboxsep}{6pt}\colorbox{sea!7}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\raggedright\textbf{\color{sea}#1}\enspace #2}}\endgroup\par\smallskip}
+\newcommand{\refsfile}{\printbibliography}
+
+\geometry{top=.75in,bottom=.70in,left=.71in,right=.71in}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{12pt plus 2pt minus 2pt}
+\hypersetup{pdfauthor={Hung-Nghiep Tran},pdftitle={Supplementary material for Robust Reward Scheduling for Asset Recovery: Hyperbolic Policies and Sharp Approximation Guarantees}}
+\fancyhead[R]{\footnotesize\color{navy}Supplementary material}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\newtheorem{lemma}{Lemma}
+\renewcommand{\thelemma}{S\arabic{lemma}}
+\renewcommand{\thetheorem}{S\arabic{theorem}}
+\newtheorem{cor}{Corollary}
+\renewcommand{\thecor}{S\arabic{cor}}
+\linespread{1.075}\begin{document}
+\twocolumn[{\begin{minipage}{\textwidth}
+{\small\color{sea}\sffamily SUPPLEMENTARY MATERIAL}\par\vspace{5pt}
+{\fontsize{15}{18}\selectfont\bfseries\color{navy}Robust Reward Scheduling for Asset Recovery:\par}
+{\large Hyperbolic Policies and Sharp Approximation Guarantees\par}
+
+\vspace{3pt}\textbf{Hung-Nghiep Tran}$^{a,b}$\quad{\small\texttt{nghiepth@uit.edu.vn}}\par
+{\small $^a$University of Information Technology, Ho Chi Minh City, Vietnam\par
+$^b$Vietnam National University, Ho Chi Minh City, Vietnam\par}
+\vspace{6pt}
+\textbf{Reading guide.} S1 proves the timing tests and the continuous design results. S2 proves optimality of pooling and checks the benchmark. S3 gives the sharp factor and matching examples. S4 describes the computational experiments. S5 documents the applications. Theorem numbers without an S refer to the article.
+\vspace{7pt}\par\hrule\vspace{10pt}
+\end{minipage}}]
+\thispagestyle{plain}
+
+
+\section{Robustness and the shape of the reward curve}
+\subsection{Continuous time and the two boundary periods}
+We give the proofs of Theorems 1 and 2 and Proposition 1. Use the continuous model and regularity conditions in Section 5 of the article. Write $u=F(r)$ for participation and $\widetilde X-X=\Delta$ for the rival's lead.
+
+\paragraph{Reward sensitivity.}
+For example, if $F$ is the distribution of a private cost $c$ per unit, an agent accepts when $c\le r$. Write $\psi$ for payment per opportunity, $P$ for marginal payment and $L$ for the marginal saving from an additional opportunity.
+\begin{equation}\label{eq:psi}
+ \psi(u)=uF^{-1}(u),\quad
+ P(u)=\psi'(u),\quad L(u)=uP(u)-\psi(u).
+\end{equation}
+Assume $\psi$ is strictly convex and $C^1$ on $[0,1]$ with finite one-sided derivatives, and $C^2$ with $\psi''>0$ on $(0,1]$. With a positive density $f$, the marginal payment $P= c+F(c)/f(c)$ is the procurement virtual cost at $c=F^{-1}(u)$ (see Section 2 of the article). For a fixed flow $x$, the required payment is $m\psi(x/m)$ when opportunities have mass $m$. Its derivative in $m$ is $-L(x/m)$. Thus an extra opportunity saves $L$ in payments at the margin. All $F(r)=r^\gamma$, $\gamma>0$, meet these assumptions.
+
+\paragraph{Grace period, decline and floor period.}
+A program may guarantee a minimum reward $r_{\min}=F^{-1}(q)>0$. We call the final interval on which the offer stays at that minimum the \emph{floor period}. The rule can then have three phases. It pays in full, declines and finally pays the guaranteed minimum. The full-payment phase can include an extension beyond an externally fixed grace period. Either flat phase can have zero duration. The basic hyperbola without a positive minimum never reaches zero at a finite date.
+
+\paragraph{Why only the middle matters for acceleration.}
+During an initial interval at the ceiling the rival cannot lead. During a terminal interval at the floor it cannot erase a positive lead. Thus $\Delta=0$ on both intervals. To see the strict comparison, write
+\[
+ \dot\Delta=s(t)u\Delta + M(t,\widetilde X)(\widetilde u-u),
+\]
+with $s$ the bounded spatial secant slope, set to zero at a tie. An integrating factor preserves the sign of the forcing. Equal paths imply equal controls almost everywhere since rates are positive. Conversely any acceleration on the intervening interval with the same entry and exit states extends by copying the two ends. The cost difference is unchanged. The same reasoning applies to prescribed outer policies when all schedules must follow them.
+
+\paragraph{Proof of Theorem 1.}
+The criterion is $-\dot P\ge\beta L$ almost everywhere on $q<u<1$.
+
+\begin{proof}
+Strict convexity and $\psi(0)=0$ give $L>0$ at positive participation. Set $m=M(t,X)$, $\widetilde m=M(t,\widetilde X)$ and
+$R=\psi(\widetilde u)-\psi(u)-P(\widetilde u-u)$.
+The payment rate difference equals $P\dot\Delta+L(m-\widetilde m)+\widetilde m R$. Integration by parts gives
+\begin{align}
+ \widetilde Q-Q
+ &=\int_0^H[-\dot P\Delta+L(m-\widetilde m)+\widetilde m R]\,dt\notag\\
+ &\ge\int_0^H[(-\dot P-\beta L)\Delta+\widetilde m R]\,dt .
+ \label{eq:ctdecomp}
+\end{align}
+Only the interior can contribute to the first term. Strict convexity makes the remaining integral positive for a strict acceleration.
+
+For the converse, failure implies $\beta>0$ and a smooth interior interval with $\dot P+\beta L>0$. Up to $Y$ take $M(x)=a+\beta x$ with
+$a=\beta Y/(\exp(\beta\int_0^H u\,dt)-1)$. This gives $X(H)=Y$. Above $Y$ multiply by $1-[(x-Y)/(1-Y)]^2$ to satisfy the stock and slope conditions. Set $\widetilde X=X+\epsilon h$ for a smooth nonnegative nonzero $h$ supported strictly inside the interval. Participation changes by $O(\epsilon)$ within the band. The first line of~\eqref{eq:ctdecomp} gives
+\[
+ \widetilde Q-Q=-\epsilon\int_0^H(\dot P+\beta L)h\,dt+O(\epsilon^2)<0 .
+\]
+\end{proof}
+
+\paragraph{The change of variable in Theorem 2.}
+Set $q=0$.
+
+For a general response the same argument uses a transformed ratio. Define the decreasing function
+\begin{equation}\label{eq:potential}
+ \Phi(u)=\int_u^1
+ \frac{\psi''(v)}{v\psi'(v)-\psi(v)}\,dv,\qquad u>0.
+\end{equation}
+It maps $(0,1]$ onto $[0,\infty)$. Indeed, the derivative of the denominator with respect to $v$ is $v\psi''(v)$, so the integral dominates the log ratio of the denominator at one to its value at $u$, which tends to infinity as $u\downarrow0$. Writing $w(t)=\Phi(u(t))$, the test is simply $\dot w\ge\beta$ almost everywhere where $w>0$. For linear participation $w=2(1-r)/r$.
+
+\begin{proof}[Proof of Theorem 2]
+Since the schedule declines immediately from full payment, the test covers the entire open interval. The essential infimum of $\dot w$ cannot exceed its time average $w(H)/H$. Equality requires a constant derivative almost everywhere, proving the first claim. For the second, the path $w(t)=bt$ gives terminal settlement continuous and strictly decreasing in $b\ge0$, from full-reward settlement to zero in the limit. This follows from scalar comparison and continuous dependence on the control, since $\Phi^{-1}(bt)\to0$ for every $t>0$ as $b\to\infty$. Any reference of radius at least $b$ satisfies $w(t)\ge bt$. Its participation is therefore everywhere weakly lower, and strictly lower on an interval unless the paths coincide. Strict comparison proves uniqueness at the matched target.
+\end{proof}
+
+\paragraph{Proof of Proposition 1 and Corollary 1.}
+Now allow $0\le q<1$ and set $w_q=\Phi(q)$, with $w_0=\infty$. The fit clips $c+\beta t$ to $[0,w_q]$ before applying $\Phi^{-1}$.
+
+\begin{proof}
+As $c$ increases from $-\beta H$ to $w_q$, volume decreases continuously between the two extremes, strictly in the interior by scalar comparison. For $q=0$ the lower volume is approached in the limit. The fitted path satisfies the test with equality wherever free.
+
+Once a robust rival has lower participation, its transformed value $\widetilde w$ lies above the fit. Until reaching the floor it grows at least as fast as $\beta$, while the fitted value grows at most that fast. At the floor participation stays weakly lower. The rival can therefore cross only from above to below in participation. Before crossing it cannot trail in cumulative recovery. Afterwards a deficit would persist until the deadline. Every distinct feasible rival thus accelerates the fit and pays more by Theorem~1.
+\end{proof}
+
+For Corollary~1, the free segment traverses $[0,w_q]$ at speed $\beta$. Both ends occur when $w_q-\beta H<c<0$. In Fig.~2B of the article, the middle schedule pays in full for two months, declines for eight and pays the minimum for two. Delaying the decline by a month shortens the floor period by a month. The opportunity law sets the position of the decline through the fitted target. If a limit ceases to bind, only part of the curve may remain. Thus the floor period is optional. Prescribing a minimum does not by itself make the schedule reach it.
+
+\subsection{Proof and implementation of the discrete test}
+Use the price test in Theorem 3 of the article. The local net value is $C_i(z)=\max_{v\in J_i}[zv-\psi_i(v)]$, with maximizer $f_i(z)$. The preceding date must cover $H_i(z)=z+\max\{b_i C_i(z),-C_i(z)\}$. A price $z_i$ must implement $u_i$ on $J_i$, and each preceding price must satisfy $z_{i-1}\ge H_i(z_i)$. Write $P_i=\psi_i'(u_i)$.
+
+\begin{proof}
+Let $m_i=M_i(X_i)$ and $\widetilde m_i=M_i(\widetilde X_i)$. Write $s_i$ for the secant slope between these states, or zero at a tie. Put
+\[
+ R_i=\psi_i(\widetilde u_i)-\psi_i(u_i)-z_i(\widetilde u_i-u_i).
+\]
+The first condition makes $R_i$ nonnegative and strictly positive for a changed action. The payment difference on date $i$ equals
+\[
+ z_i(\Delta_{i+1}-\Delta_i)-s_i C_i(z_i)\Delta_i+\widetilde m_i R_i .
+\]
+Summation gives a coefficient of each internal lead at least $z_{i-1}-H_i(z_i)$. Thus every acceleration costs strictly more.
+
+For the converse, the prices implementing $u_i$ obey a lower bound $P_i$ if $u_i>\ell_i$ and an upper bound $P_i$ if $u_i<h_i$. Missing bounds are infinite in the corresponding direction. For $y>x$,
+$0\le C_i(y)-C_i(x)\le y-x$, so $H_i$ is continuous and nondecreasing. It tends to $-\infty$ at the lower end since $\ell_i<1$.
+
+Sweep backward from continuation value $-\infty$. At date $i$ raise the incoming value to the local lower bound if needed. Reject if the result $z_i$ exceeds the upper bound. Otherwise pass $H_i(z_i)$ to the preceding date, using $H_i(-\infty)=-\infty$. At a finite accepted price use $C_i(z_i)=z_i u_i-\psi_i(u_i)$. Each step chooses the smallest possible value. A successful sweep admits finite prices by replacing the initial seed with a sufficiently negative number.
+
+At rejection, date $i$ permits an increase. The excessive continuation traces to a later date $j$ that permits a reduction and supplied its marginal price. Between the two dates, including $j$, each update takes the larger of
+\[
+ (1+s u_k)z_k-s\psi_k(u_k),\qquad s\in\{-1,b_k\}.
+\]
+Increasing the first action, propagating that lead and closing it at $j$ gives a first-order cost equal to the local upper bound less the rejected continuation per unit advanced. This is strictly negative. The construction below realizes all the selected slopes simultaneously, approximating $-1$ from above, and proves the claim at each attainable volume.
+\end{proof}
+
+\paragraph{A compulsory payment.}
+
+Consider three dates, $F(r)=r$ and rewards $(.32,.90,.20)$. The middle payment is compulsory for everyone. The outer dates are free. Let $M_0(x)=.1(1-x)$, $M_1(x)=.9(1-x)$ and $M_2(x)=\min\{.05+.1x,.9(1-x)\}$. Raising the first share to $.33$ advances $.001$ of the pool. At the compulsory date fewer assets remain and the lead contracts to $.00019$. A final share of about $.198528$ closes the lead exactly before rounding. Total expenditure falls by $.0001555$ of opening value. The saving comes from avoiding expensive payments at the middle date.
+
+In the three-date example the last action passes back $.404$. At the mandatory offer the best net value is $.9(.404)-.81=-.4464$. Depletion raises the required opening price to $.8504$, above the available $.64$. Using only the upper slope $.1$ would pass back $.35936$ and miss the violation.
+
+\paragraph{Constructing a cheaper acceleration.}
+At the first rejection in the backward sweep, the continuation at $i$ exceeds $P_i$ and $u_i<h_i$. Follow the continuation to the first later date $j$ at which the lower endpoint $P_j$ determined the accepted price (including ties). Such a date exists since the starting seed is $-\infty$. Here $u_j>\ell_j$. For $i<k\le j$ choose $s_k\in\{-1,b_k\}$ maximizing $(1+s_ku_k)z_k-s_k\psi_k(u_k)$. With $A_k=1+s_ku_k$ the difference between $P_i$ and the rejected continuation is
+\[
+ D_{ij}=P_i+\sum_{k=i+1}^j s_k\psi_k(u_k)
+ \prod_{r=i+1}^{k-1}A_r-P_j\prod_{r=i+1}^j A_r<0 .
+\]
+Replace each limiting slope $-1$ with a slightly larger value. By continuity $D_{ij}<0$ persists and every $A_k$ becomes strictly positive. Use slope zero elsewhere.
+
+\paragraph{Prescribing the volume.}
+For a nonzero reference the attainable interval is
+\[
+ 0<Y<1-\prod_{k=0}^{n-1}(1-u_k).
+\]
+This follows in one direction by the strict stock constraint, including strict survival at any finite date with a full payment. In the other direction solve $1-\prod_k(1-\theta u_k)=Y$ for the unique $\theta\in(0,1)$. Compute the reference states with $m_k=\theta(1-X_k)$. Fix $0<\eta<\theta<\kappa<1$. Define
+\begin{align*}
+ M_k(x)&=\min\{\kappa(1-x),\\[-2pt]
+ &\qquad\max\{\eta(1-x),m_k+s_k(x-X_k)\}\}.
+\end{align*}
+Adding $x$ to each line gives strictly increasing functions. Subtracting $b_kx$ gives nonincreasing functions. Both properties survive finite minima and maxima, establishing the required secants. All bounds are slack in a neighborhood of the respective reference states, so these maps realize the chosen slopes simultaneously.
+
+Raise $u_i$ by $\epsilon/m_i$ and copy the intervening actions. The lead starts at $\epsilon$, propagates by $\Delta_{k+1}=A_k\Delta_k$ and closes exactly with
+\[
+ \widetilde u_j=u_j-A_j\Delta_j/(m_j+s_j\Delta_j).
+\]
+Copy the remaining actions. For small $\epsilon>0$ both changes stay within their bands and all perturbed states stay in the local affine regions. Differentiating gives $\widetilde Q-Q=\epsilon D_{ij}+o(\epsilon)<0$. The witness changes only two actions, although the intervening flows generally change.
+
+\paragraph{Why exclude a compulsory full payment?}
+Let $\psi(u)=u^2$, $b=0$, $J_0=J_2=[0,1]$, $J_1=\{1\}$ and $u=(.25,1,0)$. Any lead survives the compulsory middle date by strict state order. It cannot close on the last date because the reference recovers nothing there. Thus no acceleration exists, yet $z_0=.5$ and $H_1(z)\ge1$ for every finite $z$. This explains the restriction $\ell_i<1$ for interior dates.
+
+\paragraph{A sharp bound per unit of lead.}
+For $\tau\ge0$ use $H_i(z)-\tau$ in the backward pass. The same summation shows
+\[
+ \widetilde D-D\le \tau\sum_{k=1}^{n-1}\Delta_k.
+\]
+Conversely a rejection replaces $D_{ij}$ in the margin by $D_{ij}+\tau\sum_{k=i+1}^{j}\prod_{r=i+1}^{k-1} A_r<0$. The second term is exactly the first variation of the lead penalty. The same construction therefore violates the bound, at each attainable positive volume. A sufficiently large $\tau$ permits the choice $z_i=P_i$ at every date, and the finitely many sweep inequalities are closed in $\tau$. Hence the smallest passing value is attained.
+
+\paragraph{Unrestricted offers and the universal slope.}
+Corollary 2 of the article requires $P_{i-1}-P_i\ge bL(u_i)$ whenever $u_{i-1}<1$ on a nonincreasing schedule.
+
+For linear participation the test reduces to $2(r_{i-1}-r_i)\ge b r_i^2$ after the full-reward prefix. For $r_i=T/(T+i)$ and $n\ge3$, the largest admissible $b$ is
+\[
+ \min_{2\le i<n}\frac{2(r_{i-1}-r_i)}{r_i^2}
+ =\frac{2}{T}\frac{T+n-1}{T+n-2},
+\]
+where $T$ is measured in periods.
+
+
+\paragraph{Why the shifted rule passes.}
+For $u_i=r_i^\gamma$ and $\alpha=1/\gamma$, Corollary~2 requires
+$u_{i-1}\ge u_i(1+\alpha\lambda u_i)^\gamma$ when the preceding share is below one. With positive participation this is equivalent to a lower bound on the reciprocal increment,
+\[
+ \frac1{u_i}-\frac1{u_{i-1}}\ge
+ f(u_i)=\frac{1-(1+\alpha\lambda u_i)^{-\gamma}}{u_i}.
+\]
+Convexity of $(1+z)^{-\gamma}$ gives $f(u)\le\lambda$. Once participation falls below one, its reciprocal increases by $\lambda$ within a segment and by at least $\lambda$ across a join. A full prefix and a zero suffix are harmless. For moving limits, clipping offers can fail. Use Theorem~3 to check the result.
+
+\paragraph{Why this slope?}
+Suppose at least two dates remain after any prescribed opening and offers are unrestricted on all of them. Then $\lambda$ is the smallest constant slope of reciprocal participation that guarantees robustness for every shift. Indeed, $f(u)\to\lambda$ as $u\downarrow0$. For any smaller nonnegative slope, a sufficiently large intercept violates the test on the first two free dates. A particular target may allow a smaller slope.
+
+\subsection{Continuous extensions with a positive floor}
+Let $0<q<1$ and allow measurable references in $[q,1]$ with the smoothness assumptions on $\psi$ from the article. Allow $M_x\le\beta(t)$ for continuous $\beta\ge0$. A reference is robust exactly when it has a nonincreasing representative and, on the open interval $I$ between its initial ceiling and terminal floor, its transformed participation satisfies
+\[
+ d\Phi(u(t))\ \ge\ \beta(t)\,dt
+\]
+as measures. Values at isolated points do not matter. Use the interior of the interval left after removing both maximal boundary segments up to null sets.
+
+\paragraph{Order.}
+Without a nonincreasing representative there are ordered Lebesgue points with strictly increasing values. Otherwise the full-measure set of Lebesgue points extends monotonically. Take separated neighborhoods and equal positive-measure subsets with all earlier values uniformly below the later ones. On $x\le Y$ set $M=Y/\int_0^H u\,dt$, tapering above $Y$ as in Theorem 1. Add a small common increment to the earlier actions and subtract it on the later set. The paths finish together and stay at or below $Y$ by nonnegative flow. Strict increase of $P$ gives a cheaper acceleration.
+
+\paragraph{Measure comparison.}
+For a monotone representative, $-P$ and $\Phi(u)$ have bounded variation with nonnegative singular derivatives. Their absolutely continuous densities satisfy $(-P)'(t)=L(u(t))\,(\Phi\circ u)'(t)$ almost everywhere. Thus $d(-P)\ge L\beta\,dt$ and the displayed test are equivalent by comparison of the densities. Integration by parts in the payment identity gives
+\[
+ \widetilde Q-Q\ge \int_I\Delta\,d(-P)
+ -\int_I\beta L\Delta\,dt+\int_0^H\widetilde m R\,dt .
+\]
+Boundary separation makes the endpoint terms zero. The remainder is strictly positive for an acceleration.
+
+If the measure condition fails, choose a nonzero smooth $f\ge0$ with compact support in $I$ and negative integral against $d(-P)-\beta L\,dt$. Use $M(t,x)=a+\beta(t)x$ through $Y$ with
+\[
+ a=Y\left/\int_0^H u(s)\exp\left(\int_s^H\beta(t)u(t)\,dt\right)ds\right. .
+\]
+The same quadratic taper applies above $Y$. The perturbation $\widetilde X=X+\epsilon f$ induces
+\[
+ \widetilde u-u=\epsilon\frac{f'-\beta u f}{M(t,X)+\epsilon\beta f}.
+\]
+On the support there is uniform slack in the controls almost everywhere and in the state below $Y$. Hence the cost change has negative first variation and an $O(\epsilon^2)$ remainder. This proves necessity. For a single terminal volume strictly between the all-floor and all-ceiling outcomes, the single-crossing proof of Proposition 1 applies with $\beta t$ replaced by $\int_0^t\beta(s)\,ds$. The decline traverses a fixed amount $\Phi(q)$ of integrated feedback when both boundaries bind. Its calendar duration is invariant for constant positive $\beta$.
+
+
+\subsection{Independent checks of the price test}
+\paragraph{Independent price test.}
+For a fixed action sequence, write $d_i$ for a first-order lead, $t_i$ for the opportunity change and $w_i$ for the action change multiplied by the reference opportunity mass. Minimize
+\[
+ \sum_i [\psi_i(u_i)t_i+P_i w_i]
+\]
+subject to $d_0=d_n=0$, $d_i\ge0$, $\sum_i d_i\le1$ and
+\[
+ -d_i\le t_i\le b_i d_i,\quad
+ d_{i+1}=d_i+u_i t_i+w_i.
+\]
+Require $w_i\ge0$ at a floor and $w_i\le0$ at a cap, imposing both at a fixed action. Multiplying the certificate by the leads bounds this objective below by $-\tau$. The construction in S1.2 approaches the bound after normalizing the sum of leads, so the negative minimum gives the least passing $\tau$. This linear program uses no prices. The implementation in \texttt{review\_checks.py} uses 2,400 random instances of 2 to 13 periods, including singleton bands and convex costs with signed offsets to test the mathematics outside the economic examples. The price sweep and linear program accept the same 479 instances. Their thresholds agree within $10^{-8}$.
+
+For rejected instances with fewer than eight dates, $\sum_i u_i>.25$ and objective below $-.001$, we construct finite deviations at $.10,.50,.95$ times the attainable supremum. All $746\times3=2{,}238$ comparisons produce a cheaper acceleration. This margin limits cancellation. An independent enumeration of start and end dates and extreme slopes in \texttt{check.py} also tests the binary decision. Among 3,000 trials there were 1,035 passes and no disagreements. In 800 comparisons with constructed robust competitors, 753 included rising actions. The maximum violations of path, endpoint and cost order were below $10^{-12}$.
+
+
+\section{Pooling and optimality checks}
+\subsection*{Proof of Theorem 4 and the shifted-policy comparison}
+We use the nominal transitions of Section 3 and the prices of Theorem 3 of the article. Algorithm 1 uses larger levels for more generous participation curves.
+
+\paragraph{Levels for shifted curves.}
+For slope $\lambda$ and shift $c$, take $v=1/(1+[c+\lambda(n-1)]_+)$ at the common final date. For $0<v\le1$ the participation profile is
+\[
+ a_i(v)=\big[\max\{1,v^{-1}-\lambda(n-1-i)\}\big]^{-1},
+ \quad a_i(0)=0.
+\]
+A larger level corresponds to a smaller shift. At $v=1$ all offers are full. At $v=0$ the limiting curve is zero. Use the smallest level reaching the block endpoint, even on a plateau. Merge equal levels. For either family, convert participation to rewards by $F_i^{-1}$, with $F_i=F$ for a common response.
+
+\paragraph{Levels for the exact benchmark.}
+Generate a profile over the full horizon from a single terminal price $v$ as follows.
+\[
+ Z_{n-1}(v)=v,\quad Z_{i-1}(v)=H_i(Z_i(v)),\quad
+ a_i(v)=f_i(Z_i(v)).
+\]
+Every $Z_i$ is continuous, nondecreasing and onto $\mathbb R$. Every $a_i$ is continuous and nondecreasing, reaching both action limits at finite levels. Choose a common finite interval containing levels for the all-floor and all-cap schedules.
+
+Given a certificate, set $v_i=\max Z_i^{-1}(z_i)$. Since $Z_{i-1}(v_i)=H_i(z_i)\le z_{i-1}$, we have $v_{i-1}\ge v_i$. Conversely any nonincreasing levels give a certificate by $z_i=Z_i(v_i)$. Clipping all levels to the common interval preserves order and actions. Thus the algorithm can order levels even when payments increase.
+
+\begin{proof}
+For $a<c<j$ let $v_{aj}$ denote a fitted level. Then
+\[
+ \min(v_{ac},v_{cj})\le v_{aj}\le\max(v_{ac},v_{cj}).
+\]
+A level below both misses $Y_c$ and would miss $Y_j$ even starting the second block at $Y_c$. The larger level, when finite, meets both by state order. This averaging property connects the algorithm to generalized pooling (see Section 2 of the article).
+
+Each insertion changes only a suffix. Its last merge gives the new suffix a level at least as high as the leftmost absorbed old block. Since the old levels were decreasing, no old action on that suffix falls. Hence earlier marks remain satisfied. An infinite level forces another merge unless the block already starts at zero, when full caps miss the target. On success every endpoint is exact and the levels decrease across blocks, giving a certificate.
+
+Any feasible robust competitor starts and ends each fitted block at or above the fitted state. A first deficit within it requires a strictly lower action, hence a strictly lower implementing price. This price inequality persists to the next date within the block. Indeed, a weakly higher next price would force a weakly higher current price by the price test in Theorem~3, monotonicity of $H_i$ and equality in the fit. Thus later actions on the block stay weakly lower, even on flat parts of their price maps. Strict state order would carry the deficit to the endpoint, a contradiction.
+
+Distinct actions imply distinct paths because opportunities are positive. Every other robust feasible policy therefore accelerates the fit and pays strictly more by Theorem~3. Each retained mark adds one block and each merge removes one, giving at most $2K'-1$ fits.
+\end{proof}
+
+\paragraph{What pooling guarantees for the shifted family.}
+Assume unrestricted offers after the prescribed opening and fix a common slope. The averaging argument applies because shifted profiles are continuous, ordered and span both limits. Among schedules with nondecreasing shifts meeting the targets, pooling gives the pointwise least cumulative recovery. A first deficit within a block would require a larger shift than the fit's. The rival's later actions on that block would stay weakly lower, preventing it from meeting the endpoint. If the fit is robust, every distinct rival therefore pays more. This holds for the power response and slope in S1.2.
+
+\paragraph{Why path order alone does not settle cost.}
+Take two dates, $b=.2$, $\lambda=.1$, $F^{-1}(u)=1.4u-.4u^2$ and $M_i(x)=\min\{.1+.2x,.9(1-x)\}$. Here $\psi''(u)=2.8-2.4u>0$. Require $X_1\ge.07$ and $X_2=112/675$. A common shift of $.25$ gives participation $(4/5,20/27)$ and exceeds the first target, so pooling fits this curve. The alternative $(81/100,11465/15687)$ also has ordered shifts, as seen from $c_i=1/u_i-1-.1i$ at $i=0,1$. It finishes at the same volume but pays $.13934741$ versus $.13936945$. This cheaper acceleration shows why a general response requires a separate robustness check.
+
+\paragraph{Computing the unrestricted benchmark.}
+With a common response and unrestricted shares the simpler participation recursion follows from Corollary~2.
+\begin{equation}\label{eq:robuststep}
+ G(v)=P^{-1}\big(\min\{P(1),P(v)+bL(v)\}\big).
+\end{equation}
+Set terminal participation to $v\in[0,1]$ and iterate $G$ backward. This generates the same action profiles, since $C_i(z)=0$ below the zero-action threshold and prices above $P(1)$ propagate full participation. For $F(r)=r^\gamma$ a block satisfies
+\begin{equation}\label{eq:powerstep}
+ r_{i-1}=\min\{1,r_i+b r_i^{\gamma+1}/(\gamma+1)\}.
+\end{equation}
+
+For $b=0$ and $M_i(x)=\rho_i(1-x)$, a constant level $v$ adds $\sum_i-\log(1-\rho_i v)$ to negative log survival across the block. This gives the ascending allocation special case of Section 5.
+
+\subsection{Direct comparison for Algorithm 1}
+From each binding mark $a$, take the largest required level $v_{aj}$ over later marks and continue to the last maximizer $j$. On feasible instances this level is finite, meets all intervening marks and reaches $Y_j$ exactly. Propagating that same profile from $Y_j$ still meets all subsequent marks. Hence successive chosen levels cannot increase. The path comparison in Theorem 4 establishes path minimality. At most $K+(K-1)+\cdots+1$ scalar solves are needed. Both implementations use the same profile model. Section S2.3 optimizes the rewards independently.
+
+\paragraph{A limitation of additive coordinates.}
+For $M(x)=(p+qx)(1-x)$, write $T_v(x)=x+vM(x)$. Direct expansion gives
+\[
+T_v(T_u(x))-T_u(T_v(x))=quv(v-u)M(x)^2.
+\]
+For $q>0$ and distinct positive controls these transitions fail to commute in the interior. Thus no common injective change of state converts every transition to a translation $z(T_u(x))=z(x)+g(u)$. Pooling relies only on order preservation here.
+
+\subsection{Block pooling with a positive bound}
+With unrestricted offers, \texttt{robust\_pool.py} uses the terminal reward as its profile parameter. The participation parameter in the unrestricted recursion is this reward raised to $\gamma$. For each block, propagate the state from its left target. Solve for the terminal parameter of the profile by Brent's method, checking whether the full profile can meet the right target. For a flat root interval at full payment the code bisects for the smallest saturating parameter. It treats shortfalls below $2\times10^{-14}$ at full payment as numerical error. Both the stack and the all-endpoints method use this block solver. In the latter, from a binding date take the largest required level across all later marks, use the profile up to the last maximizer and repeat. We report the number of block solves, excluding internal root iterations.
+
+\paragraph{Checks against the direct scan.}
+Of the 2,400 random instances, 1,863 contained a locally infeasible interval and 962 reached full initial payment. Some instances required $2K-1$ stack solves. We found no violation of path minimality or funding optimality above $10^{-10}$ in 2,136 feasible random comparisons and 780 grid comparisons. The annual example uses \texttt{pooling\_figure.py}. It exports the local levels, pooled levels and path comparisons in \texttt{pooling\_example.csv}.
+
+\paragraph{Random paths.}
+With Python random seed 334521, sample $n$ uniformly from 3 through 16, $\gamma$ uniformly from $\{.5,1,2\}$ and $b$ from the list $(0,0,.05,.2,.5,.85)$. Independently draw $p_i$ uniformly on $[.005,.45]$ and $q_i$ conditionally uniformly on $[0,\min(.88-p_i,b+p_i)]$. Then $M_i=(p_i+q_iX)(1-X)$ obeys the slope bound and strict state order. Include each interim check with probability $.7$. At each selected date including the horizon, multiply full-reward progress by a uniform $[0,1]$ variate with probability $.75$. Otherwise multiply by $.85$, replaced by one on every fifth instance starting with the first. Take the running maximum. This produces lower bounds and a feasible terminal target.
+
+Independently generate three sets of decreasing profile parameters per instance by sorting uniform variates and multiplying by a common scale, clipping at one. Each date uses that date's value of its selected profile. Solve for the scale matching terminal volume. Keep only competitors meeting the progress targets within $10^{-10}$. These challengers need not be optimal. The tests compare paths, payments, profile inequalities and the direct solution.
+
+\paragraph{Small grid.}
+For $n=4,5$, $b=0,.2,.6$ and $\gamma=.5,1,2$, use $p_i=.10+.02(i\bmod3)$ and $q_i=.095+b(i\bmod3)/2$. Enumerate nonincreasing rewards on $\{.2,.4,.6,.8,1\}$ satisfying the discrete robustness condition. For each sequence, retain its exact terminal amount and require 89\% of its progress at dates $1,\lfloor n/2\rfloor,n-1$. The optimum is free to use intermediate reward values. The files \texttt{robust\_pool\_checks.csv} and \texttt{robust\_pool\_frontier.csv} give verification summaries and the monthly funding calculations.
+
+\paragraph{Independent check with changing limits.}
+Take three rewards $(u,h,w)$ with linear response, $h=.8$ mandatory, $u\in[0,U]$, $w\in[.1,.6]$, $M(x)=a(1-x)$ and $a=b=.2$. Only the first date can start a lead that closes later. Unless $u=U$ or $w=.1$, the marginal cost of advancing one unit must satisfy
+\[
+ 2u+s h^2-(1+s h)(2w+bw^2)\ge0
+ \quad(s=-1,b).
+\]
+Indeed the middle date adds $s h^2$ in cost per unit lead and leaves a lead of $1+s h$. The last date saves most at slope $b$. These endpoint tests are sufficient by S1.2. Fixing $Y$ gives $(1-au)(1-ah)(1-aw)=1-Y$, so $w$ decreases with $u$ and both tests become easier. The feasible values form an interval, possibly a singleton. We minimize
+\[
+ Q/a=u^2+(1-au)\{h^2+(1-ah)w^2\}
+\]
+by checking its endpoints and all interior stationary points after substitution. The script \texttt{diagnostics.py} compares this calculation with pooling for each active slope, a binding early target and a plateau with $U=.30$ and $w=.10$. Errors in actions and expenditure are below $10^{-12}$ in all four cases (\texttt{band\_audit.csv}).
+
+\paragraph{Numerical conditioning.}
+The $2K-1$ bound counts scalar inverse problems. It does not bound the total number of transition evaluations or floating point operations. A high compulsory floor can compress the price scale because the negative branch has derivative $1-f_i(z)$. The quadratic implementation uses decimal arithmetic for backward prices and brackets the left end of a volume plateau in an ordered coordinate spanning multiple decades. States are evaluated in double precision. The test suite includes a thirteen-period regression and 300 high-floor trials. These computations illustrate a particular implementation. The mathematical algorithm assumes exact scalar fits.
+
+\subsection{An independent constrained formulation}
+For $F(r)=r$, \texttt{solver\_audit.py} optimizes 48 rewards in $[0,1]$ independently of pooling. For each full prefix of length $k$ within target, impose
+\[
+ r_{i-1}-r_i-\tfrac b2r_i^2\ge0,\qquad k<i<48.
+\]
+The first reward below one is unconstrained by its predecessor (Corollary~2). Start at $k=1$ for a fixed opening or $0$ otherwise. Constrain simulated states directly.
+
+SciPy SLSQP uses tolerance $10^{-12}$, a 150-iteration limit and analytic derivatives. For $M(x)=(p+qx)(1-x)$ and $l\le i$,
+\[
+ \frac{\partial X_{i+1}}{\partial r_l}=M(X_l)\prod_{d=l+1}^{i}[1+M'(X_d)r_d] .
+\]
+Initialize the tail at the constant reward matching the target under depletion, or $.25$ for positive feedback. Keep the best successful solve with maximum violation below $10^{-9}$.
+
+\paragraph{Prescribed volumes.}
+For Table~\ref{tab:targets} take $p=.05$, $q\in\{0,.10,.15\}$, $b=1/6$, $Y\in\{.25,.50,.75\}$ and $r_0=1$. Solve $X_{48}(T)=Y$ by Brent's method. Check the threshold against $\min_{2\le i\le47}2(r_{i-1}-r_i)/r_i^2$ and evaluate $Y_{\max}$ at the positive root of $T^2+34T-564=0$. Of 97 additional prefix solves, 88 met both criteria. All nine cases matched pooling within $10^{-9}$. The nine unsuccessful runs had $q=0$, $Y=.75$ and $k=1,\ldots,9$ (see \texttt{robust\_pool\_target\_sensitivity.csv}).
+
+\paragraph{Why exactly ten full periods?}
+For $q=0$, set $h(x)=x+x^2/12$ on $x\ge0$ and $g=h^{-1}$. With exactly $k$ full periods ($1\le k<48$), $r_k<1$ is free. For $i>k$, Corollary~2 gives $h(r_i)\le r_{i-1}$. Thus $r_i\le w_i$ for
+\[
+ w_0=\cdots=w_k=1,\qquad w_i=g(w_{i-1})\quad(i>k).
+\]
+Taking $r_k\uparrow1$ and equality thereafter approaches this envelope. Since settlement increases in each reward, its supremum $V_k=1-\prod_{i=0}^{47}(1-.05w_i)$ increases with $k$ by pointwise comparison. Outward rounding in \texttt{test\_target\_sensitivity.py} verifies $V_9<75\%<V_{10}$ ($74.8997\%$ and $75.8568\%$, respectively). Thus at least ten full periods are necessary. Even allowing $r_k=1$ in the numerical constraints leaves the same upper bound $V_k$, so all nine unsuccessful prefix problems were infeasible.
+
+Theorem~4 fits one optimal block after the fixed opening (dates 1 to 47). Its recursion $r_{i-1}=\min\{1,h(r_i)\}$ implies $r_i\ge g(r_{i-1})$, even at saturation. If $r_{10}=1$, induction gives $r_i\ge w_i$ for $k=10$, forcing settlement of at least $V_{10}>75\%$. This excludes eleven or more full periods. The optimum pays in full exactly on dates 0 to 9.
+
+\begin{table}[!tbp]
+\centering\renewcommand{\baselinestretch}{1}\small
+\caption{Share of optimal nominal deposits retained by the hyperbola at $b=1/6$. Both schedules open at full payment with no further interim targets. Above $Y_{\max}$ the fitted hyperbola fails the feedback test (n/a). The robust optimum exists in all nine cases.}
+\label{tab:targets}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+ & &\multicolumn{3}{c}{Retained (\%) at target $Y$}\\
+\cmidrule(l){3-5}
+$q$ & $Y_{\max}$ (\%) & $25\%$ & $50\%$ & $75\%$\\
+\midrule
+0 &63.48&85.61&83.29&n/a\\
+.10 &86.44&88.62&85.35&86.96\\
+.15 &93.08&89.68&86.68&85.72\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Precision and work}
+With monthly depletion, $b=1/6$ and free opening reward, perturb the optimal month-24 state for $Y=.5$ by $0,\pm10^{-14},\pm10^{-11},\pm10^{-7}$ and impose it as a lower bound. The stack used two blocks for positive perturbations and one otherwise. Repeating the perturbations at terminal full capacity instead, the solver rejected excesses of $10^{-11}$ and $10^{-7}$ but accepted $10^{-14}$ under its $2\times10^{-14}$ tolerance. Near this boundary, feasibility must be checked at higher precision if the distinction matters.
+\section{Sharp deposit retention for power responses}\label{sec:sharp}
+
+We prove Theorem 5. The key step is to match each portion of an early lead with the later recovery that closes it. The longest interval in a shifted block then limits the loss across the entire schedule. Write $u=r^\gamma$, $\gamma>0$, $\alpha=1/\gamma$, $\lambda=b/(1+\alpha)$ and $\ell=\alpha\lambda$. At state $X$ the recovery increment is $M_i(X)u$ and the payment is $M_i(X)u^{1+\alpha}$. Both schedules use the same continuous nominal laws, with $0<M_i(X)<1-X$ for $X<1$, $M_i(1)=0$ and secants in $(-1,b]$. Only for the nominal comparison do we impose the additional lower bound $-\rho$, $0<\rho\le1$. Remove any prescribed full prefix, retaining its exit state. All remaining shares are unrestricted.
+
+\subsection{Computing the factor}
+For $b=0$ both fits pool constant profiles and coincide. Take $b>0$. Start with $P_0=R_0=A_0=1$ and compute
+\begin{align*}
+ P_h&=(1+h\lambda)^{-1},\qquad A_h=A_{h-1}(1-\rho R_h),\\
+ R_{h-1}&=R_h(1+\ell R_h)^\gamma .
+\end{align*}
+The equation defining $R_h$ has a unique root in $(0,R_{h-1})$. Define
+\[
+ H(x,y)=\frac{x^{1+\alpha}-y^{1+\alpha}}{x-y},\qquad
+ Z(p,q)=\frac{q-p}{p(1-p^\alpha)},
+\]
+with $H(x,x)=(1+\alpha)x^\alpha$. For $d\ge1$ put
+\begin{align*}
+ S_d&=\sum_{h=1}^d \rho R_h A_{h-1}(1+\alpha-R_h^\alpha),\\
+ E_d&=Z(P_d,R_d)
+ \left[1+\alpha-H(P_d,R_d)+\frac{S_d}{A_d}\right].
+\end{align*}
+One scalar inversion and one update of the running sum suffice per distance. If $N$ is the longest shifted block, counting free dates even when paid in full, we show
+\[
+ D_A\le D^*\le \left(1+\max_{1\le d<N} E_d\right)D_A
+\]
+with empty maximum zero. This form includes zero deposits.
+
+\subsection{Reduction to pairs of dates}
+On a shifted block the participation is $p_i=(1+\pos{c+\lambda i})^{-1}$ with offsets nondecreasing across blocks and $c=+\infty$ allowed for zero participation. The unrestricted price test requires the preceding participation to be at least $\min\{1,v(1+\ell v)^\gamma\}$ for current participation $v$. The exact one-target fit takes equality. Below the preceding cap its reciprocal step is
+\[
+ f(v)=\frac{1-(1+\ell v)^{-\gamma}}{v}
+ =\lambda\int_0^1(1+\ell vt)^{-\gamma-1}\,dt .
+\]
+Thus $f$ decreases strictly from $\lambda$, so $R_h>P_h$ for $h\ge1$. When the preceding shifted action is below one and the current action positive, the reciprocal step is at least $\lambda$ even across a join. Hence the shifted fit is robust and $D_A\le D^*$.
+
+Each shifted block ends at a tight target. The exact optimum has least cumulative recovery among feasible robust schedules, so it meets those same endpoints with equality. Within each block drop the internal marks and the constraints linking it to other blocks. The exact restriction still satisfies the internal price test. Replacing it by the one-target optimum $q_i$ at the same endpoints can only increase its deposits. The least cumulative path property applied again gives $\Delta_i=X_i^p-X_i^q\ge0$, with zero endpoint leads. This reduction avoids any assumption that the partitions agree. Zero and all-full blocks coincide by strict state order. Otherwise both profiles are positive.
+
+Let $m_i=M_i(X_i^p)$, let $s_i$ be the secant between the states (zero at ties), and put $a_i=1+s_iq_i>0$. The input $e_i=(p_i-q_i)m_i$ gives
+\begin{align*}
+ \Delta_{i+1}&=a_i\Delta_i+e_i,\\
+ Q_i^p-Q_i^q&=H(p_i,q_i)e_i+(a_i-1)q_i^\alpha\Delta_i ,
+\end{align*}
+where $Q_i$ is the date's payment. Summed payment differences equal $D(q)-D(p)$ by equal recovery. At each date propagate outstanding inputs by $a_i$, then add a positive input or remove the magnitude of a negative one. Nonnegative lead permits every removal, splitting inputs as needed. The final zero lead exhausts all sources.
+
+Consider one unit added at date zero in local indices and removed at date $d$. Write $x=p_0>y=q_0$, $p=p_d<q=q_d$, $B_0=1$, $B_h=\prod_{j=1}^h a_j$ and $w_h=B_{h-1}/B_d$ for $1\le h\le d+1$. The unit contributes $B_{h-1}$ to the lead at date $1\le h\le d$ and removes $B_d$ at the sink. Its payment difference $G$ therefore satisfies, with $I=H(x,y)$,
+\begin{align*}
+ G/B_d
+ &=I/B_d-H(p,q)+\sum_{h=1}^d(a_h-1)w_h q_h^\alpha\\
+ &=I-H(p,q)+\sum_{h=1}^d(1-a_h)w_h(I-q_h^\alpha).
+\end{align*}
+Here $w_h-w_{h+1}=(1-a_h)w_h$. The shifted deposit attributed to this unit at the sink is $B_d/Z(p,q)$. Summing such allocations counts each sink deposit exactly once and leaves nonnegative deposits elsewhere.
+
+\subsection{Maximizing the bound}
+Since $y<1$, all later exact steps satisfy $q_{h-1}=q_h(1+\ell q_h)^\gamma$. In particular $I\ge(1+\alpha)y^\alpha\ge(1+\alpha)q_h^\alpha$. Thus even when a secant is positive we can bound
+\[
+ (1-a_h)w_h\le\frac{\rho q_h}{\prod_{j=h}^d(1-\rho q_j)} .
+\]
+Use these upper bounds in the second expression for $G/B_d$ and multiply by $Z(p,q)$. We maximize the resulting nonnegative expression in three steps.
+
+\paragraph{Sink.}
+Within a shifted block reciprocal steps are at most $\lambda$, including at the cap. Lower $p$ to $x/(1+d\lambda x)$. This decreases $H(p,q)$ by convexity and increases $Z(p,q)$. Indeed the sign of $\partial_p Z$ is that of $-q+(1+\alpha)qp^\alpha-\alpha p^{1+\alpha}$, increasing to $q(q^\alpha-1)\le0$ as $p$ rises to $q$.
+
+\paragraph{Source.}
+Hold $x$ fixed and raise $y$ to $x$. All $q_h$ and $I$ increase. With primes denoting derivatives in $y$,
+\[
+ \big[(q-p)(I-H(p,q))\big]'
+ =(q-p)I'+q'[I-(1+\alpha)q^\alpha]\ge0 .
+\]
+Likewise $[q_h(I-q_h^\alpha)]'=q_h I'+q_h'[I-(1+\alpha)q_h^\alpha]\ge0$. The inverse products and $Z$ increase as well. The diagonal evaluates an upper bound, since there is no positive input there.
+
+\paragraph{Cap.}
+On $y=x$ raise $x$ to one. Both $p/x$ and $q_h/x=\prod_{j=1}^h(1+\ell q_j)^{-\gamma}$ decrease. By homogeneity, $I-H(p,q)=x^\alpha[1+\alpha-H(p/x,q/x)]$ increases, as does $q_h x^\alpha[1+\alpha-(q_h/x)^\alpha]$. Finally, summing reciprocal steps gives
+\[
+ Z(p,q)=\frac{q}{1-p^\alpha}\sum_{h=1}^d[\lambda-f(q_h)] ,
+\]
+which increases too. We obtain $G\le E_d B_d/Z(p,q)$ and, separately, $Z(p,q)\le Z(P_d,R_d)$ for the original pair. Summing over units and then blocks proves the inequality.
+
+\subsection{Sharpness at a prescribed volume}
+Fix $1\le d<N$. On $d+1$ dates take $p_h=P_h$, $q_0=1-\epsilon$ and solve the exact recursion forward. For small $\epsilon>0$, $q_h>P_h$ for $1\le h\le d$ by continuity. Prepend $N-d-1$ jointly full dates. They extend both profiles within a single block since $(1-\epsilon)(1+\ell(1-\epsilon))^\gamma>1$. Let $z$ be the state just before date zero. Using $c$ now for an opportunity size, set $m_0=c>0$, so $\Delta_1=c\epsilon$. For $0<\eta<\rho$ use secant $-\eta$ thereafter and choose
+\[
+ m_h=\epsilon\Delta_h\quad(1\le h<d),\qquad
+ m_d=\frac{(1-\eta q_d)\Delta_d}{q_d-P_d}.
+\]
+The lead recursion keeps all intermediate leads positive for small $\epsilon$ and closes the last one exactly. All $m_h/c$ are independent of $c$. Thus the terminal state is $z+cW_\epsilon$, where
+\[
+ W_\epsilon=1+\sum_{h=1}^d P_h m_h/c=1+O(\epsilon)>1 .
+\]
+For a prescribed $z<Y<1$ with $(Y-z)/(1-z)\le\rho$, set $c=(Y-z)/W_\epsilon$ and $M_0(v)=c(1-v)/(1-z)$. At date $h\ge1$ use the constant $m_h+\eta\Delta_h$ up to $X_h^q$, slope $-\eta$ up to $X_h^p$, then a line to $(1,0)$. The final slope has magnitude at most $m_h/(1-Y)=O(\epsilon)/(1-Y)$ for fixed $d,Y$. All slopes lie in $(-\rho,0]$ for small $\epsilon$. Positivity and the strict remaining-stock bound follow from the construction and $M_h(1)=0$. These functions are common to both replays. The two profiles meet the specified target, so scalar fitting and the exact backward recursion certify the comparison.
+
+As $\epsilon\downarrow0$ and $\eta\uparrow\rho$, $\Delta_h/(c\epsilon)\to A_{h-1}$ for $1\le h\le d$. Intermediate inputs and shifted deposits divided by $c\epsilon$ vanish. The normalized final removal tends to $A_d$, the normalized shifted deposits to $A_d/Z(P_d,R_d)$, and the source coefficient $H(1,1-\epsilon)$ to $1+\alpha$. Substitution in the payment identity yields $(D^*-D_A)/D_A\to E_d$. Both deposits tend to zero.
+
+\paragraph{Relative and absolute loss.}
+For $\gamma=1$, $\rho=1$, $\lambda=.08$, $d=6$, $Y=.90$, $\epsilon=10^{-25}$ and $\eta=\rho(1-\epsilon)$ with no prefix, the shifted rule retains only $0.0489\%$ of optimal funding. Yet $D^*\approx9.671\times10^{-26}$ and the gap $D^*-D_A\approx9.666\times10^{-26}$ in units of the opening pool. The construction tests the ratio even when very little funding is at stake. The file \texttt{construction.csv} gives both measures for all 54 replays.
+
+For $0<Y\le\rho$, $Y<1$, any prepended dates may use sufficiently small positive multiples of $1-v$ to keep $z<Y$. This proves finite sharpness for every such target, including every interior target when $\rho=1$. For $Y>\rho$ choose $z<Y$ sufficiently close to $Y$ and reach it from zero in $k$ jointly full dates with law $[1-(1-z)^{1/k}](1-v)$, taking $k$ large enough for the coefficient to be below $\rho$. This gives sharp examples at every distance with bounded extra length for fixed $Y$, without asserting sharpness for every prescribed short horizon.
+
+\subsection{Horizon and feedback limits}
+Fix $\gamma,b,\rho>0$. For $z_h=1/R_h$ we have $z_h-z_{h-1}=f(R_h)\ge f(1)>0$. Hence $z_d\sim\lambda d$ and $\sum_h R_h^2<\infty$. Taylor expansion gives
+\begin{align*}
+ \lambda-f(v)&=\tfrac{1+\alpha}{2}\lambda^2 v+O(v^2),\\
+ \log(z_h/z_{h-1})&=\lambda R_h+O(R_h^2).
+\end{align*}
+Summing, also using $\log(1-\rho R_h)=-\rho R_h+O(R_h^2)$, gives
+\begin{align*}
+ 1/P_d-z_d&=\tfrac{1+\alpha}{2}\lambda\log z_d+O(1),\\
+ A_d&\sim C z_d^{-\rho/\lambda}
+\end{align*}
+for $C>0$ since the remainders are summable. Thus $Z(P_d,R_d)=\Theta(\log d/d)$. The weights in $S_d$ telescope to $1-A_d$ before multiplication by factors between $\alpha$ and $1+\alpha$. Consequently
+\[
+ E_d=\Theta(d^{\rho/\lambda-1}\log d).
+\]
+For positive optimal deposits the worst retention is bounded away from zero uniformly in the horizon exactly when $\lambda>\rho$. At equality it has order $1/\log N$. The fixed-target construction also gives these conclusions for each interior $Y$ as the nominal laws vary.
+
+For fixed $d,\gamma$ and $\rho=1$, as $\lambda\downarrow0$ the same expansion of $f$ has remainder $O(\lambda^3 v^2)$ uniformly for $0\le v\le1$. Hence $1-R_h\sim h\lambda$ for $1\le h\le d$, $R_d-P_d\sim d(1+\alpha)\lambda^2/2$ and $A_d\sim d!\lambda^d$. Since $S_d\to\alpha$,
+\[
+ Z(P_d,R_d)\sim\frac{1+\alpha}{2\alpha}\lambda,\qquad
+ E_d\sim\frac{1+\alpha}{2d!}\lambda^{1-d}.
+\]
+Even with two free dates the worst retention tends to $2/(3+\alpha)$.
+
+\subsection{A sufficient bound under a stock condition}
+Suppose $M_i(v)/(1-v)$ is nondecreasing. Then $s_i\ge-M_i(X_i^q)/(1-X_i^q)$, so $a_i\ge(1-X_{i+1}^q)/(1-X_i^q)$. Within each shifted block, every inverse product over consecutive dates, including the empty product, is bounded by
+\[
+ K=\max_{\text{blocks }[L,U)}\frac{1-X_L^q}{1-X_U^q}
+ \le\frac{1}{1-Y}.
+\]
+Rearranging the first formula for $G/B_d$ gives
+\begin{align*}
+ G/B_d={}&(I-y^\alpha)/B_d-[H(p,q)-q^\alpha]\\
+ &+\sum_{h=1}^d w_h(q_{h-1}^\alpha-q_h^\alpha)
+ \le KI\le K(1+\alpha).
+\end{align*}
+Indeed the subtracted bracket is nonnegative and the reward drops sum to at most $y^\alpha$.
+
+To bound $Z(P_d,R_d)$ let $t=\log(1+\ell v)$. Then
+\[
+ f(v)/\lambda=\frac{t}{e^t-1}\int_0^1 e^{-\gamma u t}\,du .
+\]
+Both factors lie in $(0,1]$. Their deficits from one are at most $t/2$ and $\gamma t/2$, respectively, by $\coth(t/2)\ge2/t$ and $1-e^{-s}\le s$ for $s\ge0$. Hence $\lambda-f(v)\le b\gamma t/2$. Summing at $v=R_h$ gives at most $(b/2)\log(1/R_d)$. Since
+\[
+ 1-P_d^\alpha\ge 1-R_d^\alpha
+ \ge\min(1,\alpha)R_d\log(1/R_d)
+\]
+by $1-v^\alpha\ge\min(1,\alpha)(1-v)$ on $[0,1]$, the reciprocal formula gives $Z(P_d,R_d)\le b/[2\min(1,\alpha)]$. Summing the pair bounds yields
+\[
+ D^*\le\left[1+\frac{bK}{2}\big(1+\max\{\gamma,1/\gamma\}\big)\right]D_A .
+\]
+This sufficient estimate gives uniform relative convergence for fixed $\gamma$ as $b\to0$ with $Y$ bounded away from one.
+
+\section{Experimental design and implementation checks}
+\paragraph{Comparison protocol.}
+The directory \texttt{extension} contains the code for the shifted fits and their exact comparators. Use \texttt{run.py} from that directory or invoke it by path from the replication root. The nominal opportunity function is $(p_i+q_i X)(1-X)$. A first payment of one is compulsory. At common target $Y$ use the shifted deposits divided by exact robust deposits. A failed feasibility test leaves the corresponding score empty. The expenditure premium divides the same absolute shortfall by exact expenditure. The theoretical lower bound uses the longest shifted block excluding the prescribed first payment. One may use $\rho=\max_i(p_i+q_iY)$ since every compared state is at most $Y$. The secants on $[0,Y]$ obey this bound and continuation along a straight line to $(1,0)$ preserves it. This restriction concerns nominal laws only.
+
+\paragraph{Fixed designs.}
+In the 48-date sweep use $p=.05$, $q=0,.10,.15$, $b=.10,1/6,.20,.50,1$ and $\gamma=1$. Cross these with integer percentage targets 10 to 90. For delayed basic policies search integer starts on the $b=1/6$ slice at 25, 50 and 75 percent. In the mixed design cross
+\begin{align*}
+ n&\in\{12,24,48,96\},& q_0&\in\{0,.10,.15\},\\
+ b_0&\in\{1/6,.5\},& \gamma&\in\{.5,1,2\},\\
+ Y&\in\{.25,.50,.75\},& a&\in\{0,.65,1,1.5\}.
+\end{align*}
+Take $p=1-.95^{48/n}$, $q=48q_0/n$ and $b=48b_0/n$. At $a=0$ impose no interim targets. Otherwise require $Y(j/4)^a$ at dates $jn/4$, $j=1,2,3$. The strict design replaces the four calendar options with $Yv^{4-j}$ for $v=.75,.90$. These finite designs receive equal weight per feasible case. They do not assign probabilities to scenarios.
+
+\paragraph{Time-varying opportunities.}
+With seed 271828 draw 200 instances for each of $n=8,32,80$. Draw $\log_{10}\gamma$ and $\log_{10} b$ uniformly and independently on $[-.6,.6]$ and $[-1.3,.05]$. Set $p_i=\min(.45,2.6U_i/n)$ with $U_i$ uniform on $[.1,1.9]$. Draw each $q_i$ uniformly between zero and $\min(.98-p_i,b+p_i,6/n)$. Draw the target a uniform fraction in $[.05,.95]$ of the way from the opening state to full capacity. Neither algorithm supplies the target.
+
+\paragraph{Independent checks.}
+The endpoint enumeration recomputes local fits and stock survival for every candidate subset of binding milestones. It shares the structural characterization with pooling. A separate constrained solver varies all free rewards for the three depletion examples in the article. We enumerate admissible full prefixes, initialize with a flat free tail and check failed solves against the maximum attainable volume. For the 75 percent target this excludes the first nine prefix lengths as in S2.
+
+To exercise the case of unequal partitions, set the halfway target midway between the exact and shifted terminal-only paths whenever their separation exceeds $10^{-8}$ at that date. All 216 resulting tests have different sets of binding marks. Since these targets use both solutions, they are excluded from performance summaries. The sharpness checks use 72-digit arithmetic, 54 fixed-volume constructions with $\epsilon=10^{-25}$ and distances 1, 2 and 6. Further tests compare 2,596 admissible pairs with the bound, 30 small-step limits and nine horizon scalings. These checks test the implementation separately from the proof in S3.
+
+
+\subsection{Checking the continuous threshold}
+For $F(r)=r$, $T=12$ and $H=48$ months the hyperbola $r_H(t)=T/(T+t)$ has radius $1/6$ per month. In the affine environment of Theorem~1 set $Y=.5$. Give the rival integrated participation
+\[
+ A_e(t)=T\log(1+t/T)+e\sin^2(\pi t/H).
+\]
+For $0<e\le.15$ months the perturbation to the reward slope is bounded by $2e\pi^2/H^2<T/(T+H)^2$. Both schedules decrease from the same offer to the same final offer and settle half the pool. The rival leads at every interior date.
+
+For $e=.15$ at the threshold the hyperbola collects $33.3333\%$ and the rival $33.3251\%$. At slope $.20$ the rival leads by $0.46$ percentage points at month 24 and collects $34.3605\%$ against $34.3289\%$. At $.17$ the rival loses funding for $e=.15$ but gains for $e=.0001$. A second-order cost can outweigh a first-order gain for larger advances.
+
+\paragraph{Integration.}
+For $\beta\in\{.08,.12,1/6,.17,.20,.30\}$ set $a=\beta Y/(\exp(\beta A_0(H))-1)$. For $e\in\{0,.0001,.15\}$ compute $X(t)=a(\exp(\beta A_e(t))-1)/\beta$ and integrate $(1-\dot A_e)\dot A_e(a+\beta X)$ by quadrature. Adaptive Runge--Kutta integration of the coupled state and deposit equations (relative and absolute tolerances $2\times10^{-13}$ and $2\times10^{-15}$) agrees within $10^{-10}$ for the month-24 and month-48 states and total deposits (\texttt{radius\_witness.csv}).
+
+\section{Application inputs and sensitivity}
+\subsection{Timing of payments on a fixed history}
+Fix flows $x_i$, declining shares $r_i$ and their value-weighted average $q$. Write $B_i$ for opening balance, $D_i$ for deposits, $\eta_i$ for the release fraction and $m_i$ for the payment out of that balance.
+\begin{proof}
+The weighted mean claimant share in any positive-volume prefix is at least $q$. Thus the cumulative deposit advantage of the constant rule is $\sum_{i<k}x_i(r_i-q)\ge0$. For a constant release fraction $\eta$, cumulative credits through period $k-1$ are
+\[
+ \sum_{j=0}^{k-1}m_j=\sum_{i=0}^{k-2}[1-(1-\eta)^{k-1-i}]D_i.
+\]
+These weights decrease with $i$ and the current deposit is unavailable. Summation by parts preserves the ordering.
+
+With flexible release, a nonnegative payment stream is feasible exactly when
+\begin{equation}\label{eq:cash}
+ \sum_{i=0}^k m_i\ \le\ \sum_{i<k} D_i\qquad\text{for every }k.
+\end{equation}
+The right side excludes the current deposit. The inequalities ensure $m_k\le B_k$, so choose $\eta_k=m_k/B_k$ when $B_k>0$ and zero otherwise. The prefix advantage transfers all these inequalities to the constant rule.
+\end{proof}
+
+\subsection{Timing experiment}
+
+% replay
+The 96 monthly gross inputs classified as \texttt{pubkey} \citep{flows} total 48,550.20 BTC from January 2018 through December 2025. The five largest months account for 39.60\%. Self-transfers and repeated movements preclude interpreting the series as eligible supply. The optional \texttt{fetch\_history.py} compares bundled data with the published series without rerunning the query.
+
+At monthly midpoints we fit a constant $q$ and an exponential $2^{-t/L}$ to each hyperbola's total deposits. The log ratio of exponential to hyperbolic rewards is $\log(1+t/T)-t(\log 2)/L$. It starts at zero and is strictly concave. Matching total deposits forces both signs at positive flow dates. Hence the exponential crosses the hyperbola once from above, so the hyperbola collects at least as much cumulatively at each date.
+
+\begin{table}[!tbp]
+\centering\renewcommand{\baselinestretch}{1}\small
+\caption{Fixed-flow replay of P2PK inputs. Collected and paid are cumulative amounts by month 24 in BTC, rounded to whole units. The reserve pays $1/12$ of its opening balance each month. Mean date is the deposit-weighted month over all 96 months. Each group matches total deposits.}
+\label{tab:replay}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Rule & Collected & Paid & Mean date\\
+\midrule
+\multicolumn{4}{@{}l}{$T=12$, $L=18.93$ months, total 33,142 BTC}\\
+Constant & 8,552 & 5,377 & 43.93\\
+Hyperbolic & 4,092 & 1,772 & 52.35\\
+Exponential & 3,074 & 1,216 & 54.71\\
+\midrule
+\multicolumn{4}{@{}l}{$T=48$, $L=48.87$ months, total 20,489 BTC}\\
+Constant & 5,287 & 3,324 & 43.93\\
+Hyperbolic & 1,738 & 686 & 56.10\\
+Exponential & 1,412 & 539 & 58.14\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+At $T=12$ months, cumulative miner receipts under hyperbolic sharing by month 24 exceed those under exponential sharing by 556.59 BTC and fall short of the constant split by 3,605.20 BTC (Table~\ref{tab:replay}). Removing the five largest months, preserving the calendar and rematching budgets reduces the mean collection delay relative to the constant split from 8.42 to 5.16 months. Uniform monthly volume gives 6.17 months. See \texttt{replay.csv} at phase $0.5$.
+
+\paragraph{Preassigned splits.}
+With $r(t)=1/(1+[c+t/12]_+)$, \texttt{offsets.py} gives cumulative BTC at the same monthly midpoints and payout rate. These shifts are specified in advance.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+Shift $c$ & Deposits by 24 & Paid by 24 & Deposits by 96\\
+\midrule
+$-.5$ & 2,759 & 926 & 30,979\\
+$0$ & 4,092 & 1,772 & 33,142\\
+$.5$ & 6,388 & 3,553 & 36,099\\
+\bottomrule
+\end{tabular}
+\end{center}
+The ratios 3.84 and 1.17 compare the last row with the first before rounding. For Table~6 of the article, use \texttt{paid24\_btc} and \texttt{last\_share} in \texttt{replay.csv} at $T=12$, phase $.5$, historical profile.
+
+\subsection{Survey input and sensitivity}
+The only survey input is the conditional $.57$ at EUR~5. Assume one device per contact and no repeat offers. Even with full participation the stock cap never binds in the eight waves.
+
+For equal cohorts, \texttt{takeback.py} uses a power response and sets $X_1\ge.1s$, $X_4\ge.28$ and $X_8=.456$. It fits $T$ by a scalar root and checks the pooled schedule against a direct scan and a constrained optimization over rewards. Monetary cost is $10(570-1250D)$ in euros. The relative premium is $100(Q_H/Q^*-1)$ when the simple rule passes all constraints. At $s=.90$ the implied exponent is $.65896$. The fitted immediate rule tolerates a grid bound of $.44161$. Its nearly binding milestone reflects uncertainty about participation even when there is considerable slack in the feedback requirement.
+
+\paragraph{Perturbed interpolation.}
+For $F(r)=r^\gamma\exp(\lambda(r-.5)(r-1))$, set $e=rF'/F=\gamma+\lambda(2r^2-1.5r)$. We obtain
+\begin{align*}
+ P(F(r))&=r(1+1/e),& L(F(r))&=rF(r)/e,\\
+ \frac{dP(F(r))}{dr}&=(e^2+\gamma-2\lambda r^2)/e^2 .
+\end{align*}
+For the shape tests, $s\in[.8,1]$ gives $\gamma>.48$ and $|\lambda|\le.25$ gives $e\ge\gamma-.125$. Both $e$ and the derivative are positive, verifying the response assumptions. The script \texttt{survey\_shapes.py} refits the same final volume. With equal waves, the values of $s$ at which the fitted rule reaches 350 are $.87482,.89434,.91460$ for $\lambda=-.25,0,.25$, respectively. At $s=.90$ the corresponding thresholds are $.45976,.44161,.42798$. Keeping the power response and allocating 100 contacts per early week and 150 per late week gives 288.59 early returns. Reversing the exposure pattern gives 407.90. These sensitivity tests compare fitted plans, not observed collection programs.
+
+For the frozen shifted policy the corresponding threshold at $s=.90$ falls from $.10243$ for the unperturbed response to $.08752$ at $\lambda=.25$. The schedule then reaches $347.90$ devices by week four and $573.89$ by week eight.
+\subsection{Changes in participation at fixed offers}
+Fitting a schedule with the correct response and testing a fixed schedule under a changed response answer different questions. For Table~4 of the article we let the planner know the assumed response before setting offers. For each $s$, the first cohort returns $125s$ devices in expectation. Fit weeks two through four jointly to deliver the remaining $350-125s$ devices. Fit the last four weeks to deliver 220. The resulting levels are ordered for all three values of $s$, so a merge across week four is unnecessary.
+
+For Table~\ref{tab:frozen}, choose both schedules once at $s=.90$. Apply the same offers to all three response curves, without further calibration. For a weekly share $r_i$ the contribution is $125s r_i^{\gamma(s)}$, with $\gamma(s)=\log(s/.57)/\log 2$. Recompute the feedback certificate at the posted offers if the response changes. The two plans differ by less than $.002$ expected phones at either deadline in each scenario. Their common exposure to participation uncertainty is much larger.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Expected returns with offers fixed at the central fit. Each column counts phones through the indicated week. The targets are 350 and 570. Values are rounded only after aggregation.}
+\label{tab:frozen}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Week 4} & \multicolumn{2}{c}{Week 8}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Actual $s$ & Shifted & Exact & Shifted & Exact\\
+\midrule
+.80 & 331.123 & 331.123 & 566.299 & 566.300\\
+.90 & 350.000 & 350.000 & 570.000 & 570.000\\
+.95 & 359.239 & 359.238 & 572.607 & 572.606\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+For each response, evaluate Corollary~2 at the unchanged rewards, excluding the mandatory first week. With weeks numbered from one, the threshold is
+\[
+ \min_{3\le i\le8}(1+\gamma)\frac{r_{i-1}-r_i}{r_i^{1+\gamma}} .
+\]
+In Table~\ref{tab:frozen}, reducing $s$ to $.80$ while holding uptake at EUR~5 fixed lowers the shifted threshold from $.10243$ to $.07587$ and the exact threshold from $.10000$ to $.07409$. In \texttt{phone.csv}, \texttt{planning\_radius} uses the fitted exponent and \texttt{replay\_radius} uses the exponent for \texttt{actual\_s}. S5.3 varies curvature at fixed anchors.
+
+\paragraph{Changing scale alone.}
+Multiplying $.90 r^\gamma$ by $8/9$ lowers uptake at EUR~5 to $.50667$ and at EUR~10 to $.80$. The factor enters $M_i$ through $.1s$. The stock cap remains slack and $F(r)=r^\gamma$ is unchanged. With fixed offers, expected counts scale by $8/9$ and the threshold above stays fixed for both schedules (\texttt{response\_stress.csv}). The certificate concerns the cost of accelerating recovery at equal volume. It gives no guarantee of meeting either count.
+
+\paragraph{From the funding bound to a decision.}
+At $s=.90$ remove the first week. The shifted blocks have three and four dates. All paths ending at $Y=.456$ stay in $[0,Y]$, where $M=.09$. Continuing the law linearly from $(Y,.09)$ to $(1,0)$ changes neither the feasible schedules nor their costs, since recovery cannot decrease. This gives $\rho=.09/(1-Y)$ for the nominal comparison alone. With $b=.10$, S3.1 gives $E_1,E_2,E_3$ of $.01343,.02786,.04343$. Thus $1/(1+\max_d E_d)\approx.95838$. Using unrounded costs, the fitted ratio of unspent allowances is $.99995$ to five decimal places. The benchmark at $b=0$ pays EUR~3,261.05 with the same interim and final counts.
+
+\paragraph{How often would both counts be reached?}
+As a separate diagnostic, let owners respond independently. Weekly counts are independent binomials with 125 trials and success probability $.90 r_i^\gamma$. Let $A$ and $B$ count returns in the first and last four weeks respectively, with $p_j=\Pr(A=j)$. For the probability of reaching both thresholds, convolution gives
+\[
+ \Pr(A\ge350,A+B\ge570)
+ =\sum_{j=350}^{500}p_j\Pr(B\ge570-j).
+\]
+For the shifted plan, $\Pr(A\ge350)=.52230$ and the joint probability is $.38428$. Both round identically for the exact plan. An individual Bernoulli recursion confirms the convolutions (\texttt{campaign.csv}). Here 570 is a realized minimum for the diagnostic. The optimization fixes the expectation at 570.
+
+\subsection{Posting rewards in whole cents}
+For each fit in Table~4 of the article, round the seven free offers to the nearest cent. Divide each posted amount by EUR~10 to recover $r_i$. For consecutive free offers $u,v$ in these normalized reward units, the power recursion gives the threshold $(1+\gamma)(u-v)/v^{1+\gamma}$. Take the minimum across the six pairs to get $b_{\max}$. The compulsory opening offer is excluded. The test in Table~\ref{tab:cents} allows rivals to choose continuous offers. Failure leaves open whether a cheaper acceleration exists on the cent grid itself.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Nearest-cent offers. The last two columns are expected returns minus the week-four and week-eight targets in phones. Each rounded schedule falls short of the required $b=.10$.}
+\label{tab:cents}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rlrrr@{}}
+\toprule
+$s$ & Source fit & $b_{\max}$ & Week 4 & Week 8\\
+\midrule
+.80 & Shifted & .098375 & $-0.028$ & $+0.018$\\
+.80 & Exact & .098305 & $+0.036$ & $+0.082$\\
+.90 & Shifted & .097341 & $-0.039$ & $-0.096$\\
+.90 & Exact & .092539 & $-0.036$ & $-0.092$\\
+.95 & Shifted & .098280 & $-0.024$ & $-0.113$\\
+.95 & Exact & .098280 & $-0.024$ & $-0.113$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{Local sensitivity to a volume tolerance.}
+At $s=.90$, allow up to one tenth of an extra expected phone at week eight, keeping the week-four minimum and the feedback bound. Starting from the rounded shifted fit, decrease, retain or increase each free offer by one cent. Of the $3^7$ candidates, the least costly feasible one pays $(1000,612,587,562,354,343,332,322)$ cents. It gives $b_{\max}=.100369$, expected counts of $350.0504$ and $570.0962$, and expected expenditure of EUR~3,264.35. This local search illustrates a planning tolerance. The resulting schedule exceeds the original equality target and carries no global optimality claim on the cent grid. The file \texttt{cent\_offers.csv} records all six rounded schedules and the local alternative.
+
+\par\medskip\noindent\begin{minipage}{\linewidth}\refsfile\end{minipage}
+\end{document}

@@ -21,7 +21,7 @@ def render():
     fig=plt.figure(figsize=(7.12,2.47))
     a=fig.add_axes([.056,.207,.447,.66])
     b=fig.add_axes([.55,.017,.45,.87])
-    fig.text(.003,.95,'A   Division of redeemed value',size=9.1,weight='bold',color=navy)
+    fig.text(.003,.95,'A   Division of recovered value',size=9.1,weight='bold',color=navy)
     fig.text(.55,.95,'B   One more reserve share per interval',size=8.85,weight='bold',color=navy)
     fig.add_artist(plt.Line2D([.53,.53],[.04,.997],transform=fig.transFigure,c='#c5d0d9',lw=.7))
     pale='#d5e5f3'
@@ -33,18 +33,18 @@ def render():
     a.axvline(0,ls=':',color='white',lw=1.)
     a.plot([0,10],[100*PWLR_CAP]*2,ls=(0,(4,2)),color='white',lw=2.1)
     a.plot([0,10],[100*PWLR_CAP]*2,ls=(0,(4,2)),color='#993c14',lw=1.35)
-    a.text(9.85,30,'PWLR cap (25%)',color='#83360c',ha='right',fontsize=7.3,weight='bold')
+    a.text(9.85,30,'Fixed share (25%)',color='#83360c',ha='right',fontsize=7.3,weight='bold')
     for t,tx,ty,val in [(1,1.35,54,'50%'),(3,3.25,31,'25%'),(10,8.38,14,'9.1%')]:
         v=100*split(t)[0]
         a.scatter(t,v,s=15,color='white',edgecolor=navy,zorder=6,lw=1.,clip_on=False)
         a.text(tx,ty,val,fontsize=7.3,color=navy,weight='bold')
     a.text(-.825,73,'Grace',ha='center',va='center',rotation=90,color='white',fontsize=7.5,weight='bold')
-    a.text(5.74,74,'Miner reserve',ha='center',color=navy,weight='bold',fontsize=8.4)
+    a.text(5.74,74,'Common reserve',ha='center',color=navy,weight='bold',fontsize=8.4)
     a.text(1.43,9,'Claimant',ha='center',color='white',weight='bold',fontsize=7.6)
     a.set(xlim=(x[0],10),ylim=(0,100),xticks=[0,1,3,5,7,10],xticklabels=['0','T','3T','5T','7T','10T'],
           yticks=[0,25,50,75,100],yticklabels=['0','25%','50%','75%','100%'])
     a.tick_params(length=2,pad=2,colors=grey,labelsize=7.2)
-    a.set_xlabel('Blocks since the end of grace',fontsize=7.8,labelpad=3)
+    a.set_xlabel('Time since the end of grace',fontsize=7.8,labelpad=3)
     a.grid(False)
     b.set(xlim=(0,1),ylim=(0,1))
     b.axis('off')

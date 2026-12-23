@@ -50,7 +50,7 @@ class Table(HTMLParser):
 
 def validate(data):
     if hashlib.sha256(data).hexdigest() != DIGEST:
-        raise ValueError("The series differs from v23. Check the original post and data/SOURCES.md.")
+        raise ValueError("The series differs from the bundled sample. Check the original post and data/SOURCES.md.")
     rows = list(csv.DictReader(io.StringIO(data.decode('ascii'))))
     if [r["month"] for r in rows] != MONTHS:
         raise ValueError("Unexpected date range")

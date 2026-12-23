@@ -1,0 +1,3649 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global}
+    \entry{adidaPerakis}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9d22363564ab027fbee09dfa20f23deb}{%
+           family={Adida},
+           familyi={A\bibinitperiod},
+           given={Elodie},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5fc631899047eb84eeaa6e01069ba04c}{%
+           family={Perakis},
+           familyi={P\bibinitperiod},
+           given={Georgia},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6cf7e577bff872b305696934aba43b88}
+      \strng{fullhash}{6cf7e577bff872b305696934aba43b88}
+      \strng{bibnamehash}{6cf7e577bff872b305696934aba43b88}
+      \strng{authorbibnamehash}{6cf7e577bff872b305696934aba43b88}
+      \strng{authornamehash}{6cf7e577bff872b305696934aba43b88}
+      \strng{authorfullhash}{6cf7e577bff872b305696934aba43b88}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mathematical Programming}
+      \field{number}{1--2}
+      \field{title}{A robust optimization approach to dynamic pricing and inventory control with no backorders}
+      \field{volume}{107}
+      \field{year}{2006}
+      \field{pages}{97\bibrangedash 129}
+      \range{pages}{33}
+      \verb{doi}
+      \verb 10.1007/s10107-005-0681-5
+      \endverb
+    \endentry
+    \entry{bassPricing}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=fbdf41cc23b185b40c70da514b68645a}{%
+           family={Agrawal},
+           familyi={A\bibinitperiod},
+           given={Shipra},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b075fe2f943971c245e2ddcd7de78ac7}{%
+           family={Yin},
+           familyi={Y\bibinitperiod},
+           given={Steven},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=afd78c9597f7360e5837d53bb4b1a8f1}{%
+           family={Zeevi},
+           familyi={Z\bibinitperiod},
+           given={Assaf},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8585cd000e053e9a2fc4ef58af3b4723}
+      \strng{fullhash}{27151b6474e226c483430cf31b29c85a}
+      \strng{bibnamehash}{27151b6474e226c483430cf31b29c85a}
+      \strng{authorbibnamehash}{27151b6474e226c483430cf31b29c85a}
+      \strng{authornamehash}{8585cd000e053e9a2fc4ef58af3b4723}
+      \strng{authorfullhash}{27151b6474e226c483430cf31b29c85a}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 22nd ACM Conference on Economics and Computation}
+      \field{note}{Full version, \href{https://doi.org/10.48550/arXiv.2103.05199}{arXiv:2103.05199, doi:10.48550/arXiv.2103.05199}}
+      \field{title}{Dynamic pricing and learning under the {Bass} model}
+      \field{year}{2021}
+      \field{pages}{2\bibrangedash 3}
+      \range{pages}{2}
+      \verb{doi}
+      \verb 10.1145/3465456.3467546
+      \endverb
+    \endentry
+    \entry{ahnDependent}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=26feb5f92eb8d1c25ef0be813e7fb560}{%
+           family={Ahn},
+           familyi={A\bibinitperiod},
+           given={Hyun-Soo},
+           giveni={H\bibinithyphendelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2b970e1ba217bd9312e2734636fb7102}{%
+           family={Ryan},
+           familyi={R\bibinitperiod},
+           given={Christopher\bibnamedelima Thomas},
+           giveni={C\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a214b6ce52560c46fe5fc697e82ed702}{%
+           family={Uichanco},
+           familyi={U\bibinitperiod},
+           given={Joline},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fa4b4257a0652b354209bc2a873ad848}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Mengzhenyu},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{21a8424db1354568434752c9b4307808}
+      \strng{fullhash}{81afe452299e6fcf02d11c5e66536b18}
+      \strng{bibnamehash}{81afe452299e6fcf02d11c5e66536b18}
+      \strng{authorbibnamehash}{81afe452299e6fcf02d11c5e66536b18}
+      \strng{authornamehash}{21a8424db1354568434752c9b4307808}
+      \strng{authorfullhash}{81afe452299e6fcf02d11c5e66536b18}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mathematics of Operations Research}
+      \field{number}{1}
+      \field{title}{Certainty-equivalent pricing with dependent demand and limited price-changing opportunities}
+      \field{volume}{51}
+      \field{year}{2026}
+      \field{pages}{498\bibrangedash 541}
+      \range{pages}{44}
+      \verb{doi}
+      \verb 10.1287/moor.2022.0330
+      \endverb
+    \endentry
+    \entry{batteries}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c8fb42f1baed3b560a0486a6298cd31a}{%
+           family={Ai},
+           familyi={A\bibinitperiod},
+           given={Limin},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a77d0b1109cda01f95f667c6a14a6d7a}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Quanwu},
+           giveni={Q\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=888985169e2a3493c1e3bd070cb788ac}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Zhang},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0eecb9901ea41f1ea3f72c47be33f7b9}
+      \strng{fullhash}{5dcda516389a6b09652c2c86fb25bf28}
+      \strng{bibnamehash}{5dcda516389a6b09652c2c86fb25bf28}
+      \strng{authorbibnamehash}{5dcda516389a6b09652c2c86fb25bf28}
+      \strng{authornamehash}{0eecb9901ea41f1ea3f72c47be33f7b9}
+      \strng{authorfullhash}{5dcda516389a6b09652c2c86fb25bf28}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Expert Systems with Applications}
+      \field{title}{An inventory-routing problem for end-of-life traction batteries considering incentive-dependent returns and storage time limitations}
+      \field{year}{2026}
+      \field{pages}{130306}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.eswa.2025.130306
+      \endverb
+    \endentry
+    \entry{armchair}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=130f054dfc4c18d3904c938b8da1f048}{%
+           family={{ArmchairCryptologist}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{130f054dfc4c18d3904c938b8da1f048}
+      \strng{fullhash}{130f054dfc4c18d3904c938b8da1f048}
+      \strng{bibnamehash}{130f054dfc4c18d3904c938b8da1f048}
+      \strng{authorbibnamehash}{130f054dfc4c18d3904c938b8da1f048}
+      \strng{authornamehash}{130f054dfc4c18d3904c938b8da1f048}
+      \strng{authorfullhash}{130f054dfc4c18d3904c938b8da1f048}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Delving Bitcoin, topic 2640, post 29. 7 September. Accessed 20 December 2026}
+      \field{title}{Re: Addressing the diminishing block subsidy}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://delvingbitcoin.org/t/addressing-the-diminishing-block-subsidy/2640/29
+      \endverb
+      \verb{url}
+      \verb https://delvingbitcoin.org/t/addressing-the-diminishing-block-subsidy/2640/29
+      \endverb
+    \endentry
+    \entry{genpava}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=cdf7d6ac00b6252f3c44b820a3986a55}{%
+           family={Balabdaoui},
+           familyi={B\bibinitperiod},
+           given={Fadoua},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cadfc253690c114ef3eb3c6a63f8ec4b}{%
+           family={Rufibach},
+           familyi={R\bibinitperiod},
+           given={Kaspar},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=deb5f5e08d40c7c61a19403771acf3c3}{%
+           family={Santambrogio},
+           familyi={S\bibinitperiod},
+           given={Filippo},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c96a74ca76f7050f8af3a972405152c1}
+      \strng{fullhash}{e0c8cccc594e26ebd3a25c3b171973cb}
+      \strng{bibnamehash}{e0c8cccc594e26ebd3a25c3b171973cb}
+      \strng{authorbibnamehash}{e0c8cccc594e26ebd3a25c3b171973cb}
+      \strng{authornamehash}{c96a74ca76f7050f8af3a972405152c1}
+      \strng{authorfullhash}{e0c8cccc594e26ebd3a25c3b171973cb}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Nonparametric Statistics}
+      \field{number}{8}
+      \field{title}{Least-squares estimation of two-ordered monotone regression curves}
+      \field{volume}{22}
+      \field{year}{2010}
+      \field{pages}{1019\bibrangedash 1037}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.1080/10485250903548729
+      \endverb
+    \endentry
+    \entry{posted}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=964f25d5e9454e81a79f219337ce9138}{%
+           family={Balkanski},
+           familyi={B\bibinitperiod},
+           given={Eric},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7b057865764e6e1818d5ff277c460c24}{%
+           family={Hartline},
+           familyi={H\bibinitperiod},
+           given={Jason\bibnamedelima D.},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{078a8014623d7ab4051df89f88fea25c}
+      \strng{fullhash}{078a8014623d7ab4051df89f88fea25c}
+      \strng{bibnamehash}{078a8014623d7ab4051df89f88fea25c}
+      \strng{authorbibnamehash}{078a8014623d7ab4051df89f88fea25c}
+      \strng{authornamehash}{078a8014623d7ab4051df89f88fea25c}
+      \strng{authorfullhash}{078a8014623d7ab4051df89f88fea25c}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 25th International Conference on World Wide Web}
+      \field{title}{Bayesian budget feasibility with posted pricing}
+      \field{year}{2016}
+      \field{pages}{189\bibrangedash 203}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1145/2872427.2883032
+      \endverb
+    \endentry
+    \entry{hourglass}{misc}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=84bc5409393695f214469f659b9a1d11}{%
+           family={Beast},
+           familyi={B\bibinitperiod},
+           given={Hunter},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=321effc03c39635b982834518300792f}{%
+           family={Casey},
+           familyi={C\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f07d78cf8dd31ccef571209b8208e8d1}
+      \strng{fullhash}{f07d78cf8dd31ccef571209b8208e8d1}
+      \strng{bibnamehash}{f07d78cf8dd31ccef571209b8208e8d1}
+      \strng{authorbibnamehash}{f07d78cf8dd31ccef571209b8208e8d1}
+      \strng{authornamehash}{f07d78cf8dd31ccef571209b8208e8d1}
+      \strng{authorfullhash}{f07d78cf8dd31ccef571209b8208e8d1}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Draft v2, commit 4587b5c5a. 10 February announcement, \href{https://delvingbitcoin.org/t/hourglass-v2-update/2246}{Delving Bitcoin topic 2246}. Accessed 20 December 2026}
+      \field{title}{Hourglass spending rules}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://github.com/cryptoquick/bips/blob/4587b5c5af5e1f76c0848c7b352cd92e628b0fef/bip-hourglass-v2.mediawiki
+      \endverb
+      \verb{url}
+      \verb https://github.com/cryptoquick/bips/blob/4587b5c5af5e1f76c0848c7b352cd92e628b0fef/bip-hourglass-v2.mediawiki
+      \endverb
+    \endentry
+    \entry{besbes2012}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=6a9be3fe393402a9c3eecac4cc639d78}{%
+           family={Besbes},
+           familyi={B\bibinitperiod},
+           given={Omar},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=02fc84799cdd27fb4167c70e855bec54}{%
+           family={Maglaras},
+           familyi={M\bibinitperiod},
+           given={Costis},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{11ffbc1efc17b2b3eb34492b79c2260c}
+      \strng{fullhash}{11ffbc1efc17b2b3eb34492b79c2260c}
+      \strng{bibnamehash}{11ffbc1efc17b2b3eb34492b79c2260c}
+      \strng{authorbibnamehash}{11ffbc1efc17b2b3eb34492b79c2260c}
+      \strng{authornamehash}{11ffbc1efc17b2b3eb34492b79c2260c}
+      \strng{authorfullhash}{11ffbc1efc17b2b3eb34492b79c2260c}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Management Science}
+      \field{number}{9}
+      \field{title}{Dynamic pricing with financial milestones: Feedback-form policies}
+      \field{volume}{58}
+      \field{year}{2012}
+      \field{pages}{1715\bibrangedash 1731}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1287/mnsc.1110.1513
+      \endverb
+    \endentry
+    \entry{bestchain}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=4d99b2bbb9858390bb430e6e4dede808}{%
+           family={Best},
+           familyi={B\bibinitperiod},
+           given={Michael\bibnamedelima J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d6b49cef43537f88875d3dc774c2e581}{%
+           family={Chakravarti},
+           familyi={C\bibinitperiod},
+           given={Nilotpal},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d689d03eb8c40e23e121652381c7af42}{%
+           family={Ubhaya},
+           familyi={U\bibinitperiod},
+           given={Vasant\bibnamedelima A.},
+           giveni={V\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{fc142373b8a10d5deba4de4c00f4ba22}
+      \strng{fullhash}{cff8f0cbfdf52ef9e35434a98e096d9c}
+      \strng{bibnamehash}{cff8f0cbfdf52ef9e35434a98e096d9c}
+      \strng{authorbibnamehash}{cff8f0cbfdf52ef9e35434a98e096d9c}
+      \strng{authornamehash}{fc142373b8a10d5deba4de4c00f4ba22}
+      \strng{authorfullhash}{cff8f0cbfdf52ef9e35434a98e096d9c}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{SIAM Journal on Optimization}
+      \field{number}{3}
+      \field{title}{Minimizing separable convex functions subject to simple chain constraints}
+      \field{volume}{10}
+      \field{year}{2000}
+      \field{pages}{658\bibrangedash 672}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1137/S1052623497314970
+      \endverb
+    \endentry
+    \entry{optech435}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=306f32b5972bfb2b73e6b3a26c8333ca}{%
+           family={{Bitcoin Optech}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{fullhash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{bibnamehash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{authorbibnamehash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{authornamehash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{authorfullhash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \field{extraname}{1}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Newsletter \#435. 11 December. Accessed 20 December 2026}
+      \field{title}{Design for a {Bitcoin} cryptography upgrade}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://bitcoinops.org/en/newsletters/2026/12/11/
+      \endverb
+      \verb{url}
+      \verb https://bitcoinops.org/en/newsletters/2026/12/11/
+      \endverb
+    \endentry
+    \entry{optech430}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=306f32b5972bfb2b73e6b3a26c8333ca}{%
+           family={{Bitcoin Optech}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{fullhash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{bibnamehash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{authorbibnamehash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{authornamehash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{authorfullhash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \field{extraname}{2}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Newsletter \#430 recap podcast. 10 November, 1:18:41. Accessed 20 December 2026}
+      \field{title}{Proof-of-decay for unmigrated outputs}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://bitcoinops.org/en/podcast/2026/11/10/
+      \endverb
+      \verb{url}
+      \verb https://bitcoinops.org/en/podcast/2026/11/10/
+      \endverb
+    \endentry
+    \entry{decay}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=df115a8acea02b7f784ff599c46340ee}{%
+           family={{bitKingAE}},
+           familyi={b\bibinitperiod}}}%
+      }
+      \strng{namehash}{df115a8acea02b7f784ff599c46340ee}
+      \strng{fullhash}{df115a8acea02b7f784ff599c46340ee}
+      \strng{bibnamehash}{df115a8acea02b7f784ff599c46340ee}
+      \strng{authorbibnamehash}{df115a8acea02b7f784ff599c46340ee}
+      \strng{authornamehash}{df115a8acea02b7f784ff599c46340ee}
+      \strng{authorfullhash}{df115a8acea02b7f784ff599c46340ee}
+      \field{sortinit}{b}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Delving Bitcoin, topic 2970. 23 October. Accessed 20 December 2026}
+      \field{title}{A novel post-quantum approach: {Proof-of-Decay} (cryptographic half-life) for unmigrated dormant {UTXOs}}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://delvingbitcoin.org/t/a-novel-post-quantum-approach-proof-of-decay-cryptographic-half-life-for-unmigrated-dormant-utxos/2970
+      \endverb
+      \verb{url}
+      \verb https://delvingbitcoin.org/t/a-novel-post-quantum-approach-proof-of-decay-cryptographic-half-life-for-unmigrated-dormant-utxos/2970
+      \endverb
+    \endentry
+    \entry{bonnans}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a859c415cea61a5f83cd91c5e01d3b7b}{%
+           family={Bonnans},
+           familyi={B\bibinitperiod},
+           given={J.\bibnamedelimi Frédéric},
+           giveni={J\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9fd79d5933306a0f62fbadb23a7d21a2}{%
+           family={Festa},
+           familyi={F\bibinitperiod},
+           given={Adriano},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1b5a288056f036f4ace92f5d95b5d289}
+      \strng{fullhash}{1b5a288056f036f4ace92f5d95b5d289}
+      \strng{bibnamehash}{1b5a288056f036f4ace92f5d95b5d289}
+      \strng{authorbibnamehash}{1b5a288056f036f4ace92f5d95b5d289}
+      \strng{authornamehash}{1b5a288056f036f4ace92f5d95b5d289}
+      \strng{authorfullhash}{1b5a288056f036f4ace92f5d95b5d289}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{SIAM Journal on Numerical Analysis}
+      \field{number}{2}
+      \field{title}{Error estimates for the {Euler} discretization of an optimal control problem with first-order state constraints}
+      \field{volume}{55}
+      \field{year}{2017}
+      \field{pages}{445\bibrangedash 471}
+      \range{pages}{27}
+      \verb{doi}
+      \verb 10.1137/140999621
+      \endverb
+    \endentry
+    \entry{bulkeley}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=dd8bb383ecc701c39b8fdfc2b9965813}{%
+           family={Bulkeley},
+           familyi={B\bibinitperiod},
+           given={Jonathan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{dd8bb383ecc701c39b8fdfc2b9965813}
+      \strng{fullhash}{dd8bb383ecc701c39b8fdfc2b9965813}
+      \strng{bibnamehash}{dd8bb383ecc701c39b8fdfc2b9965813}
+      \strng{authorbibnamehash}{dd8bb383ecc701c39b8fdfc2b9965813}
+      \strng{authornamehash}{dd8bb383ecc701c39b8fdfc2b9965813}
+      \strng{authorfullhash}{dd8bb383ecc701c39b8fdfc2b9965813}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Delving Bitcoin, topic 3615. 12 December, updated 13 December. Accessed 20 December 2026}
+      \field{title}{Evidence-graded settlement: handling quantum-vulnerable coins without a freeze}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615
+      \endverb
+      \verb{url}
+      \verb https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615
+      \endverb
+    \endentry
+    \entry{busing}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3b67704937a2de8e9189a5c53a6341b1}{%
+           family={Busing},
+           familyi={B\bibinitperiod},
+           given={Frank\bibnamedelimb M.\bibnamedelimi T.\bibnamedelimi A.},
+           giveni={F\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim T\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3b67704937a2de8e9189a5c53a6341b1}
+      \strng{fullhash}{3b67704937a2de8e9189a5c53a6341b1}
+      \strng{bibnamehash}{3b67704937a2de8e9189a5c53a6341b1}
+      \strng{authorbibnamehash}{3b67704937a2de8e9189a5c53a6341b1}
+      \strng{authornamehash}{3b67704937a2de8e9189a5c53a6341b1}
+      \strng{authorfullhash}{3b67704937a2de8e9189a5c53a6341b1}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Statistical Software}
+      \field{number}{Code Snippet 1}
+      \field{title}{Monotone Regression: A Simple and Fast {$O(n)$} {PAVA} Implementation}
+      \field{volume}{102}
+      \field{year}{2022}
+      \verb{doi}
+      \verb 10.18637/jss.v102.c01
+      \endverb
+    \endentry
+    \entry{dormancy2026}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=327b5a4af403d3030ce74019e65152ff}{%
+           family={{Chainalysis Team}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{327b5a4af403d3030ce74019e65152ff}
+      \strng{fullhash}{327b5a4af403d3030ce74019e65152ff}
+      \strng{bibnamehash}{327b5a4af403d3030ce74019e65152ff}
+      \strng{authorbibnamehash}{327b5a4af403d3030ce74019e65152ff}
+      \strng{authornamehash}{327b5a4af403d3030ce74019e65152ff}
+      \strng{authorfullhash}{327b5a4af403d3030ce74019e65152ff}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{December 11. Accessed 20 December 2026}
+      \field{title}{\$30 Billion in Quantum-Vulnerable {Bitcoin} Moved to Safer Addresses Since {AI} Warning}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/
+      \endverb
+      \verb{url}
+      \verb https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/
+      \endverb
+    \endentry
+    \entry{cruise}{misc}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=caf3ae0892ec1ddd2cd34a2364dcf486}{%
+           family={Cruise},
+           familyi={C\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f7bead9ec2da91ec6faf777eed178905}{%
+           family={Flatley},
+           familyi={F\bibinitperiod},
+           given={Lisa},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a379349ec05bfe6e3ec4ddb6e684d954}{%
+           family={Gibbens},
+           familyi={G\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=43b39abbe8d2caa6ffae3b15cbb61c6b}{%
+           family={Zachary},
+           familyi={Z\bibinitperiod},
+           given={Stan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{262b03a5a10e3b91d619e3dfc3432b47}
+      \strng{fullhash}{47fc58848862ad8907b210dcfb506ff5}
+      \strng{bibnamehash}{47fc58848862ad8907b210dcfb506ff5}
+      \strng{authorbibnamehash}{47fc58848862ad8907b210dcfb506ff5}
+      \strng{authornamehash}{262b03a5a10e3b91d619e3dfc3432b47}
+      \strng{authorfullhash}{47fc58848862ad8907b210dcfb506ff5}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{arXiv:1406.3653}
+      \field{title}{Optimal control of storage incorporating market impact and with energy applications}
+      \field{year}{2014}
+      \verb{doi}
+      \verb 10.48550/arXiv.1406.3653
+      \endverb
+    \endentry
+    \entry{dadush}{misc}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=bec0fab657f75c0ee973680129b7f570}{%
+           family={Dadush},
+           familyi={D\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=73564c884c03c25bcc46b03009ab13ce}{%
+           family={Koh},
+           familyi={K\bibinitperiod},
+           given={Zhuan\bibnamedelima Khye},
+           giveni={Z\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=395ebeb9d6d27d48a9e59789a773d4b8}{%
+           family={Natura},
+           familyi={N\bibinitperiod},
+           given={Bento},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f2a988618f060c08b50aab7fc17faad3}{%
+           family={Végh},
+           familyi={V\bibinitperiod},
+           given={László\bibnamedelima A.},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f068f9b1af0dc99117261a6512cc1507}
+      \strng{fullhash}{09fb2c4b0b67a1d17610a49fb1803631}
+      \strng{bibnamehash}{09fb2c4b0b67a1d17610a49fb1803631}
+      \strng{authorbibnamehash}{09fb2c4b0b67a1d17610a49fb1803631}
+      \strng{authornamehash}{f068f9b1af0dc99117261a6512cc1507}
+      \strng{authorfullhash}{09fb2c4b0b67a1d17610a49fb1803631}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{arXiv:2004.08634}
+      \field{title}{An accelerated {Newton--Dinkelbach} method and its application to two variables per inequality systems}
+      \field{year}{2020}
+      \verb{doi}
+      \verb 10.48550/arXiv.2004.08634
+      \endverb
+    \endentry
+    \entry{robustLinear}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=d9ad0cc356986cf72f18e35c48d00828}{%
+           family={Dranichak},
+           familyi={D\bibinitperiod},
+           given={Garrett\bibnamedelima M.},
+           giveni={G\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ca6885f1a9beeab896d5c5e3060a4e6c}{%
+           family={Wiecek},
+           familyi={W\bibinitperiod},
+           given={Margaret\bibnamedelima M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{db0c415cbb0277512c9d1235a82acd8a}
+      \strng{fullhash}{db0c415cbb0277512c9d1235a82acd8a}
+      \strng{bibnamehash}{db0c415cbb0277512c9d1235a82acd8a}
+      \strng{authorbibnamehash}{db0c415cbb0277512c9d1235a82acd8a}
+      \strng{authornamehash}{db0c415cbb0277512c9d1235a82acd8a}
+      \strng{authorfullhash}{db0c415cbb0277512c9d1235a82acd8a}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{European Journal of Operational Research}
+      \field{number}{1}
+      \field{title}{On highly robust efficient solutions to uncertain multiobjective linear programs}
+      \field{volume}{273}
+      \field{year}{2019}
+      \field{pages}{20\bibrangedash 30}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1016/j.ejor.2018.07.035
+      \endverb
+    \endentry
+    \entry{ecosweee}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=619bb005e91a8d5d707a83f409acfbde}{%
+           family={{ECOSWEEE}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{619bb005e91a8d5d707a83f409acfbde}
+      \strng{fullhash}{619bb005e91a8d5d707a83f409acfbde}
+      \strng{bibnamehash}{619bb005e91a8d5d707a83f409acfbde}
+      \strng{authorbibnamehash}{619bb005e91a8d5d707a83f409acfbde}
+      \strng{authornamehash}{619bb005e91a8d5d707a83f409acfbde}
+      \strng{authorfullhash}{619bb005e91a8d5d707a83f409acfbde}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Italy, questions 18 and 19, p. 25}
+      \field{title}{{D2.2}. Report on consumer consultation}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://www.ecosweee-life.eu/wp-content/uploads/2023/12/ECOSWEEE-D2.2_Report-on-consumer-consultation.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.ecosweee-life.eu/wp-content/uploads/2023/12/ECOSWEEE-D2.2_Report-on-consumer-consultation.pdf
+      \endverb
+    \endentry
+    \entry{pwlr}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9f3bc27d5d493ba58ec27afe4ecba724}{%
+           family={Ellsley},
+           familyi={E\bibinitperiod},
+           given={Doug},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{fullhash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{bibnamehash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{authorbibnamehash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{authornamehash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{authorfullhash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \field{extraname}{1}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Draft v0.16.0, commit ab9fcf95b. 7 December revision. Accessed 20 December 2026}
+      \field{title}{Proof-of-work restricted legacy redemption ({PWLR})}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://github.com/dlite-hub/bips/blob/ab9fcf95b33c38c5008719c69905a7c72442f074/bip-pwlr.md
+      \endverb
+      \verb{url}
+      \verb https://github.com/dlite-hub/bips/blob/ab9fcf95b33c38c5008719c69905a7c72442f074/bip-pwlr.md
+      \endverb
+    \endentry
+    \entry{pwlrlist}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9f3bc27d5d493ba58ec27afe4ecba724}{%
+           family={Ellsley},
+           familyi={E\bibinitperiod},
+           given={Doug},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{fullhash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{bibnamehash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{authorbibnamehash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{authornamehash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{authorfullhash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \field{extraname}{2}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Bitcoin development mailing list. 7 December, 19:44 UTC. Accessed 20 December 2026}
+      \field{title}{Re: [{BIP} draft] Proof-of-work restricted legacy redemption ({PWLR})}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://mirror.b10c.me/lists/bitcoindev/400FA1BF-2EC4-491A-A165-C89DC30A0D0A@sunval.com/
+      \endverb
+      \verb{url}
+      \verb https://mirror.b10c.me/lists/bitcoindev/400FA1BF-2EC4-491A-A165-C89DC30A0D0A@sunval.com/
+      \endverb
+    \endentry
+    \entry{gao}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=76dd99e7e067808d7795c124606e1f54}{%
+           family={Gao},
+           familyi={G\bibinitperiod},
+           given={Yihan},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9704c1cc1a74f1a7bf01ba9efa588f46}{%
+           family={Parameswaran},
+           familyi={P\bibinitperiod},
+           given={Aditya},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3001c2d7d65599b0d4a1d5c01ebe7ef7}
+      \strng{fullhash}{3001c2d7d65599b0d4a1d5c01ebe7ef7}
+      \strng{bibnamehash}{3001c2d7d65599b0d4a1d5c01ebe7ef7}
+      \strng{authorbibnamehash}{3001c2d7d65599b0d4a1d5c01ebe7ef7}
+      \strng{authornamehash}{3001c2d7d65599b0d4a1d5c01ebe7ef7}
+      \strng{authorfullhash}{3001c2d7d65599b0d4a1d5c01ebe7ef7}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the VLDB Endowment}
+      \field{number}{14}
+      \field{title}{Finish Them!: Pricing Algorithms for Human Computation}
+      \field{volume}{7}
+      \field{year}{2014}
+      \field{pages}{1965\bibrangedash 1976}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.14778/2733085.2733101
+      \endverb
+    \endentry
+    \entry{goberna}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=06c35ec26d2e487bf5c8a7aa28d436f1}{%
+           family={Goberna},
+           familyi={G\bibinitperiod},
+           given={M.\bibnamedelimi A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d4913df10cfaf28ca5fcb60259845dc5}{%
+           family={Jeyakumar},
+           familyi={J\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0f2234b06477ac71f67fe16d3e2b397f}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f13dd6dc37739ea61bef305108cd88b}{%
+           family={Vicente-Pérez},
+           familyi={V\bibinithyphendelim P\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1ff3b689a3b3ecf23c75ba745cbab954}
+      \strng{fullhash}{941a743f605fc56bf370467bfed50ad2}
+      \strng{bibnamehash}{941a743f605fc56bf370467bfed50ad2}
+      \strng{authorbibnamehash}{941a743f605fc56bf370467bfed50ad2}
+      \strng{authornamehash}{1ff3b689a3b3ecf23c75ba745cbab954}
+      \strng{authorfullhash}{941a743f605fc56bf370467bfed50ad2}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{European Journal of Operational Research}
+      \field{number}{1}
+      \field{title}{Guaranteeing highly robust weakly efficient solutions for uncertain multi-objective convex programs}
+      \field{volume}{270}
+      \field{year}{2018}
+      \field{pages}{40\bibrangedash 50}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1016/j.ejor.2018.03.018
+      \endverb
+    \endentry
+    \entry{ivgi}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8714c030fe4da42ec98c107681b65ce1}{%
+           family={Ivgi},
+           familyi={I\bibinitperiod},
+           given={Nadav},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8714c030fe4da42ec98c107681b65ce1}
+      \strng{fullhash}{8714c030fe4da42ec98c107681b65ce1}
+      \strng{bibnamehash}{8714c030fe4da42ec98c107681b65ce1}
+      \strng{authorbibnamehash}{8714c030fe4da42ec98c107681b65ce1}
+      \strng{authornamehash}{8714c030fe4da42ec98c107681b65ce1}
+      \strng{authorfullhash}{8714c030fe4da42ec98c107681b65ce1}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Bitcoin development mailing list. 6 April, 14:07 UTC. Accessed 20 December 2026}
+      \field{title}{Re: Against allowing quantum recovery of {Bitcoin}}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://mirror.b10c.me/lists/bitcoindev/CAGXD5f1eTwqMAkxzdJOup3syR+5UjrkAaHroBJT0HQw5FA2_YQ@mail.gmail.com/
+      \endverb
+      \verb{url}
+      \verb https://mirror.b10c.me/lists/bitcoindev/CAGXD5f1eTwqMAkxzdJOup3syR+5UjrkAaHroBJT0HQw5FA2_YQ@mail.gmail.com/
+      \endverb
+    \endentry
+    \entry{kalish1983}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1e011d8685b5a1d769dfd755bf322ea7}{%
+           family={Kalish},
+           familyi={K\bibinitperiod},
+           given={Shlomo},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1e011d8685b5a1d769dfd755bf322ea7}
+      \strng{fullhash}{1e011d8685b5a1d769dfd755bf322ea7}
+      \strng{bibnamehash}{1e011d8685b5a1d769dfd755bf322ea7}
+      \strng{authorbibnamehash}{1e011d8685b5a1d769dfd755bf322ea7}
+      \strng{authornamehash}{1e011d8685b5a1d769dfd755bf322ea7}
+      \strng{authorfullhash}{1e011d8685b5a1d769dfd755bf322ea7}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Marketing Science}
+      \field{number}{2}
+      \field{title}{Monopolist pricing with dynamic demand and production cost}
+      \field{volume}{2}
+      \field{year}{1983}
+      \field{pages}{135\bibrangedash 159}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.1287/mksc.2.2.135
+      \endverb
+    \endentry
+    \entry{kalishSubsidy}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=1e011d8685b5a1d769dfd755bf322ea7}{%
+           family={Kalish},
+           familyi={K\bibinitperiod},
+           given={Shlomo},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eb2e49476d3369836ea17fe09c35edfa}{%
+           family={Lilien},
+           familyi={L\bibinitperiod},
+           given={Gary\bibnamedelima L.},
+           giveni={G\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0219fb4cf1da02f2dacf836e2400dbaf}
+      \strng{fullhash}{0219fb4cf1da02f2dacf836e2400dbaf}
+      \strng{bibnamehash}{0219fb4cf1da02f2dacf836e2400dbaf}
+      \strng{authorbibnamehash}{0219fb4cf1da02f2dacf836e2400dbaf}
+      \strng{authornamehash}{0219fb4cf1da02f2dacf836e2400dbaf}
+      \strng{authorfullhash}{0219fb4cf1da02f2dacf836e2400dbaf}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Marketing Science}
+      \field{number}{4}
+      \field{title}{Optimal price subsidy policy for accelerating the diffusion of innovation}
+      \field{volume}{2}
+      \field{year}{1983}
+      \field{pages}{407\bibrangedash 420}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1287/mksc.2.4.407
+      \endverb
+    \endentry
+    \entry{karlsson}{article}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=14360984867566bb1bceb9091da75b9a}{%
+           family={Karlsson},
+           familyi={K\bibinitperiod},
+           given={Jesper},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=349a53224ce48e4a11f78f4fc49cd352}{%
+           family={Larsson},
+           familyi={L\bibinitperiod},
+           given={Stig},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb07dfd696cbe399e1d787f363dfbe79}{%
+           family={Sandberg},
+           familyi={S\bibinitperiod},
+           given={Mattias},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f88f122fdbe1961be626aa69875bd405}{%
+           family={Szepessy},
+           familyi={S\bibinitperiod},
+           given={Anders},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fe4805c3d1571616a74979885e0568bb}{%
+           family={Tempone},
+           familyi={T\bibinitperiod},
+           given={Raúl},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8b47068646392106e0148ccde69c6a5b}
+      \strng{fullhash}{44b8380d34a74ac8c146faaf5739862a}
+      \strng{bibnamehash}{44b8380d34a74ac8c146faaf5739862a}
+      \strng{authorbibnamehash}{44b8380d34a74ac8c146faaf5739862a}
+      \strng{authornamehash}{8b47068646392106e0148ccde69c6a5b}
+      \strng{authorfullhash}{44b8380d34a74ac8c146faaf5739862a}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{SIAM Journal on Scientific Computing}
+      \field{number}{2}
+      \field{title}{An error estimate for symplectic {Euler} approximation of optimal control problems}
+      \field{volume}{37}
+      \field{year}{2015}
+      \field{pages}{A946\bibrangedash A969}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1137/140959481
+      \endverb
+    \endentry
+    \entry{levi2019}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=6b43df9ce87715f3278316a4de1f8f28}{%
+           family={Levi},
+           familyi={L\bibinitperiod},
+           given={Retsef},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5fc631899047eb84eeaa6e01069ba04c}{%
+           family={Perakis},
+           familyi={P\bibinitperiod},
+           given={Georgia},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6facbe1eb18ad7e71c340ea8f92f5f4c}{%
+           family={Romero},
+           familyi={R\bibinitperiod},
+           given={Gonzalo},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{466730479024dd5f4d2e7d0fda9ebb42}
+      \strng{fullhash}{a19bb7f5ba63bf3ce84fd16016f08ffa}
+      \strng{bibnamehash}{a19bb7f5ba63bf3ce84fd16016f08ffa}
+      \strng{authorbibnamehash}{a19bb7f5ba63bf3ce84fd16016f08ffa}
+      \strng{authornamehash}{466730479024dd5f4d2e7d0fda9ebb42}
+      \strng{authorfullhash}{a19bb7f5ba63bf3ce84fd16016f08ffa}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Operations Research}
+      \field{number}{2}
+      \field{title}{Near-optimality of uniform copayments for subsidies and taxes allocation problems}
+      \field{volume}{67}
+      \field{year}{2019}
+      \field{pages}{548\bibrangedash 561}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1287/opre.2018.1785
+      \endverb
+    \endentry
+    \entry{limShanthikumar}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f79182167e0e770304d3050d7eb3dc47}{%
+           family={Lim},
+           familyi={L\bibinitperiod},
+           given={Andrew\bibnamedelimb E.\bibnamedelimi B.},
+           giveni={A\bibinitperiod\bibinitdelim E\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8a97ccc79d51ea1a023b155debc58ea6}{%
+           family={Shanthikumar},
+           familyi={S\bibinitperiod},
+           given={J.\bibnamedelimi George},
+           giveni={J\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{238ec074f98f4c5456c2ebbf78ac03a5}
+      \strng{fullhash}{238ec074f98f4c5456c2ebbf78ac03a5}
+      \strng{bibnamehash}{238ec074f98f4c5456c2ebbf78ac03a5}
+      \strng{authorbibnamehash}{238ec074f98f4c5456c2ebbf78ac03a5}
+      \strng{authornamehash}{238ec074f98f4c5456c2ebbf78ac03a5}
+      \strng{authorfullhash}{238ec074f98f4c5456c2ebbf78ac03a5}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Operations Research}
+      \field{number}{2}
+      \field{title}{Relative entropy, exponential utility, and robust dynamic pricing}
+      \field{volume}{55}
+      \field{year}{2007}
+      \field{pages}{198\bibrangedash 214}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1287/opre.1070.0385
+      \endverb
+    \endentry
+    \entry{networkPricing}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=f78f5a835e2b7a7521330ecf7c30b6b9}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Zhuqing},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0ab3e038ce01a170f4f02a61ccf7f32d}{%
+           family={Ni},
+           familyi={N\bibinitperiod},
+           given={Yaodong},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=91797f22d163cb5b5adc6d7243af82fb}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Meng},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e92c6920658a1934ae09c97ade3313a9}
+      \strng{fullhash}{f5f67d0ae0fe93c1270049dd3b14ef95}
+      \strng{bibnamehash}{f5f67d0ae0fe93c1270049dd3b14ef95}
+      \strng{authorbibnamehash}{f5f67d0ae0fe93c1270049dd3b14ef95}
+      \strng{authornamehash}{e92c6920658a1934ae09c97ade3313a9}
+      \strng{authorfullhash}{f5f67d0ae0fe93c1270049dd3b14ef95}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Information Sciences}
+      \field{title}{Optimal pricing in fuzzy social networks with reference price effect}
+      \field{volume}{718}
+      \field{year}{2025}
+      \field{pages}{122424}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.ins.2025.122424
+      \endverb
+    \endentry
+    \entry{bip361}{misc}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=2f547d0d45a14df8158961def9a413dc}{%
+           family={Lopp},
+           familyi={L\bibinitperiod},
+           given={Jameson},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6ab7a45af102f593f829bc522878f021}{%
+           family={Papathanasiou},
+           familyi={P\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=76bba78412f9e812dff95bf48942e6b1}{%
+           family={Smith},
+           familyi={S\bibinitperiod},
+           given={Ian},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=da1a5dbb55cbfa6f2e4a937eac86bf54}{%
+           family={Ross},
+           familyi={R\bibinitperiod},
+           given={Joe},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9260d408d2b62715735bfa0ecec62023}{%
+           family={Vaile},
+           familyi={V\bibinitperiod},
+           given={Steve},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7c09dfc457d7c19676ec7c169af77ef2}{%
+           family={Dallaire-Demers},
+           familyi={D\bibinithyphendelim D\bibinitperiod},
+           given={Pierre-Luc},
+           giveni={P\bibinithyphendelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0a63b7c13049dff43b0c13dfe91dc05a}
+      \strng{fullhash}{a6c677d6bbb290d49b3756b6e2c34f11}
+      \strng{bibnamehash}{a6c677d6bbb290d49b3756b6e2c34f11}
+      \strng{authorbibnamehash}{a6c677d6bbb290d49b3756b6e2c34f11}
+      \strng{authornamehash}{0a63b7c13049dff43b0c13dfe91dc05a}
+      \strng{authorfullhash}{a6c677d6bbb290d49b3756b6e2c34f11}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Informational draft, commit 01b72c1d9. Accessed 20 December 2026}
+      \field{title}{{BIP 361}. Post quantum migration and legacy signature sunset}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://github.com/bitcoin/bips/blob/01b72c1d9261c9c8fef2708387824180c217ee4f/bip-0361.mediawiki
+      \endverb
+      \verb{url}
+      \verb https://github.com/bitcoin/bips/blob/01b72c1d9261c9c8fef2708387824180c217ee4f/bip-0361.mediawiki
+      \endverb
+    \endentry
+    \entry{macalendar}{misc}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=35f63aff1b7c6c3ca5d74e2679c9f868}{%
+           family={Ma},
+           familyi={M\bibinitperiod},
+           given={Will},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=92cf14979c482199de4e489bdb857a74}{%
+           family={Simchi-Levi},
+           familyi={S\bibinithyphendelim L\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=18c583231c89f4a356ea7c672ac0062b}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Jinglong},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bc85a7a9aad77704282a6ef11ae23915}
+      \strng{fullhash}{267facab5f83c900877d5d7693393492}
+      \strng{bibnamehash}{267facab5f83c900877d5d7693393492}
+      \strng{authorbibnamehash}{267facab5f83c900877d5d7693393492}
+      \strng{authornamehash}{bc85a7a9aad77704282a6ef11ae23915}
+      \strng{authorfullhash}{267facab5f83c900877d5d7693393492}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{arXiv:1811.01077}
+      \field{title}{Dynamic pricing (and assortment) under a static calendar}
+      \field{year}{2018}
+      \verb{doi}
+      \verb 10.48550/arXiv.1811.01077
+      \endverb
+    \endentry
+    \entry{padakandla}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=688dad6073b914323cd7aa760d90d3ae}{%
+           family={Padakandla},
+           familyi={P\bibinitperiod},
+           given={Arun},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eecd5d20810b4048b100d84bb2d4091f}{%
+           family={Sundaresan},
+           familyi={S\bibinitperiod},
+           given={Rajesh},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0d385cebdb28cbf870fc773cbfa28032}
+      \strng{fullhash}{0d385cebdb28cbf870fc773cbfa28032}
+      \strng{bibnamehash}{0d385cebdb28cbf870fc773cbfa28032}
+      \strng{authorbibnamehash}{0d385cebdb28cbf870fc773cbfa28032}
+      \strng{authornamehash}{0d385cebdb28cbf870fc773cbfa28032}
+      \strng{authorfullhash}{0d385cebdb28cbf870fc773cbfa28032}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{SIAM Journal on Optimization}
+      \field{number}{3}
+      \field{title}{Separable convex optimization problems with linear ascending constraints}
+      \field{volume}{20}
+      \field{year}{2009}
+      \field{pages}{1185\bibrangedash 1204}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1137/07069729X
+      \endverb
+    \endentry
+    \entry{upgrade}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0c3ccd2cc28f6f649058c9a28466a794}{%
+           family={Poinsot},
+           familyi={P\bibinitperiod},
+           given={Antoine},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0c3ccd2cc28f6f649058c9a28466a794}
+      \strng{fullhash}{0c3ccd2cc28f6f649058c9a28466a794}
+      \strng{bibnamehash}{0c3ccd2cc28f6f649058c9a28466a794}
+      \strng{authorbibnamehash}{0c3ccd2cc28f6f649058c9a28466a794}
+      \strng{authornamehash}{0c3ccd2cc28f6f649058c9a28466a794}
+      \strng{authorfullhash}{0c3ccd2cc28f6f649058c9a28466a794}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Delving Bitcoin, topic 3338, opening post. 7 December. Accessed 20 December 2026}
+      \field{title}{Design for a {Bitcoin} cryptography upgrade}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
+      \endverb
+      \verb{url}
+      \verb https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
+      \endverb
+    \endentry
+    \entry{flows}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=205787d580a7c32cbc601cb3f6940f5e}{%
+           family={{shridlock}},
+           familyi={s\bibinitperiod}}}%
+      }
+      \strng{namehash}{205787d580a7c32cbc601cb3f6940f5e}
+      \strng{fullhash}{205787d580a7c32cbc601cb3f6940f5e}
+      \strng{bibnamehash}{205787d580a7c32cbc601cb3f6940f5e}
+      \strng{authorbibnamehash}{205787d580a7c32cbc601cb3f6940f5e}
+      \strng{authornamehash}{205787d580a7c32cbc601cb3f6940f5e}
+      \strng{authorfullhash}{205787d580a7c32cbc601cb3f6940f5e}
+      \field{sortinit}{s}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Delving Bitcoin. December 5. Monthly input table and query, first post. Accessed 20 December 2026}
+      \field{title}{2009. A 5 year exit for the early {P2PK} coins instead of a freeze, and {P2PK} spend stats 2018--2026}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://delvingbitcoin.org/t/3199
+      \endverb
+      \verb{url}
+      \verb https://delvingbitcoin.org/t/3199
+      \endverb
+    \endentry
+    \entry{suTiming}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=385ad63493be2e8c1117093ce1f5f122}{%
+           family={Su},
+           familyi={S\bibinitperiod},
+           given={Xuanming},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{385ad63493be2e8c1117093ce1f5f122}
+      \strng{fullhash}{385ad63493be2e8c1117093ce1f5f122}
+      \strng{bibnamehash}{385ad63493be2e8c1117093ce1f5f122}
+      \strng{authorbibnamehash}{385ad63493be2e8c1117093ce1f5f122}
+      \strng{authornamehash}{385ad63493be2e8c1117093ce1f5f122}
+      \strng{authorfullhash}{385ad63493be2e8c1117093ce1f5f122}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Management Science}
+      \field{number}{5}
+      \field{title}{Intertemporal pricing with strategic customer behavior}
+      \field{volume}{53}
+      \field{year}{2007}
+      \field{pages}{726\bibrangedash 741}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1287/mnsc.1060.0667
+      \endverb
+    \endentry
+    \entry{sunAcquisition}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=3c52faef93bc5f96151aa5f17dd44387}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=66d548e0e670e107fc4a80dc0c3825b3}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4f682bd3c8fe803d5acb358eab920f26}{%
+           family={Govindan},
+           familyi={G\bibinitperiod},
+           given={Kannan},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=288f1cb2dd384cb5e91127507559fdbc}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0138070b650e4a2428139e055a44ae72}
+      \strng{fullhash}{951ef8d2314855fcb1b4cd31439c4780}
+      \strng{bibnamehash}{951ef8d2314855fcb1b4cd31439c4780}
+      \strng{authorbibnamehash}{951ef8d2314855fcb1b4cd31439c4780}
+      \strng{authornamehash}{0138070b650e4a2428139e055a44ae72}
+      \strng{authorfullhash}{951ef8d2314855fcb1b4cd31439c4780}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The International Journal of Advanced Manufacturing Technology}
+      \field{number}{1--4}
+      \field{title}{Integrating dynamic acquisition pricing and remanufacturing decisions under random price-sensitive returns}
+      \field{volume}{68}
+      \field{year}{2013}
+      \field{pages}{933\bibrangedash 947}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1007/s00170-013-4954-5
+      \endverb
+    \endentry
+    \entry{pep}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=4345ec53e162e16e520e5c4b5607da43}{%
+           family={Taylor},
+           familyi={T\bibinitperiod},
+           given={Adrien\bibnamedelima B.},
+           giveni={A\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4e3ef0e399e28c89a073b369d80fb89f}{%
+           family={Hendrickx},
+           familyi={H\bibinitperiod},
+           given={Julien\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9b7a47480ab2d8c079fd29b3c1b3f4be}{%
+           family={Glineur},
+           familyi={G\bibinitperiod},
+           given={François},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{39a7195b0c2b91c6759285f753838f63}
+      \strng{fullhash}{f6e6dff04c26bb8fe3daa302c307b2a9}
+      \strng{bibnamehash}{f6e6dff04c26bb8fe3daa302c307b2a9}
+      \strng{authorbibnamehash}{f6e6dff04c26bb8fe3daa302c307b2a9}
+      \strng{authornamehash}{39a7195b0c2b91c6759285f753838f63}
+      \strng{authorfullhash}{f6e6dff04c26bb8fe3daa302c307b2a9}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mathematical Programming}
+      \field{title}{Smooth strongly convex interpolation and exact worst-case performance of first-order methods}
+      \field{volume}{161}
+      \field{year}{2017}
+      \field{pages}{307\bibrangedash 345}
+      \range{pages}{39}
+      \verb{doi}
+      \verb 10.1007/s10107-016-1009-3
+      \endverb
+    \endentry
+    \entry{vidal}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=f8b1fe2b57f8a82a140583738588869a}{%
+           family={Vidal},
+           familyi={V\bibinitperiod},
+           given={Thibaut},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=30e9026637ed41e18b1cd56a5f72d00d}{%
+           family={Gribel},
+           familyi={G\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4e7a93e03ef6a84c05eec97201742c65}{%
+           family={Jaillet},
+           familyi={J\bibinitperiod},
+           given={Patrick},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f14b4d033960169db8e536b480066b9f}
+      \strng{fullhash}{9c959c2c43cd7f1737b450baa0e9092c}
+      \strng{bibnamehash}{9c959c2c43cd7f1737b450baa0e9092c}
+      \strng{authorbibnamehash}{9c959c2c43cd7f1737b450baa0e9092c}
+      \strng{authornamehash}{f14b4d033960169db8e536b480066b9f}
+      \strng{authorfullhash}{9c959c2c43cd7f1737b450baa0e9092c}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{INFORMS Journal on Optimization}
+      \field{number}{1}
+      \field{title}{Separable convex optimization with nested lower and upper constraints}
+      \field{volume}{1}
+      \field{year}{2019}
+      \field{pages}{71\bibrangedash 90}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1287/ijoo.2018.0004
+      \endverb
+    \endentry
+    \entry{robustEfficiency}{inbook}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ca6885f1a9beeab896d5c5e3060a4e6c}{%
+           family={Wiecek},
+           familyi={W\bibinitperiod},
+           given={Margaret\bibnamedelima M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d9ad0cc356986cf72f18e35c48d00828}{%
+           family={Dranichak},
+           familyi={D\bibinitperiod},
+           given={Garrett\bibnamedelima M.},
+           giveni={G\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {INFORMS}%
+      }
+      \strng{namehash}{37ddf4bbe0cda3a626f964e76d2a8f1c}
+      \strng{fullhash}{37ddf4bbe0cda3a626f964e76d2a8f1c}
+      \strng{bibnamehash}{37ddf4bbe0cda3a626f964e76d2a8f1c}
+      \strng{authorbibnamehash}{37ddf4bbe0cda3a626f964e76d2a8f1c}
+      \strng{authornamehash}{37ddf4bbe0cda3a626f964e76d2a8f1c}
+      \strng{authorfullhash}{37ddf4bbe0cda3a626f964e76d2a8f1c}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Optimization Challenges in Complex, Networked and Risky Systems}
+      \field{series}{TutORials in Operations Research}
+      \field{title}{Robust multiobjective optimization for decision making under uncertainty and conflict}
+      \field{year}{2016}
+      \field{pages}{84\bibrangedash 114}
+      \range{pages}{31}
+      \verb{doi}
+      \verb 10.1287/educ.2016.0153
+      \endverb
+    \endentry
+    \entry{waystone}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2b412289584d398c21473720d90bf541}{%
+           family={Wuille},
+           familyi={W\bibinitperiod},
+           given={Pieter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2b412289584d398c21473720d90bf541}
+      \strng{fullhash}{2b412289584d398c21473720d90bf541}
+      \strng{bibnamehash}{2b412289584d398c21473720d90bf541}
+      \strng{authorbibnamehash}{2b412289584d398c21473720d90bf541}
+      \strng{authornamehash}{2b412289584d398c21473720d90bf541}
+      \strng{authorfullhash}{2b412289584d398c21473720d90bf541}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Delving Bitcoin, topic 3789, opening post. 17 December. Accessed 23 December 2026}
+      \field{title}{{Waystone}: {Bitcoin} cryptography upgrade proposal}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789
+      \endverb
+      \verb{url}
+      \verb https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789
+      \endverb
+    \endentry
+    \entry{zafer}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=01adacc7b5e44c7bdb67dfb1f2b27666}{%
+           family={Zafer},
+           familyi={Z\bibinitperiod},
+           given={Murtaza\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=49353c700bada22fe887ad63758946b1}{%
+           family={Modiano},
+           familyi={M\bibinitperiod},
+           given={Eytan},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a07d7dedf9c337d0d4375f3d09a85888}
+      \strng{fullhash}{a07d7dedf9c337d0d4375f3d09a85888}
+      \strng{bibnamehash}{a07d7dedf9c337d0d4375f3d09a85888}
+      \strng{authorbibnamehash}{a07d7dedf9c337d0d4375f3d09a85888}
+      \strng{authornamehash}{a07d7dedf9c337d0d4375f3d09a85888}
+      \strng{authorfullhash}{a07d7dedf9c337d0d4375f3d09a85888}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE INFOCOM}
+      \field{title}{A Calculus Approach to Minimum Energy Transmission Policies with Quality of Service Guarantees}
+      \field{year}{2005}
+      \field{pages}{548\bibrangedash 559}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1109/INFCOM.2005.1497922
+      \endverb
+    \endentry
+    \entry{zamani}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=b4cb53134ce262deba48a811f7e38f32}{%
+           family={Zamani},
+           familyi={Z\bibinitperiod},
+           given={Moslem},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=79e5c1d179cc7f033f4630e04963b4eb}{%
+           family={Soleimani-Damaneh},
+           familyi={S\bibinithyphendelim D\bibinitperiod},
+           given={Majid},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eb64a91d5fd4c2f8976386ea5bdc0d85}{%
+           family={Kabgani},
+           familyi={K\bibinitperiod},
+           given={Alireza},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0efe41109a626353a7a42c526b4e5e31}
+      \strng{fullhash}{ea5b27ce11d477ffbd5d8abbb94daa83}
+      \strng{bibnamehash}{ea5b27ce11d477ffbd5d8abbb94daa83}
+      \strng{authorbibnamehash}{ea5b27ce11d477ffbd5d8abbb94daa83}
+      \strng{authornamehash}{0efe41109a626353a7a42c526b4e5e31}
+      \strng{authorfullhash}{ea5b27ce11d477ffbd5d8abbb94daa83}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{European Journal of Operational Research}
+      \field{number}{2}
+      \field{title}{Robustness in nonsmooth nonlinear multi-objective programming}
+      \field{volume}{247}
+      \field{year}{2015}
+      \field{pages}{370\bibrangedash 378}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1016/j.ejor.2015.06.031
+      \endverb
+    \endentry
+    \entry{zhuSun}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=0f9e1bb3ac9d0d8b076c39f928e6693d}{%
+           family={Zhu},
+           familyi={Z\bibinitperiod},
+           given={Xiaohan},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=281895c524b32a9ec1c3fbca8253baaa}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={Xu},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{79a05b3f49c9ead07a87f83a9de67e12}
+      \strng{fullhash}{79a05b3f49c9ead07a87f83a9de67e12}
+      \strng{bibnamehash}{79a05b3f49c9ead07a87f83a9de67e12}
+      \strng{authorbibnamehash}{79a05b3f49c9ead07a87f83a9de67e12}
+      \strng{authornamehash}{79a05b3f49c9ead07a87f83a9de67e12}
+      \strng{authorfullhash}{79a05b3f49c9ead07a87f83a9de67e12}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Naval Research Logistics}
+      \field{number}{6}
+      \field{title}{On dynamic pricing under model uncertainty}
+      \field{volume}{69}
+      \field{year}{2022}
+      \field{pages}{856\bibrangedash 868}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1002/nav.22054
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global}
+    \entry{adidaPerakis}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9d22363564ab027fbee09dfa20f23deb}{%
+           family={Adida},
+           familyi={A\bibinitperiod},
+           given={Elodie},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5fc631899047eb84eeaa6e01069ba04c}{%
+           family={Perakis},
+           familyi={P\bibinitperiod},
+           given={Georgia},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6cf7e577bff872b305696934aba43b88}
+      \strng{fullhash}{6cf7e577bff872b305696934aba43b88}
+      \strng{bibnamehash}{6cf7e577bff872b305696934aba43b88}
+      \strng{authorbibnamehash}{6cf7e577bff872b305696934aba43b88}
+      \strng{authornamehash}{6cf7e577bff872b305696934aba43b88}
+      \strng{authorfullhash}{6cf7e577bff872b305696934aba43b88}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mathematical Programming}
+      \field{number}{1--2}
+      \field{title}{A robust optimization approach to dynamic pricing and inventory control with no backorders}
+      \field{volume}{107}
+      \field{year}{2006}
+      \field{pages}{97\bibrangedash 129}
+      \range{pages}{33}
+      \verb{doi}
+      \verb 10.1007/s10107-005-0681-5
+      \endverb
+    \endentry
+    \entry{bassPricing}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=fbdf41cc23b185b40c70da514b68645a}{%
+           family={Agrawal},
+           familyi={A\bibinitperiod},
+           given={Shipra},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b075fe2f943971c245e2ddcd7de78ac7}{%
+           family={Yin},
+           familyi={Y\bibinitperiod},
+           given={Steven},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=afd78c9597f7360e5837d53bb4b1a8f1}{%
+           family={Zeevi},
+           familyi={Z\bibinitperiod},
+           given={Assaf},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8585cd000e053e9a2fc4ef58af3b4723}
+      \strng{fullhash}{27151b6474e226c483430cf31b29c85a}
+      \strng{bibnamehash}{27151b6474e226c483430cf31b29c85a}
+      \strng{authorbibnamehash}{27151b6474e226c483430cf31b29c85a}
+      \strng{authornamehash}{8585cd000e053e9a2fc4ef58af3b4723}
+      \strng{authorfullhash}{27151b6474e226c483430cf31b29c85a}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 22nd ACM Conference on Economics and Computation}
+      \field{note}{Full version, \href{https://doi.org/10.48550/arXiv.2103.05199}{arXiv:2103.05199, doi:10.48550/arXiv.2103.05199}}
+      \field{title}{Dynamic pricing and learning under the {Bass} model}
+      \field{year}{2021}
+      \field{pages}{2\bibrangedash 3}
+      \range{pages}{2}
+      \verb{doi}
+      \verb 10.1145/3465456.3467546
+      \endverb
+    \endentry
+    \entry{ahnDependent}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=26feb5f92eb8d1c25ef0be813e7fb560}{%
+           family={Ahn},
+           familyi={A\bibinitperiod},
+           given={Hyun-Soo},
+           giveni={H\bibinithyphendelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2b970e1ba217bd9312e2734636fb7102}{%
+           family={Ryan},
+           familyi={R\bibinitperiod},
+           given={Christopher\bibnamedelima Thomas},
+           giveni={C\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a214b6ce52560c46fe5fc697e82ed702}{%
+           family={Uichanco},
+           familyi={U\bibinitperiod},
+           given={Joline},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fa4b4257a0652b354209bc2a873ad848}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Mengzhenyu},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{21a8424db1354568434752c9b4307808}
+      \strng{fullhash}{81afe452299e6fcf02d11c5e66536b18}
+      \strng{bibnamehash}{81afe452299e6fcf02d11c5e66536b18}
+      \strng{authorbibnamehash}{81afe452299e6fcf02d11c5e66536b18}
+      \strng{authornamehash}{21a8424db1354568434752c9b4307808}
+      \strng{authorfullhash}{81afe452299e6fcf02d11c5e66536b18}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mathematics of Operations Research}
+      \field{number}{1}
+      \field{title}{Certainty-equivalent pricing with dependent demand and limited price-changing opportunities}
+      \field{volume}{51}
+      \field{year}{2026}
+      \field{pages}{498\bibrangedash 541}
+      \range{pages}{44}
+      \verb{doi}
+      \verb 10.1287/moor.2022.0330
+      \endverb
+    \endentry
+    \entry{batteries}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c8fb42f1baed3b560a0486a6298cd31a}{%
+           family={Ai},
+           familyi={A\bibinitperiod},
+           given={Limin},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a77d0b1109cda01f95f667c6a14a6d7a}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Quanwu},
+           giveni={Q\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=888985169e2a3493c1e3bd070cb788ac}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Zhang},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0eecb9901ea41f1ea3f72c47be33f7b9}
+      \strng{fullhash}{5dcda516389a6b09652c2c86fb25bf28}
+      \strng{bibnamehash}{5dcda516389a6b09652c2c86fb25bf28}
+      \strng{authorbibnamehash}{5dcda516389a6b09652c2c86fb25bf28}
+      \strng{authornamehash}{0eecb9901ea41f1ea3f72c47be33f7b9}
+      \strng{authorfullhash}{5dcda516389a6b09652c2c86fb25bf28}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Expert Systems with Applications}
+      \field{title}{An inventory-routing problem for end-of-life traction batteries considering incentive-dependent returns and storage time limitations}
+      \field{year}{2026}
+      \field{pages}{130306}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.eswa.2025.130306
+      \endverb
+    \endentry
+    \entry{armchair}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=130f054dfc4c18d3904c938b8da1f048}{%
+           family={{ArmchairCryptologist}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{130f054dfc4c18d3904c938b8da1f048}
+      \strng{fullhash}{130f054dfc4c18d3904c938b8da1f048}
+      \strng{bibnamehash}{130f054dfc4c18d3904c938b8da1f048}
+      \strng{authorbibnamehash}{130f054dfc4c18d3904c938b8da1f048}
+      \strng{authornamehash}{130f054dfc4c18d3904c938b8da1f048}
+      \strng{authorfullhash}{130f054dfc4c18d3904c938b8da1f048}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Delving Bitcoin, topic 2640, post 29. 7 September. Accessed 20 December 2026}
+      \field{title}{Re: Addressing the diminishing block subsidy}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://delvingbitcoin.org/t/addressing-the-diminishing-block-subsidy/2640/29
+      \endverb
+      \verb{url}
+      \verb https://delvingbitcoin.org/t/addressing-the-diminishing-block-subsidy/2640/29
+      \endverb
+    \endentry
+    \entry{genpava}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=cdf7d6ac00b6252f3c44b820a3986a55}{%
+           family={Balabdaoui},
+           familyi={B\bibinitperiod},
+           given={Fadoua},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cadfc253690c114ef3eb3c6a63f8ec4b}{%
+           family={Rufibach},
+           familyi={R\bibinitperiod},
+           given={Kaspar},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=deb5f5e08d40c7c61a19403771acf3c3}{%
+           family={Santambrogio},
+           familyi={S\bibinitperiod},
+           given={Filippo},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c96a74ca76f7050f8af3a972405152c1}
+      \strng{fullhash}{e0c8cccc594e26ebd3a25c3b171973cb}
+      \strng{bibnamehash}{e0c8cccc594e26ebd3a25c3b171973cb}
+      \strng{authorbibnamehash}{e0c8cccc594e26ebd3a25c3b171973cb}
+      \strng{authornamehash}{c96a74ca76f7050f8af3a972405152c1}
+      \strng{authorfullhash}{e0c8cccc594e26ebd3a25c3b171973cb}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Nonparametric Statistics}
+      \field{number}{8}
+      \field{title}{Least-squares estimation of two-ordered monotone regression curves}
+      \field{volume}{22}
+      \field{year}{2010}
+      \field{pages}{1019\bibrangedash 1037}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.1080/10485250903548729
+      \endverb
+    \endentry
+    \entry{posted}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=964f25d5e9454e81a79f219337ce9138}{%
+           family={Balkanski},
+           familyi={B\bibinitperiod},
+           given={Eric},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7b057865764e6e1818d5ff277c460c24}{%
+           family={Hartline},
+           familyi={H\bibinitperiod},
+           given={Jason\bibnamedelima D.},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{078a8014623d7ab4051df89f88fea25c}
+      \strng{fullhash}{078a8014623d7ab4051df89f88fea25c}
+      \strng{bibnamehash}{078a8014623d7ab4051df89f88fea25c}
+      \strng{authorbibnamehash}{078a8014623d7ab4051df89f88fea25c}
+      \strng{authornamehash}{078a8014623d7ab4051df89f88fea25c}
+      \strng{authorfullhash}{078a8014623d7ab4051df89f88fea25c}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 25th International Conference on World Wide Web}
+      \field{title}{Bayesian budget feasibility with posted pricing}
+      \field{year}{2016}
+      \field{pages}{189\bibrangedash 203}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1145/2872427.2883032
+      \endverb
+    \endentry
+    \entry{hourglass}{misc}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=84bc5409393695f214469f659b9a1d11}{%
+           family={Beast},
+           familyi={B\bibinitperiod},
+           given={Hunter},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=321effc03c39635b982834518300792f}{%
+           family={Casey},
+           familyi={C\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f07d78cf8dd31ccef571209b8208e8d1}
+      \strng{fullhash}{f07d78cf8dd31ccef571209b8208e8d1}
+      \strng{bibnamehash}{f07d78cf8dd31ccef571209b8208e8d1}
+      \strng{authorbibnamehash}{f07d78cf8dd31ccef571209b8208e8d1}
+      \strng{authornamehash}{f07d78cf8dd31ccef571209b8208e8d1}
+      \strng{authorfullhash}{f07d78cf8dd31ccef571209b8208e8d1}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Draft v2, commit 4587b5c5a. 10 February announcement, \href{https://delvingbitcoin.org/t/hourglass-v2-update/2246}{Delving Bitcoin topic 2246}. Accessed 20 December 2026}
+      \field{title}{Hourglass spending rules}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://github.com/cryptoquick/bips/blob/4587b5c5af5e1f76c0848c7b352cd92e628b0fef/bip-hourglass-v2.mediawiki
+      \endverb
+      \verb{url}
+      \verb https://github.com/cryptoquick/bips/blob/4587b5c5af5e1f76c0848c7b352cd92e628b0fef/bip-hourglass-v2.mediawiki
+      \endverb
+    \endentry
+    \entry{besbes2012}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=6a9be3fe393402a9c3eecac4cc639d78}{%
+           family={Besbes},
+           familyi={B\bibinitperiod},
+           given={Omar},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=02fc84799cdd27fb4167c70e855bec54}{%
+           family={Maglaras},
+           familyi={M\bibinitperiod},
+           given={Costis},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{11ffbc1efc17b2b3eb34492b79c2260c}
+      \strng{fullhash}{11ffbc1efc17b2b3eb34492b79c2260c}
+      \strng{bibnamehash}{11ffbc1efc17b2b3eb34492b79c2260c}
+      \strng{authorbibnamehash}{11ffbc1efc17b2b3eb34492b79c2260c}
+      \strng{authornamehash}{11ffbc1efc17b2b3eb34492b79c2260c}
+      \strng{authorfullhash}{11ffbc1efc17b2b3eb34492b79c2260c}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Management Science}
+      \field{number}{9}
+      \field{title}{Dynamic pricing with financial milestones: Feedback-form policies}
+      \field{volume}{58}
+      \field{year}{2012}
+      \field{pages}{1715\bibrangedash 1731}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1287/mnsc.1110.1513
+      \endverb
+    \endentry
+    \entry{bestchain}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=4d99b2bbb9858390bb430e6e4dede808}{%
+           family={Best},
+           familyi={B\bibinitperiod},
+           given={Michael\bibnamedelima J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d6b49cef43537f88875d3dc774c2e581}{%
+           family={Chakravarti},
+           familyi={C\bibinitperiod},
+           given={Nilotpal},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d689d03eb8c40e23e121652381c7af42}{%
+           family={Ubhaya},
+           familyi={U\bibinitperiod},
+           given={Vasant\bibnamedelima A.},
+           giveni={V\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{fc142373b8a10d5deba4de4c00f4ba22}
+      \strng{fullhash}{cff8f0cbfdf52ef9e35434a98e096d9c}
+      \strng{bibnamehash}{cff8f0cbfdf52ef9e35434a98e096d9c}
+      \strng{authorbibnamehash}{cff8f0cbfdf52ef9e35434a98e096d9c}
+      \strng{authornamehash}{fc142373b8a10d5deba4de4c00f4ba22}
+      \strng{authorfullhash}{cff8f0cbfdf52ef9e35434a98e096d9c}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{SIAM Journal on Optimization}
+      \field{number}{3}
+      \field{title}{Minimizing separable convex functions subject to simple chain constraints}
+      \field{volume}{10}
+      \field{year}{2000}
+      \field{pages}{658\bibrangedash 672}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1137/S1052623497314970
+      \endverb
+    \endentry
+    \entry{optech435}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=306f32b5972bfb2b73e6b3a26c8333ca}{%
+           family={{Bitcoin Optech}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{fullhash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{bibnamehash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{authorbibnamehash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{authornamehash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{authorfullhash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \field{extraname}{1}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Newsletter \#435. 11 December. Accessed 20 December 2026}
+      \field{title}{Design for a {Bitcoin} cryptography upgrade}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://bitcoinops.org/en/newsletters/2026/12/11/
+      \endverb
+      \verb{url}
+      \verb https://bitcoinops.org/en/newsletters/2026/12/11/
+      \endverb
+    \endentry
+    \entry{optech430}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=306f32b5972bfb2b73e6b3a26c8333ca}{%
+           family={{Bitcoin Optech}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{fullhash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{bibnamehash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{authorbibnamehash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{authornamehash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \strng{authorfullhash}{306f32b5972bfb2b73e6b3a26c8333ca}
+      \field{extraname}{2}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Newsletter \#430 recap podcast. 10 November, 1:18:41. Accessed 20 December 2026}
+      \field{title}{Proof-of-decay for unmigrated outputs}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://bitcoinops.org/en/podcast/2026/11/10/
+      \endverb
+      \verb{url}
+      \verb https://bitcoinops.org/en/podcast/2026/11/10/
+      \endverb
+    \endentry
+    \entry{decay}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=df115a8acea02b7f784ff599c46340ee}{%
+           family={{bitKingAE}},
+           familyi={b\bibinitperiod}}}%
+      }
+      \strng{namehash}{df115a8acea02b7f784ff599c46340ee}
+      \strng{fullhash}{df115a8acea02b7f784ff599c46340ee}
+      \strng{bibnamehash}{df115a8acea02b7f784ff599c46340ee}
+      \strng{authorbibnamehash}{df115a8acea02b7f784ff599c46340ee}
+      \strng{authornamehash}{df115a8acea02b7f784ff599c46340ee}
+      \strng{authorfullhash}{df115a8acea02b7f784ff599c46340ee}
+      \field{sortinit}{b}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Delving Bitcoin, topic 2970. 23 October. Accessed 20 December 2026}
+      \field{title}{A novel post-quantum approach: {Proof-of-Decay} (cryptographic half-life) for unmigrated dormant {UTXOs}}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://delvingbitcoin.org/t/a-novel-post-quantum-approach-proof-of-decay-cryptographic-half-life-for-unmigrated-dormant-utxos/2970
+      \endverb
+      \verb{url}
+      \verb https://delvingbitcoin.org/t/a-novel-post-quantum-approach-proof-of-decay-cryptographic-half-life-for-unmigrated-dormant-utxos/2970
+      \endverb
+    \endentry
+    \entry{bonnans}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a859c415cea61a5f83cd91c5e01d3b7b}{%
+           family={Bonnans},
+           familyi={B\bibinitperiod},
+           given={J.\bibnamedelimi Frédéric},
+           giveni={J\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9fd79d5933306a0f62fbadb23a7d21a2}{%
+           family={Festa},
+           familyi={F\bibinitperiod},
+           given={Adriano},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1b5a288056f036f4ace92f5d95b5d289}
+      \strng{fullhash}{1b5a288056f036f4ace92f5d95b5d289}
+      \strng{bibnamehash}{1b5a288056f036f4ace92f5d95b5d289}
+      \strng{authorbibnamehash}{1b5a288056f036f4ace92f5d95b5d289}
+      \strng{authornamehash}{1b5a288056f036f4ace92f5d95b5d289}
+      \strng{authorfullhash}{1b5a288056f036f4ace92f5d95b5d289}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{SIAM Journal on Numerical Analysis}
+      \field{number}{2}
+      \field{title}{Error estimates for the {Euler} discretization of an optimal control problem with first-order state constraints}
+      \field{volume}{55}
+      \field{year}{2017}
+      \field{pages}{445\bibrangedash 471}
+      \range{pages}{27}
+      \verb{doi}
+      \verb 10.1137/140999621
+      \endverb
+    \endentry
+    \entry{bulkeley}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=dd8bb383ecc701c39b8fdfc2b9965813}{%
+           family={Bulkeley},
+           familyi={B\bibinitperiod},
+           given={Jonathan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{dd8bb383ecc701c39b8fdfc2b9965813}
+      \strng{fullhash}{dd8bb383ecc701c39b8fdfc2b9965813}
+      \strng{bibnamehash}{dd8bb383ecc701c39b8fdfc2b9965813}
+      \strng{authorbibnamehash}{dd8bb383ecc701c39b8fdfc2b9965813}
+      \strng{authornamehash}{dd8bb383ecc701c39b8fdfc2b9965813}
+      \strng{authorfullhash}{dd8bb383ecc701c39b8fdfc2b9965813}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Delving Bitcoin, topic 3615. 12 December, updated 13 December. Accessed 20 December 2026}
+      \field{title}{Evidence-graded settlement: handling quantum-vulnerable coins without a freeze}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615
+      \endverb
+      \verb{url}
+      \verb https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615
+      \endverb
+    \endentry
+    \entry{busing}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3b67704937a2de8e9189a5c53a6341b1}{%
+           family={Busing},
+           familyi={B\bibinitperiod},
+           given={Frank\bibnamedelimb M.\bibnamedelimi T.\bibnamedelimi A.},
+           giveni={F\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim T\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3b67704937a2de8e9189a5c53a6341b1}
+      \strng{fullhash}{3b67704937a2de8e9189a5c53a6341b1}
+      \strng{bibnamehash}{3b67704937a2de8e9189a5c53a6341b1}
+      \strng{authorbibnamehash}{3b67704937a2de8e9189a5c53a6341b1}
+      \strng{authornamehash}{3b67704937a2de8e9189a5c53a6341b1}
+      \strng{authorfullhash}{3b67704937a2de8e9189a5c53a6341b1}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Statistical Software}
+      \field{number}{Code Snippet 1}
+      \field{title}{Monotone Regression: A Simple and Fast {$O(n)$} {PAVA} Implementation}
+      \field{volume}{102}
+      \field{year}{2022}
+      \verb{doi}
+      \verb 10.18637/jss.v102.c01
+      \endverb
+    \endentry
+    \entry{dormancy2026}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=327b5a4af403d3030ce74019e65152ff}{%
+           family={{Chainalysis Team}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{327b5a4af403d3030ce74019e65152ff}
+      \strng{fullhash}{327b5a4af403d3030ce74019e65152ff}
+      \strng{bibnamehash}{327b5a4af403d3030ce74019e65152ff}
+      \strng{authorbibnamehash}{327b5a4af403d3030ce74019e65152ff}
+      \strng{authornamehash}{327b5a4af403d3030ce74019e65152ff}
+      \strng{authorfullhash}{327b5a4af403d3030ce74019e65152ff}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{December 11. Accessed 20 December 2026}
+      \field{title}{\$30 Billion in Quantum-Vulnerable {Bitcoin} Moved to Safer Addresses Since {AI} Warning}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/
+      \endverb
+      \verb{url}
+      \verb https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/
+      \endverb
+    \endentry
+    \entry{cruise}{misc}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=caf3ae0892ec1ddd2cd34a2364dcf486}{%
+           family={Cruise},
+           familyi={C\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f7bead9ec2da91ec6faf777eed178905}{%
+           family={Flatley},
+           familyi={F\bibinitperiod},
+           given={Lisa},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a379349ec05bfe6e3ec4ddb6e684d954}{%
+           family={Gibbens},
+           familyi={G\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=43b39abbe8d2caa6ffae3b15cbb61c6b}{%
+           family={Zachary},
+           familyi={Z\bibinitperiod},
+           given={Stan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{262b03a5a10e3b91d619e3dfc3432b47}
+      \strng{fullhash}{47fc58848862ad8907b210dcfb506ff5}
+      \strng{bibnamehash}{47fc58848862ad8907b210dcfb506ff5}
+      \strng{authorbibnamehash}{47fc58848862ad8907b210dcfb506ff5}
+      \strng{authornamehash}{262b03a5a10e3b91d619e3dfc3432b47}
+      \strng{authorfullhash}{47fc58848862ad8907b210dcfb506ff5}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{arXiv:1406.3653}
+      \field{title}{Optimal control of storage incorporating market impact and with energy applications}
+      \field{year}{2014}
+      \verb{doi}
+      \verb 10.48550/arXiv.1406.3653
+      \endverb
+    \endentry
+    \entry{dadush}{misc}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=bec0fab657f75c0ee973680129b7f570}{%
+           family={Dadush},
+           familyi={D\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=73564c884c03c25bcc46b03009ab13ce}{%
+           family={Koh},
+           familyi={K\bibinitperiod},
+           given={Zhuan\bibnamedelima Khye},
+           giveni={Z\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=395ebeb9d6d27d48a9e59789a773d4b8}{%
+           family={Natura},
+           familyi={N\bibinitperiod},
+           given={Bento},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f2a988618f060c08b50aab7fc17faad3}{%
+           family={Végh},
+           familyi={V\bibinitperiod},
+           given={László\bibnamedelima A.},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f068f9b1af0dc99117261a6512cc1507}
+      \strng{fullhash}{09fb2c4b0b67a1d17610a49fb1803631}
+      \strng{bibnamehash}{09fb2c4b0b67a1d17610a49fb1803631}
+      \strng{authorbibnamehash}{09fb2c4b0b67a1d17610a49fb1803631}
+      \strng{authornamehash}{f068f9b1af0dc99117261a6512cc1507}
+      \strng{authorfullhash}{09fb2c4b0b67a1d17610a49fb1803631}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{arXiv:2004.08634}
+      \field{title}{An accelerated {Newton--Dinkelbach} method and its application to two variables per inequality systems}
+      \field{year}{2020}
+      \verb{doi}
+      \verb 10.48550/arXiv.2004.08634
+      \endverb
+    \endentry
+    \entry{robustLinear}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=d9ad0cc356986cf72f18e35c48d00828}{%
+           family={Dranichak},
+           familyi={D\bibinitperiod},
+           given={Garrett\bibnamedelima M.},
+           giveni={G\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ca6885f1a9beeab896d5c5e3060a4e6c}{%
+           family={Wiecek},
+           familyi={W\bibinitperiod},
+           given={Margaret\bibnamedelima M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{db0c415cbb0277512c9d1235a82acd8a}
+      \strng{fullhash}{db0c415cbb0277512c9d1235a82acd8a}
+      \strng{bibnamehash}{db0c415cbb0277512c9d1235a82acd8a}
+      \strng{authorbibnamehash}{db0c415cbb0277512c9d1235a82acd8a}
+      \strng{authornamehash}{db0c415cbb0277512c9d1235a82acd8a}
+      \strng{authorfullhash}{db0c415cbb0277512c9d1235a82acd8a}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{European Journal of Operational Research}
+      \field{number}{1}
+      \field{title}{On highly robust efficient solutions to uncertain multiobjective linear programs}
+      \field{volume}{273}
+      \field{year}{2019}
+      \field{pages}{20\bibrangedash 30}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1016/j.ejor.2018.07.035
+      \endverb
+    \endentry
+    \entry{ecosweee}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=619bb005e91a8d5d707a83f409acfbde}{%
+           family={{ECOSWEEE}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{619bb005e91a8d5d707a83f409acfbde}
+      \strng{fullhash}{619bb005e91a8d5d707a83f409acfbde}
+      \strng{bibnamehash}{619bb005e91a8d5d707a83f409acfbde}
+      \strng{authorbibnamehash}{619bb005e91a8d5d707a83f409acfbde}
+      \strng{authornamehash}{619bb005e91a8d5d707a83f409acfbde}
+      \strng{authorfullhash}{619bb005e91a8d5d707a83f409acfbde}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Italy, questions 18 and 19, p. 25}
+      \field{title}{{D2.2}. Report on consumer consultation}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://www.ecosweee-life.eu/wp-content/uploads/2023/12/ECOSWEEE-D2.2_Report-on-consumer-consultation.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.ecosweee-life.eu/wp-content/uploads/2023/12/ECOSWEEE-D2.2_Report-on-consumer-consultation.pdf
+      \endverb
+    \endentry
+    \entry{pwlr}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9f3bc27d5d493ba58ec27afe4ecba724}{%
+           family={Ellsley},
+           familyi={E\bibinitperiod},
+           given={Doug},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{fullhash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{bibnamehash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{authorbibnamehash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{authornamehash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{authorfullhash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \field{extraname}{1}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Draft v0.16.0, commit ab9fcf95b. 7 December revision. Accessed 20 December 2026}
+      \field{title}{Proof-of-work restricted legacy redemption ({PWLR})}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://github.com/dlite-hub/bips/blob/ab9fcf95b33c38c5008719c69905a7c72442f074/bip-pwlr.md
+      \endverb
+      \verb{url}
+      \verb https://github.com/dlite-hub/bips/blob/ab9fcf95b33c38c5008719c69905a7c72442f074/bip-pwlr.md
+      \endverb
+    \endentry
+    \entry{pwlrlist}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9f3bc27d5d493ba58ec27afe4ecba724}{%
+           family={Ellsley},
+           familyi={E\bibinitperiod},
+           given={Doug},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{fullhash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{bibnamehash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{authorbibnamehash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{authornamehash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \strng{authorfullhash}{9f3bc27d5d493ba58ec27afe4ecba724}
+      \field{extraname}{2}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Bitcoin development mailing list. 7 December, 19:44 UTC. Accessed 20 December 2026}
+      \field{title}{Re: [{BIP} draft] Proof-of-work restricted legacy redemption ({PWLR})}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://mirror.b10c.me/lists/bitcoindev/400FA1BF-2EC4-491A-A165-C89DC30A0D0A@sunval.com/
+      \endverb
+      \verb{url}
+      \verb https://mirror.b10c.me/lists/bitcoindev/400FA1BF-2EC4-491A-A165-C89DC30A0D0A@sunval.com/
+      \endverb
+    \endentry
+    \entry{gao}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=76dd99e7e067808d7795c124606e1f54}{%
+           family={Gao},
+           familyi={G\bibinitperiod},
+           given={Yihan},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9704c1cc1a74f1a7bf01ba9efa588f46}{%
+           family={Parameswaran},
+           familyi={P\bibinitperiod},
+           given={Aditya},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3001c2d7d65599b0d4a1d5c01ebe7ef7}
+      \strng{fullhash}{3001c2d7d65599b0d4a1d5c01ebe7ef7}
+      \strng{bibnamehash}{3001c2d7d65599b0d4a1d5c01ebe7ef7}
+      \strng{authorbibnamehash}{3001c2d7d65599b0d4a1d5c01ebe7ef7}
+      \strng{authornamehash}{3001c2d7d65599b0d4a1d5c01ebe7ef7}
+      \strng{authorfullhash}{3001c2d7d65599b0d4a1d5c01ebe7ef7}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the VLDB Endowment}
+      \field{number}{14}
+      \field{title}{Finish Them!: Pricing Algorithms for Human Computation}
+      \field{volume}{7}
+      \field{year}{2014}
+      \field{pages}{1965\bibrangedash 1976}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.14778/2733085.2733101
+      \endverb
+    \endentry
+    \entry{goberna}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=06c35ec26d2e487bf5c8a7aa28d436f1}{%
+           family={Goberna},
+           familyi={G\bibinitperiod},
+           given={M.\bibnamedelimi A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d4913df10cfaf28ca5fcb60259845dc5}{%
+           family={Jeyakumar},
+           familyi={J\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0f2234b06477ac71f67fe16d3e2b397f}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f13dd6dc37739ea61bef305108cd88b}{%
+           family={Vicente-Pérez},
+           familyi={V\bibinithyphendelim P\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1ff3b689a3b3ecf23c75ba745cbab954}
+      \strng{fullhash}{941a743f605fc56bf370467bfed50ad2}
+      \strng{bibnamehash}{941a743f605fc56bf370467bfed50ad2}
+      \strng{authorbibnamehash}{941a743f605fc56bf370467bfed50ad2}
+      \strng{authornamehash}{1ff3b689a3b3ecf23c75ba745cbab954}
+      \strng{authorfullhash}{941a743f605fc56bf370467bfed50ad2}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{European Journal of Operational Research}
+      \field{number}{1}
+      \field{title}{Guaranteeing highly robust weakly efficient solutions for uncertain multi-objective convex programs}
+      \field{volume}{270}
+      \field{year}{2018}
+      \field{pages}{40\bibrangedash 50}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1016/j.ejor.2018.03.018
+      \endverb
+    \endentry
+    \entry{ivgi}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8714c030fe4da42ec98c107681b65ce1}{%
+           family={Ivgi},
+           familyi={I\bibinitperiod},
+           given={Nadav},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8714c030fe4da42ec98c107681b65ce1}
+      \strng{fullhash}{8714c030fe4da42ec98c107681b65ce1}
+      \strng{bibnamehash}{8714c030fe4da42ec98c107681b65ce1}
+      \strng{authorbibnamehash}{8714c030fe4da42ec98c107681b65ce1}
+      \strng{authornamehash}{8714c030fe4da42ec98c107681b65ce1}
+      \strng{authorfullhash}{8714c030fe4da42ec98c107681b65ce1}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Bitcoin development mailing list. 6 April, 14:07 UTC. Accessed 20 December 2026}
+      \field{title}{Re: Against allowing quantum recovery of {Bitcoin}}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://mirror.b10c.me/lists/bitcoindev/CAGXD5f1eTwqMAkxzdJOup3syR+5UjrkAaHroBJT0HQw5FA2_YQ@mail.gmail.com/
+      \endverb
+      \verb{url}
+      \verb https://mirror.b10c.me/lists/bitcoindev/CAGXD5f1eTwqMAkxzdJOup3syR+5UjrkAaHroBJT0HQw5FA2_YQ@mail.gmail.com/
+      \endverb
+    \endentry
+    \entry{kalish1983}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1e011d8685b5a1d769dfd755bf322ea7}{%
+           family={Kalish},
+           familyi={K\bibinitperiod},
+           given={Shlomo},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1e011d8685b5a1d769dfd755bf322ea7}
+      \strng{fullhash}{1e011d8685b5a1d769dfd755bf322ea7}
+      \strng{bibnamehash}{1e011d8685b5a1d769dfd755bf322ea7}
+      \strng{authorbibnamehash}{1e011d8685b5a1d769dfd755bf322ea7}
+      \strng{authornamehash}{1e011d8685b5a1d769dfd755bf322ea7}
+      \strng{authorfullhash}{1e011d8685b5a1d769dfd755bf322ea7}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Marketing Science}
+      \field{number}{2}
+      \field{title}{Monopolist pricing with dynamic demand and production cost}
+      \field{volume}{2}
+      \field{year}{1983}
+      \field{pages}{135\bibrangedash 159}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.1287/mksc.2.2.135
+      \endverb
+    \endentry
+    \entry{kalishSubsidy}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=1e011d8685b5a1d769dfd755bf322ea7}{%
+           family={Kalish},
+           familyi={K\bibinitperiod},
+           given={Shlomo},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eb2e49476d3369836ea17fe09c35edfa}{%
+           family={Lilien},
+           familyi={L\bibinitperiod},
+           given={Gary\bibnamedelima L.},
+           giveni={G\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0219fb4cf1da02f2dacf836e2400dbaf}
+      \strng{fullhash}{0219fb4cf1da02f2dacf836e2400dbaf}
+      \strng{bibnamehash}{0219fb4cf1da02f2dacf836e2400dbaf}
+      \strng{authorbibnamehash}{0219fb4cf1da02f2dacf836e2400dbaf}
+      \strng{authornamehash}{0219fb4cf1da02f2dacf836e2400dbaf}
+      \strng{authorfullhash}{0219fb4cf1da02f2dacf836e2400dbaf}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Marketing Science}
+      \field{number}{4}
+      \field{title}{Optimal price subsidy policy for accelerating the diffusion of innovation}
+      \field{volume}{2}
+      \field{year}{1983}
+      \field{pages}{407\bibrangedash 420}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1287/mksc.2.4.407
+      \endverb
+    \endentry
+    \entry{karlsson}{article}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=14360984867566bb1bceb9091da75b9a}{%
+           family={Karlsson},
+           familyi={K\bibinitperiod},
+           given={Jesper},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=349a53224ce48e4a11f78f4fc49cd352}{%
+           family={Larsson},
+           familyi={L\bibinitperiod},
+           given={Stig},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb07dfd696cbe399e1d787f363dfbe79}{%
+           family={Sandberg},
+           familyi={S\bibinitperiod},
+           given={Mattias},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f88f122fdbe1961be626aa69875bd405}{%
+           family={Szepessy},
+           familyi={S\bibinitperiod},
+           given={Anders},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fe4805c3d1571616a74979885e0568bb}{%
+           family={Tempone},
+           familyi={T\bibinitperiod},
+           given={Raúl},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8b47068646392106e0148ccde69c6a5b}
+      \strng{fullhash}{44b8380d34a74ac8c146faaf5739862a}
+      \strng{bibnamehash}{44b8380d34a74ac8c146faaf5739862a}
+      \strng{authorbibnamehash}{44b8380d34a74ac8c146faaf5739862a}
+      \strng{authornamehash}{8b47068646392106e0148ccde69c6a5b}
+      \strng{authorfullhash}{44b8380d34a74ac8c146faaf5739862a}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{SIAM Journal on Scientific Computing}
+      \field{number}{2}
+      \field{title}{An error estimate for symplectic {Euler} approximation of optimal control problems}
+      \field{volume}{37}
+      \field{year}{2015}
+      \field{pages}{A946\bibrangedash A969}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1137/140959481
+      \endverb
+    \endentry
+    \entry{levi2019}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=6b43df9ce87715f3278316a4de1f8f28}{%
+           family={Levi},
+           familyi={L\bibinitperiod},
+           given={Retsef},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5fc631899047eb84eeaa6e01069ba04c}{%
+           family={Perakis},
+           familyi={P\bibinitperiod},
+           given={Georgia},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6facbe1eb18ad7e71c340ea8f92f5f4c}{%
+           family={Romero},
+           familyi={R\bibinitperiod},
+           given={Gonzalo},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{466730479024dd5f4d2e7d0fda9ebb42}
+      \strng{fullhash}{a19bb7f5ba63bf3ce84fd16016f08ffa}
+      \strng{bibnamehash}{a19bb7f5ba63bf3ce84fd16016f08ffa}
+      \strng{authorbibnamehash}{a19bb7f5ba63bf3ce84fd16016f08ffa}
+      \strng{authornamehash}{466730479024dd5f4d2e7d0fda9ebb42}
+      \strng{authorfullhash}{a19bb7f5ba63bf3ce84fd16016f08ffa}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Operations Research}
+      \field{number}{2}
+      \field{title}{Near-optimality of uniform copayments for subsidies and taxes allocation problems}
+      \field{volume}{67}
+      \field{year}{2019}
+      \field{pages}{548\bibrangedash 561}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1287/opre.2018.1785
+      \endverb
+    \endentry
+    \entry{limShanthikumar}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f79182167e0e770304d3050d7eb3dc47}{%
+           family={Lim},
+           familyi={L\bibinitperiod},
+           given={Andrew\bibnamedelimb E.\bibnamedelimi B.},
+           giveni={A\bibinitperiod\bibinitdelim E\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8a97ccc79d51ea1a023b155debc58ea6}{%
+           family={Shanthikumar},
+           familyi={S\bibinitperiod},
+           given={J.\bibnamedelimi George},
+           giveni={J\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{238ec074f98f4c5456c2ebbf78ac03a5}
+      \strng{fullhash}{238ec074f98f4c5456c2ebbf78ac03a5}
+      \strng{bibnamehash}{238ec074f98f4c5456c2ebbf78ac03a5}
+      \strng{authorbibnamehash}{238ec074f98f4c5456c2ebbf78ac03a5}
+      \strng{authornamehash}{238ec074f98f4c5456c2ebbf78ac03a5}
+      \strng{authorfullhash}{238ec074f98f4c5456c2ebbf78ac03a5}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Operations Research}
+      \field{number}{2}
+      \field{title}{Relative entropy, exponential utility, and robust dynamic pricing}
+      \field{volume}{55}
+      \field{year}{2007}
+      \field{pages}{198\bibrangedash 214}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1287/opre.1070.0385
+      \endverb
+    \endentry
+    \entry{networkPricing}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=f78f5a835e2b7a7521330ecf7c30b6b9}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Zhuqing},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0ab3e038ce01a170f4f02a61ccf7f32d}{%
+           family={Ni},
+           familyi={N\bibinitperiod},
+           given={Yaodong},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=91797f22d163cb5b5adc6d7243af82fb}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Meng},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e92c6920658a1934ae09c97ade3313a9}
+      \strng{fullhash}{f5f67d0ae0fe93c1270049dd3b14ef95}
+      \strng{bibnamehash}{f5f67d0ae0fe93c1270049dd3b14ef95}
+      \strng{authorbibnamehash}{f5f67d0ae0fe93c1270049dd3b14ef95}
+      \strng{authornamehash}{e92c6920658a1934ae09c97ade3313a9}
+      \strng{authorfullhash}{f5f67d0ae0fe93c1270049dd3b14ef95}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Information Sciences}
+      \field{title}{Optimal pricing in fuzzy social networks with reference price effect}
+      \field{volume}{718}
+      \field{year}{2025}
+      \field{pages}{122424}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.ins.2025.122424
+      \endverb
+    \endentry
+    \entry{bip361}{misc}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=2f547d0d45a14df8158961def9a413dc}{%
+           family={Lopp},
+           familyi={L\bibinitperiod},
+           given={Jameson},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6ab7a45af102f593f829bc522878f021}{%
+           family={Papathanasiou},
+           familyi={P\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=76bba78412f9e812dff95bf48942e6b1}{%
+           family={Smith},
+           familyi={S\bibinitperiod},
+           given={Ian},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=da1a5dbb55cbfa6f2e4a937eac86bf54}{%
+           family={Ross},
+           familyi={R\bibinitperiod},
+           given={Joe},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9260d408d2b62715735bfa0ecec62023}{%
+           family={Vaile},
+           familyi={V\bibinitperiod},
+           given={Steve},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7c09dfc457d7c19676ec7c169af77ef2}{%
+           family={Dallaire-Demers},
+           familyi={D\bibinithyphendelim D\bibinitperiod},
+           given={Pierre-Luc},
+           giveni={P\bibinithyphendelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0a63b7c13049dff43b0c13dfe91dc05a}
+      \strng{fullhash}{a6c677d6bbb290d49b3756b6e2c34f11}
+      \strng{bibnamehash}{a6c677d6bbb290d49b3756b6e2c34f11}
+      \strng{authorbibnamehash}{a6c677d6bbb290d49b3756b6e2c34f11}
+      \strng{authornamehash}{0a63b7c13049dff43b0c13dfe91dc05a}
+      \strng{authorfullhash}{a6c677d6bbb290d49b3756b6e2c34f11}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Informational draft, commit 01b72c1d9. Accessed 20 December 2026}
+      \field{title}{{BIP 361}. Post quantum migration and legacy signature sunset}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://github.com/bitcoin/bips/blob/01b72c1d9261c9c8fef2708387824180c217ee4f/bip-0361.mediawiki
+      \endverb
+      \verb{url}
+      \verb https://github.com/bitcoin/bips/blob/01b72c1d9261c9c8fef2708387824180c217ee4f/bip-0361.mediawiki
+      \endverb
+    \endentry
+    \entry{macalendar}{misc}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=35f63aff1b7c6c3ca5d74e2679c9f868}{%
+           family={Ma},
+           familyi={M\bibinitperiod},
+           given={Will},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=92cf14979c482199de4e489bdb857a74}{%
+           family={Simchi-Levi},
+           familyi={S\bibinithyphendelim L\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=18c583231c89f4a356ea7c672ac0062b}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Jinglong},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bc85a7a9aad77704282a6ef11ae23915}
+      \strng{fullhash}{267facab5f83c900877d5d7693393492}
+      \strng{bibnamehash}{267facab5f83c900877d5d7693393492}
+      \strng{authorbibnamehash}{267facab5f83c900877d5d7693393492}
+      \strng{authornamehash}{bc85a7a9aad77704282a6ef11ae23915}
+      \strng{authorfullhash}{267facab5f83c900877d5d7693393492}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{arXiv:1811.01077}
+      \field{title}{Dynamic pricing (and assortment) under a static calendar}
+      \field{year}{2018}
+      \verb{doi}
+      \verb 10.48550/arXiv.1811.01077
+      \endverb
+    \endentry
+    \entry{padakandla}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=688dad6073b914323cd7aa760d90d3ae}{%
+           family={Padakandla},
+           familyi={P\bibinitperiod},
+           given={Arun},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eecd5d20810b4048b100d84bb2d4091f}{%
+           family={Sundaresan},
+           familyi={S\bibinitperiod},
+           given={Rajesh},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0d385cebdb28cbf870fc773cbfa28032}
+      \strng{fullhash}{0d385cebdb28cbf870fc773cbfa28032}
+      \strng{bibnamehash}{0d385cebdb28cbf870fc773cbfa28032}
+      \strng{authorbibnamehash}{0d385cebdb28cbf870fc773cbfa28032}
+      \strng{authornamehash}{0d385cebdb28cbf870fc773cbfa28032}
+      \strng{authorfullhash}{0d385cebdb28cbf870fc773cbfa28032}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{SIAM Journal on Optimization}
+      \field{number}{3}
+      \field{title}{Separable convex optimization problems with linear ascending constraints}
+      \field{volume}{20}
+      \field{year}{2009}
+      \field{pages}{1185\bibrangedash 1204}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1137/07069729X
+      \endverb
+    \endentry
+    \entry{upgrade}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0c3ccd2cc28f6f649058c9a28466a794}{%
+           family={Poinsot},
+           familyi={P\bibinitperiod},
+           given={Antoine},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0c3ccd2cc28f6f649058c9a28466a794}
+      \strng{fullhash}{0c3ccd2cc28f6f649058c9a28466a794}
+      \strng{bibnamehash}{0c3ccd2cc28f6f649058c9a28466a794}
+      \strng{authorbibnamehash}{0c3ccd2cc28f6f649058c9a28466a794}
+      \strng{authornamehash}{0c3ccd2cc28f6f649058c9a28466a794}
+      \strng{authorfullhash}{0c3ccd2cc28f6f649058c9a28466a794}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Delving Bitcoin, topic 3338, opening post. 7 December. Accessed 20 December 2026}
+      \field{title}{Design for a {Bitcoin} cryptography upgrade}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
+      \endverb
+      \verb{url}
+      \verb https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
+      \endverb
+    \endentry
+    \entry{flows}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=205787d580a7c32cbc601cb3f6940f5e}{%
+           family={{shridlock}},
+           familyi={s\bibinitperiod}}}%
+      }
+      \strng{namehash}{205787d580a7c32cbc601cb3f6940f5e}
+      \strng{fullhash}{205787d580a7c32cbc601cb3f6940f5e}
+      \strng{bibnamehash}{205787d580a7c32cbc601cb3f6940f5e}
+      \strng{authorbibnamehash}{205787d580a7c32cbc601cb3f6940f5e}
+      \strng{authornamehash}{205787d580a7c32cbc601cb3f6940f5e}
+      \strng{authorfullhash}{205787d580a7c32cbc601cb3f6940f5e}
+      \field{sortinit}{s}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Delving Bitcoin. December 5. Monthly input table and query, first post. Accessed 20 December 2026}
+      \field{title}{2009. A 5 year exit for the early {P2PK} coins instead of a freeze, and {P2PK} spend stats 2018--2026}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://delvingbitcoin.org/t/3199
+      \endverb
+      \verb{url}
+      \verb https://delvingbitcoin.org/t/3199
+      \endverb
+    \endentry
+    \entry{suTiming}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=385ad63493be2e8c1117093ce1f5f122}{%
+           family={Su},
+           familyi={S\bibinitperiod},
+           given={Xuanming},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{385ad63493be2e8c1117093ce1f5f122}
+      \strng{fullhash}{385ad63493be2e8c1117093ce1f5f122}
+      \strng{bibnamehash}{385ad63493be2e8c1117093ce1f5f122}
+      \strng{authorbibnamehash}{385ad63493be2e8c1117093ce1f5f122}
+      \strng{authornamehash}{385ad63493be2e8c1117093ce1f5f122}
+      \strng{authorfullhash}{385ad63493be2e8c1117093ce1f5f122}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Management Science}
+      \field{number}{5}
+      \field{title}{Intertemporal pricing with strategic customer behavior}
+      \field{volume}{53}
+      \field{year}{2007}
+      \field{pages}{726\bibrangedash 741}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1287/mnsc.1060.0667
+      \endverb
+    \endentry
+    \entry{sunAcquisition}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=3c52faef93bc5f96151aa5f17dd44387}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=66d548e0e670e107fc4a80dc0c3825b3}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4f682bd3c8fe803d5acb358eab920f26}{%
+           family={Govindan},
+           familyi={G\bibinitperiod},
+           given={Kannan},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=288f1cb2dd384cb5e91127507559fdbc}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0138070b650e4a2428139e055a44ae72}
+      \strng{fullhash}{951ef8d2314855fcb1b4cd31439c4780}
+      \strng{bibnamehash}{951ef8d2314855fcb1b4cd31439c4780}
+      \strng{authorbibnamehash}{951ef8d2314855fcb1b4cd31439c4780}
+      \strng{authornamehash}{0138070b650e4a2428139e055a44ae72}
+      \strng{authorfullhash}{951ef8d2314855fcb1b4cd31439c4780}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The International Journal of Advanced Manufacturing Technology}
+      \field{number}{1--4}
+      \field{title}{Integrating dynamic acquisition pricing and remanufacturing decisions under random price-sensitive returns}
+      \field{volume}{68}
+      \field{year}{2013}
+      \field{pages}{933\bibrangedash 947}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1007/s00170-013-4954-5
+      \endverb
+    \endentry
+    \entry{pep}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=4345ec53e162e16e520e5c4b5607da43}{%
+           family={Taylor},
+           familyi={T\bibinitperiod},
+           given={Adrien\bibnamedelima B.},
+           giveni={A\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4e3ef0e399e28c89a073b369d80fb89f}{%
+           family={Hendrickx},
+           familyi={H\bibinitperiod},
+           given={Julien\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9b7a47480ab2d8c079fd29b3c1b3f4be}{%
+           family={Glineur},
+           familyi={G\bibinitperiod},
+           given={François},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{39a7195b0c2b91c6759285f753838f63}
+      \strng{fullhash}{f6e6dff04c26bb8fe3daa302c307b2a9}
+      \strng{bibnamehash}{f6e6dff04c26bb8fe3daa302c307b2a9}
+      \strng{authorbibnamehash}{f6e6dff04c26bb8fe3daa302c307b2a9}
+      \strng{authornamehash}{39a7195b0c2b91c6759285f753838f63}
+      \strng{authorfullhash}{f6e6dff04c26bb8fe3daa302c307b2a9}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mathematical Programming}
+      \field{title}{Smooth strongly convex interpolation and exact worst-case performance of first-order methods}
+      \field{volume}{161}
+      \field{year}{2017}
+      \field{pages}{307\bibrangedash 345}
+      \range{pages}{39}
+      \verb{doi}
+      \verb 10.1007/s10107-016-1009-3
+      \endverb
+    \endentry
+    \entry{vidal}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=f8b1fe2b57f8a82a140583738588869a}{%
+           family={Vidal},
+           familyi={V\bibinitperiod},
+           given={Thibaut},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=30e9026637ed41e18b1cd56a5f72d00d}{%
+           family={Gribel},
+           familyi={G\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4e7a93e03ef6a84c05eec97201742c65}{%
+           family={Jaillet},
+           familyi={J\bibinitperiod},
+           given={Patrick},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f14b4d033960169db8e536b480066b9f}
+      \strng{fullhash}{9c959c2c43cd7f1737b450baa0e9092c}
+      \strng{bibnamehash}{9c959c2c43cd7f1737b450baa0e9092c}
+      \strng{authorbibnamehash}{9c959c2c43cd7f1737b450baa0e9092c}
+      \strng{authornamehash}{f14b4d033960169db8e536b480066b9f}
+      \strng{authorfullhash}{9c959c2c43cd7f1737b450baa0e9092c}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{INFORMS Journal on Optimization}
+      \field{number}{1}
+      \field{title}{Separable convex optimization with nested lower and upper constraints}
+      \field{volume}{1}
+      \field{year}{2019}
+      \field{pages}{71\bibrangedash 90}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1287/ijoo.2018.0004
+      \endverb
+    \endentry
+    \entry{robustEfficiency}{inbook}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ca6885f1a9beeab896d5c5e3060a4e6c}{%
+           family={Wiecek},
+           familyi={W\bibinitperiod},
+           given={Margaret\bibnamedelima M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d9ad0cc356986cf72f18e35c48d00828}{%
+           family={Dranichak},
+           familyi={D\bibinitperiod},
+           given={Garrett\bibnamedelima M.},
+           giveni={G\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {INFORMS}%
+      }
+      \strng{namehash}{37ddf4bbe0cda3a626f964e76d2a8f1c}
+      \strng{fullhash}{37ddf4bbe0cda3a626f964e76d2a8f1c}
+      \strng{bibnamehash}{37ddf4bbe0cda3a626f964e76d2a8f1c}
+      \strng{authorbibnamehash}{37ddf4bbe0cda3a626f964e76d2a8f1c}
+      \strng{authornamehash}{37ddf4bbe0cda3a626f964e76d2a8f1c}
+      \strng{authorfullhash}{37ddf4bbe0cda3a626f964e76d2a8f1c}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Optimization Challenges in Complex, Networked and Risky Systems}
+      \field{series}{TutORials in Operations Research}
+      \field{title}{Robust multiobjective optimization for decision making under uncertainty and conflict}
+      \field{year}{2016}
+      \field{pages}{84\bibrangedash 114}
+      \range{pages}{31}
+      \verb{doi}
+      \verb 10.1287/educ.2016.0153
+      \endverb
+    \endentry
+    \entry{waystone}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2b412289584d398c21473720d90bf541}{%
+           family={Wuille},
+           familyi={W\bibinitperiod},
+           given={Pieter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2b412289584d398c21473720d90bf541}
+      \strng{fullhash}{2b412289584d398c21473720d90bf541}
+      \strng{bibnamehash}{2b412289584d398c21473720d90bf541}
+      \strng{authorbibnamehash}{2b412289584d398c21473720d90bf541}
+      \strng{authornamehash}{2b412289584d398c21473720d90bf541}
+      \strng{authorfullhash}{2b412289584d398c21473720d90bf541}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Delving Bitcoin, topic 3789, opening post. 17 December. Accessed 23 December 2026}
+      \field{title}{{Waystone}: {Bitcoin} cryptography upgrade proposal}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789
+      \endverb
+      \verb{url}
+      \verb https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789
+      \endverb
+    \endentry
+    \entry{zafer}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=01adacc7b5e44c7bdb67dfb1f2b27666}{%
+           family={Zafer},
+           familyi={Z\bibinitperiod},
+           given={Murtaza\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=49353c700bada22fe887ad63758946b1}{%
+           family={Modiano},
+           familyi={M\bibinitperiod},
+           given={Eytan},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a07d7dedf9c337d0d4375f3d09a85888}
+      \strng{fullhash}{a07d7dedf9c337d0d4375f3d09a85888}
+      \strng{bibnamehash}{a07d7dedf9c337d0d4375f3d09a85888}
+      \strng{authorbibnamehash}{a07d7dedf9c337d0d4375f3d09a85888}
+      \strng{authornamehash}{a07d7dedf9c337d0d4375f3d09a85888}
+      \strng{authorfullhash}{a07d7dedf9c337d0d4375f3d09a85888}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE INFOCOM}
+      \field{title}{A Calculus Approach to Minimum Energy Transmission Policies with Quality of Service Guarantees}
+      \field{year}{2005}
+      \field{pages}{548\bibrangedash 559}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1109/INFCOM.2005.1497922
+      \endverb
+    \endentry
+    \entry{zamani}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=b4cb53134ce262deba48a811f7e38f32}{%
+           family={Zamani},
+           familyi={Z\bibinitperiod},
+           given={Moslem},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=79e5c1d179cc7f033f4630e04963b4eb}{%
+           family={Soleimani-Damaneh},
+           familyi={S\bibinithyphendelim D\bibinitperiod},
+           given={Majid},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eb64a91d5fd4c2f8976386ea5bdc0d85}{%
+           family={Kabgani},
+           familyi={K\bibinitperiod},
+           given={Alireza},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0efe41109a626353a7a42c526b4e5e31}
+      \strng{fullhash}{ea5b27ce11d477ffbd5d8abbb94daa83}
+      \strng{bibnamehash}{ea5b27ce11d477ffbd5d8abbb94daa83}
+      \strng{authorbibnamehash}{ea5b27ce11d477ffbd5d8abbb94daa83}
+      \strng{authornamehash}{0efe41109a626353a7a42c526b4e5e31}
+      \strng{authorfullhash}{ea5b27ce11d477ffbd5d8abbb94daa83}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{European Journal of Operational Research}
+      \field{number}{2}
+      \field{title}{Robustness in nonsmooth nonlinear multi-objective programming}
+      \field{volume}{247}
+      \field{year}{2015}
+      \field{pages}{370\bibrangedash 378}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1016/j.ejor.2015.06.031
+      \endverb
+    \endentry
+    \entry{zhuSun}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=0f9e1bb3ac9d0d8b076c39f928e6693d}{%
+           family={Zhu},
+           familyi={Z\bibinitperiod},
+           given={Xiaohan},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=281895c524b32a9ec1c3fbca8253baaa}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={Xu},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{79a05b3f49c9ead07a87f83a9de67e12}
+      \strng{fullhash}{79a05b3f49c9ead07a87f83a9de67e12}
+      \strng{bibnamehash}{79a05b3f49c9ead07a87f83a9de67e12}
+      \strng{authorbibnamehash}{79a05b3f49c9ead07a87f83a9de67e12}
+      \strng{authornamehash}{79a05b3f49c9ead07a87f83a9de67e12}
+      \strng{authorfullhash}{79a05b3f49c9ead07a87f83a9de67e12}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Naval Research Logistics}
+      \field{number}{6}
+      \field{title}{On dynamic pricing under model uncertainty}
+      \field{volume}{69}
+      \field{year}{2022}
+      \field{pages}{856\bibrangedash 868}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1002/nav.22054
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
